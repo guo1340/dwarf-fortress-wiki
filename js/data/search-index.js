@@ -503,16 +503,16 @@
       "tags": "Megaprojects are fortress identity rendered in engineering risk. Magma moat Grand hall Mist generator Minecart network Surface citadel"
     },
     {
-      "title": "Patch Notes",
+      "title": "Patch Notes for Dwarf Fortress 53.15–53.17",
       "sub": "Updates",
       "href": "/updates/patch-notes",
-      "tags": "Patch notes matter because interface, balance and bug fixes reshape fortress management. Steam updates Classic updates Bug fixes Interface changes Compatibility"
+      "tags": "Which changes need a new world? Check extinct animal settings, tavern behavior and mining sounds before you abandon an existing fortress. 53.17 audio 53.16 taverns 53.15 wildlife"
     },
     {
-      "title": "Dev Diary Summaries",
+      "title": "Dev Diary Summaries for Returning Overseers",
       "sub": "Updates",
       "href": "/updates/dev-diary-summaries",
-      "tags": "Dev diaries help returning overseers understand where the simulation is headed. Roadmap Adventure mode Interface Systems Mod impact"
+      "tags": "A timeline for returning players who want to know which diplomacy, animal and audio changes are already playable. 53.13 53.14 53.15 53.17"
     },
     {
       "title": "Why Fortresses Fail",

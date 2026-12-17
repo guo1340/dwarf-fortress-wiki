@@ -5578,155 +5578,110 @@
     {
       "category": "updates",
       "id": "patch-notes",
-      "title": "Patch Notes",
-      "summary": "Patch notes matter because interface, balance and bug fixes reshape fortress management.",
+      "title": "Patch Notes for Dwarf Fortress 53.15–53.17",
+      "summary": "Which changes need a new world? Check extinct animal settings, tavern behavior and mining sounds before you abandon an existing fortress.",
       "stats": [
-        "Steam updates",
-        "Classic updates",
-        "Bug fixes",
-        "Interface changes",
-        "Compatibility"
+        "53.17 audio",
+        "53.16 taverns",
+        "53.15 wildlife"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Patch notes matter because interface, balance and bug fixes reshape fortress management.</p>"
+          "h": "June 25, 2026 · 53.15 and new worlds",
+          "body": "<p><strong>Generate a new world if you want the added extinct animals.</strong> Bay 12 introduced 100 species and their animal people. The game places these populations during world creation. Starting a different fortress in an old world will not repopulate it.</p><p>Choose your setting to match the story you want. For a rare encounter, restrict them to isolated areas. To see them around settlements, try the option that lets most civilizations domesticate them. The option that leaves them extinct is useful if you want familiar wildlife.</p><p>If you only want the revised graphics for existing animal people, keep your world. Bay 12 says the equipment and clothing changes should appear in older saves.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "August 5, 2026 · 53.16 and tavern deaths",
+          "body": "<p>The patch fixed a problem where a patron could order from every keeper and consume the whole round. Personality still affects whether a drinker exercises restraint and whether a keeper refuses service.</p><p>If deaths continue, check the build first. Watch one busy evening and identify which customers receive drinks and how often. If you change staffing, leave the room layout alone for that test. Changing both makes the result hard to interpret.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Steam updates",
-            "Classic updates",
-            "Bug fixes",
-            "Interface changes",
-            "Compatibility"
-          ]
-        },
-        {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "November 9, 2026 · 53.17 and mining sounds",
+          "body": "<p>Fortress mode now places mining sounds near the active dig site. Rock muffles the work, and a breakthrough into water can sound different from one into a cavern. Use a sudden change as a reason to pause and inspect the exposed tile before extending the designation.</p><p>If button sounds drown out the excavation, lower the separate interface volume. Compare a working mine with the surface at the same overall volume to hear how the ambience shifts with depth.</p>"
         }
       ],
       "related": [
         {
-          "label": "Steam updates",
-          "href": "/updates"
+          "label": "Mining",
+          "href": "/industry/mining/"
         },
         {
-          "label": "Classic updates",
-          "href": "/updates"
+          "label": "Taverns",
+          "href": "/fortress/tavern-systems/"
         },
         {
-          "label": "Bug fixes",
-          "href": "/updates"
+          "label": "World generation",
+          "href": "/world/world-generation/"
         }
       ],
-      "sources": [
-        "communityWiki",
-        "bay12"
+      "lastUpdated": "2026-12-17",
+      "releaseSources": [
+        {
+          "label": "Bay 12 Games · Development log and dated change lists",
+          "url": "https://www.bay12games.com/dwarves/"
+        },
+        {
+          "label": "Bay 12 Games · Classic versions and release dates",
+          "url": "https://www.bay12games.com/dwarves/older_versions.html"
+        },
+        {
+          "label": "Dwarf Fortress · 53.15 dinosaur update",
+          "url": "https://steamcommunity.com/games/975370/announcements/detail/701020331235606548"
+        },
+        {
+          "label": "Dwarf Fortress · 53.16 anniversary update",
+          "url": "https://steamcommunity.com/games/975370/announcements/detail/676253720257759385"
+        },
+        {
+          "label": "Dwarf Fortress · 53.17 audio update",
+          "url": "https://steamcommunity.com/games/975370/announcements/detail/711165499190280952"
+        }
       ]
     },
     {
       "category": "updates",
       "id": "dev-diary-summaries",
-      "title": "Dev Diary Summaries",
-      "summary": "Dev diaries help returning overseers understand where the simulation is headed.",
+      "title": "Dev Diary Summaries for Returning Overseers",
+      "summary": "A timeline for returning players who want to know which diplomacy, animal and audio changes are already playable.",
       "stats": [
-        "Roadmap",
-        "Adventure mode",
-        "Interface",
-        "Systems",
-        "Mod impact"
+        "53.13",
+        "53.14",
+        "53.15",
+        "53.17"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Dev diaries help returning overseers understand where the simulation is headed.</p>"
+          "h": "May 13–20, 2026 · Diplomacy",
+          "body": "<p>Bay 12 expanded the messenger role in 53.13. If your fortress has a poor trade relationship, appoint a messenger from the same positions screen as your manager and broker. Open the world screen and look for a mission to improve relations or begin trade. Messengers can also negotiate peace.</p><p>A week later, 53.14 addressed an announcement crash. If a report mentions a crash following the diplomacy release, ask for the exact build before attempting to reproduce it.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "June 25 · Which animals are new?",
+          "body": "<p>The addition of extinct animals in 53.15 changed world generation. Updated artwork for existing animal people can appear in an old world, so seeing a weapon in a portrait does not prove dinosaurs live there. Check when your world was generated.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Roadmap",
-            "Adventure mode",
-            "Interface",
-            "Systems",
-            "Mod impact"
-          ]
-        },
-        {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "November 9 · What audio shipped?",
+          "body": "<p>The 53.17 log describes a new audio system in fortress mode. While mining, listen for how the effects change as the camera moves between the surface and the work face. The developer also described plans to add more variety later. Treat that as ongoing development.</p>"
         }
       ],
       "related": [
         {
-          "label": "Roadmap",
-          "href": "/updates"
-        },
-        {
-          "label": "Adventure mode",
-          "href": "/updates"
-        },
-        {
-          "label": "Interface",
-          "href": "/updates"
+          "label": "Trading",
+          "href": "/industry/trade-depot/"
         }
       ],
-      "sources": [
-        "communityWiki",
-        "bay12"
+      "lastUpdated": "2026-12-17",
+      "releaseSources": [
+        {
+          "label": "Bay 12 Games · Development log and dated change lists",
+          "url": "https://www.bay12games.com/dwarves/"
+        },
+        {
+          "label": "Bay 12 Games · Classic versions and release dates",
+          "url": "https://www.bay12games.com/dwarves/older_versions.html"
+        },
+        {
+          "label": "Dwarf Fortress · 53.13 diplomacy update",
+          "url": "https://steamcommunity.com/games/975370/announcements/detail/693135146596958389"
+        }
       ]
     },
     {
