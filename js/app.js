@@ -226,6 +226,11 @@
     ...D.pages.map((p) => ({ title: p.title, sub: category(p.category).title, href: '/' + p.category + '/' + p.id, tags: p.stats.join(' ') })),
     ...Object.entries(D.infoPages).map(([k, p]) => ({ title: p.title, sub: 'Site Info', href: '/' + k }))
   ];
+  // Use directory URLs in live search and filter results as well as in static pages.
+  function pageHref(href) {
+    return href.replace(/^(\/[\w-]+(?:\/[\w-]+)*)(?=[?#]|$)/, '$1/');
+  }
+
   function runSearch(q) {
     if (!searchResults) return;
     if (!q) {
@@ -234,7 +239,7 @@
     }
     const low = q.toLowerCase();
     const matches = searchIndex.filter((x) => (x.title + ' ' + x.sub + ' ' + (x.tags || '')).toLowerCase().includes(low)).slice(0, 12);
-    searchResults.innerHTML = matches.length ? matches.map((m) => `<a href="${esc(m.href)}">${esc(m.title)}<span>${esc(m.sub)}</span></a>`).join('') : '<div class="empty">No fortress records match.</div>';
+    searchResults.innerHTML = matches.length ? matches.map((m) => `<a href="${esc(pageHref(m.href))}">${esc(m.title)}<span>${esc(m.sub)}</span></a>`).join('') : '<div class="empty">No fortress records match.</div>';
     searchResults.classList.add('open');
   }
   if (searchInput) {

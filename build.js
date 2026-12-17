@@ -88,6 +88,11 @@ function headBlock(route) {
     `<meta name="twitter:image" content="${escAttr(seo.ogImage)}" />`
   ].join('\n    ');
 }
+// Directory pages are served at the trailing-slash URL. Leave files and fragments intact.
+function directPageLinks(html) {
+  return html.replace(/(<a\b[^>]*?\shref=["'])(\/[\w-]+(?:\/[\w-]+)*)(?=["'?#])/gi, '$1$2/');
+}
+
 function buildPage(template, route) {
   let html = template.replace(/\s*<script defer src="\/js\/hub-news\.js"><\/script>/g, '');
   if (route === '/') {
@@ -107,7 +112,7 @@ function buildPage(template, route) {
     html = html.replace('</head>', '  <link rel="stylesheet" href="/css/steel.css" />\n    <script defer src="/js/steel.js"></script>\n  </head>');
   }
   html = html.replace(/<main id="main">[\s\S]*?<\/main>/, '<main id="main">' + mainHtml + '</main>');
-  return html;
+  return directPageLinks(html);
 }
 function routes() {
   return ['/', '/about', '/privacy-policy', '/contact']
