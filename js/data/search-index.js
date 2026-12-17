@@ -230,7 +230,7 @@
       "title": "Squad Setup",
       "sub": "Military",
       "href": "/military/squad-setup",
-      "tags": "A militia that exists only after the siege starts is a memorial project. Squad organization Training schedules Equipment assignment Barracks Alerts"
+      "tags": "For a first melee squad, give four dwarves a place to train and a month in which to do it. Use a direct Train order to check the room before setting up a rotation. Militia commander Squad positions Melee uniform Training barracks Active routine Count the commander in the first four Test the room with a direct order Choose how many months to commit If the barracks goes quiet"
     },
     {
       "title": "Weapons",
@@ -242,13 +242,13 @@
       "title": "Armor",
       "sub": "Military",
       "href": "/military/armor",
-      "tags": "Armor quality and material can decide whether a soldier becomes a veteran or a name on a slab. Material comparison Layering Metal quality Uniforms Coverage"
+      "tags": "With twelve iron bars and four soldiers, you can forge a mail shirt and helm for each. Four breastplates use the same stock and leave nothing for helmets. Check the uncovered areas before placing the order. Armorsmith Metalsmith’s forge Iron bars Forge fuel Assigned uniform Decide which body parts need cover Spend twelve bars at the forge Fill the gaps in the uniform Find out why a soldier is missing gear"
     },
     {
       "title": "Defenses",
       "sub": "Military",
       "href": "/military/defenses",
-      "tags": "Defenses buy time, shape enemy movement and reduce how often heroism is required. Drawbridges Traps Moats Kill corridors Fortifications"
+      "tags": "To close an entrance with solid ground under it, use a raising bridge. A retracting bridge disappears and leaves the floor below open. Check the direction, link the lever and try both positions before a siege. Solid anchor edge Raising bridge Interior lever Three mechanisms Mechanic Face the wall across the corridor Count building materials and mechanisms separately Make a test pull from inside Find the route the gate missed"
     },
     {
       "title": "Sieges",

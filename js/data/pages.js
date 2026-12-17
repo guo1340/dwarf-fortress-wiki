@@ -2033,77 +2033,69 @@
       "category": "military",
       "id": "squad-setup",
       "title": "Squad Setup",
-      "summary": "A militia that exists only after the siege starts is a memorial project.",
+      "summary": "For a first melee squad, give four dwarves a place to train and a month in which to do it. Use a direct Train order to check the room before setting up a rotation.",
       "stats": [
-        "Squad organization",
-        "Training schedules",
-        "Equipment assignment",
-        "Barracks",
-        "Alerts"
+        "Militia commander",
+        "Squad positions",
+        "Melee uniform",
+        "Training barracks",
+        "Active routine"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>A militia that exists only after the siege starts is a memorial project.</p>"
+          "h": "Count the commander in the first four",
+          "body": "<p>Open <strong>Nobles</strong> and appoint a militia commander. Open <strong>Squads</strong> and choose <strong>Create new squad</strong>. The commander leads this first squad. Choose a uniform that matches what your fortress can supply.</p><p>Open the squad’s <strong>Positions</strong> with the face icon. For this example, keep the commander and fill three more slots. A squad holds up to ten dwarves, so six positions can stay empty. Adding someone who already belongs to another squad moves them out of it. Check their existing post first.</p><p>Select the squad and open <strong>Equip</strong>. If you made a new uniform, use <strong>Assign uniform</strong> to apply it. Inspect <a href=\"/military/armor/\">what each soldier actually wears</a> once they are on duty.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Test the room with a direct order",
+          "body": "<ol><li>Paint a <strong>Barracks</strong> zone in a room the squad can reach. Select the zone, add this squad and enable <strong>Training</strong> for it. Sleeping and equipment storage have separate controls.</li><li>Check the squad in the Squads menu and click the axe for <strong>Train</strong>. Let the game run. Look for drills, a demonstration or sparring. Four soldiers need not all be sparring at once.</li><li>Cancel the direct order with the crossed circle when you finish this check. The squad can now follow its routine. Leave the barracks assigned.</li></ol>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Squad organization",
-            "Training schedules",
-            "Equipment assignment",
-            "Barracks",
-            "Alerts"
-          ]
+          "h": "Choose how many months to commit",
+          "body": "<p>With the squad selected, open <strong>Schedule</strong>. On the default routines, <strong>Constant Training</strong> calls for training all year. <strong>Staggered Training</strong> alternates three months of training with three months off. <strong>Ready</strong> keeps military gear on without scheduling drills.</p><p>For four dwarves who still have civilian jobs, I would start with Staggered Training. In a twelve-month year, two three-month training blocks give six scheduled training months per soldier. Across four positions that is <strong>24 soldier-months</strong>, compared with 48 on Constant Training. This measures the schedule. It cannot predict attendance or how much civilian work gets done.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "If the barracks goes quiet",
+          "body": "<p>If the direct order worked, open <strong>View monthly schedule</strong> and inspect the current month in the active routine. Open the cell to check the actual order. Players can rename a cell, so its label alone can mislead you.</p><p>If the direct order also failed, check the room’s squad assignment and Training toggle again. For crossbow practice, a barracks only provides melee training. Check the squad’s archery range separately.</p>"
         }
       ],
       "related": [
         {
-          "label": "Squad organization",
-          "href": "/military"
+          "label": "Check the armor assignments",
+          "href": "/military/armor"
         },
         {
-          "label": "Training schedules",
-          "href": "/military"
-        },
-        {
-          "label": "Equipment assignment",
-          "href": "/military"
+          "label": "Plan a gate for the squad to guard",
+          "href": "/military/defenses"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Fortress mode, unmodded PC, 53.17. Default melee routines. Four soldiers are an example. Community references may retain older details.",
+      "references": [
+        {
+          "label": "Command, positions, equipment and direct orders",
+          "url": "https://dwarffortresswiki.org/index.php/Squad"
+        },
+        {
+          "label": "Training permissions and ranged practice",
+          "url": "https://dwarffortresswiki.org/index.php/Barracks"
+        },
+        {
+          "label": "Default routines and monthly orders",
+          "url": "https://dwarffortresswiki.org/index.php/Scheduling"
+        },
+        {
+          "label": "Seasons and months",
+          "url": "https://dwarffortresswiki.org/index.php/Calendar"
+        },
+        {
+          "label": "Bay 12 Games · release and squad interface notes",
+          "url": "https://www.bay12games.com/dwarves/"
+        }
       ]
     },
     {
@@ -2187,154 +2179,134 @@
       "category": "military",
       "id": "armor",
       "title": "Armor",
-      "summary": "Armor quality and material can decide whether a soldier becomes a veteran or a name on a slab.",
+      "summary": "With twelve iron bars and four soldiers, you can forge a mail shirt and helm for each. Four breastplates use the same stock and leave nothing for helmets. Check the uncovered areas before placing the order.",
       "stats": [
-        "Material comparison",
-        "Layering",
-        "Metal quality",
-        "Uniforms",
-        "Coverage"
+        "Armorsmith",
+        "Metalsmith’s forge",
+        "Iron bars",
+        "Forge fuel",
+        "Assigned uniform"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Armor quality and material can decide whether a soldier becomes a veteran or a name on a slab.</p>"
+          "h": "Decide which body parts need cover",
+          "body": "<p>Check the armor already in use. A breastplate covers the torso. A mail shirt reaches the torso, neck, upper arms and upper legs. I would start with mail if four recruits have no body armor and iron is scarce.</p><p>There is a tradeoff. Flexible mail helps against cuts but offers less protection from a crushing blow than rigid plate. If the recruits already have mail and helms, a breastplate over mail adds a rigid layer on the torso. It will not fill an empty hand or foot slot.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Spend twelve bars at the forge",
+          "body": "<p>Suppose an armorsmith has twelve spare iron bars, an ordinary metalsmith’s forge and enough fuel. These are two alternative orders for four dwarves.</p><ul><li><strong>Mail and helms.</strong> Four mail shirts at two bars each use eight bars. Four helms at one bar each use the last four. Eight forging jobs need eight units of fuel.</li><li><strong>Breastplates.</strong> Four breastplates at three bars each use all twelve bars in four jobs. Allow four units of fuel. Adding four helms would raise the total to sixteen bars and eight units of fuel.</li></ul><p>Each ordinary forging job here uses one unit of coke or charcoal. This count begins with finished bars. Smelting, weapons, shields and the rest of the uniform need their own budgets.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Material comparison",
-            "Layering",
-            "Metal quality",
-            "Uniforms",
-            "Coverage"
-          ]
+          "h": "Fill the gaps in the uniform",
+          "body": "<p>A helm and mail shirt still leave hands, lower arms, feet and lower legs exposed. Gauntlets extend from hands onto lower arms. High boots reach the lower legs. Low boots stop at the feet.</p><p>Under <strong>Equip</strong>, use <strong>Add uniform</strong> to define the kit, then <strong>Assign uniform</strong> to give it to the selected squad. A generic footwear entry covers both feet. Do the same for handwear. Each soldier needs their own equipment even if you alternate their shifts.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Find out why a soldier is missing gear",
+          "body": "<ol><li>Select the squad, open <strong>Equip</strong> and inspect the soldier’s <strong>Details</strong>. If nothing is assigned for that slot, compare your stock with the material and item you requested. An exact match rule can leave the slot empty.</li><li>If an item is assigned but unworn, check the <a href=\"/military/squad-setup/\">duty routine</a> and access to the item. A soldier on civilian duty may have no reason to collect it yet.</li><li>For missing boots, check the version before changing the entire uniform. Bay 12 fixed soldiers failing to remove conflicting shoes in 53.12. On 53.17 I would check the actual assignment first.</li></ol>"
         }
       ],
       "related": [
         {
-          "label": "Material comparison",
-          "href": "/military"
+          "label": "Set up duty and training",
+          "href": "/military/squad-setup"
         },
         {
-          "label": "Layering",
-          "href": "/military"
-        },
-        {
-          "label": "Metal quality",
-          "href": "/military"
+          "label": "Budget steel production",
+          "href": "/industry/steel-production"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Unmodded fortress mode, PC 53.17. Iron at an ordinary forge. The order comparison covers selected pieces only. Community tables may contain older notes.",
+      "references": [
+        {
+          "label": "Coverage, layers and armor types",
+          "url": "https://dwarffortresswiki.org/index.php/Armor"
+        },
+        {
+          "label": "Forge costs, labor and fuel",
+          "url": "https://dwarffortresswiki.org/index.php/Metalsmith%27s_forge"
+        },
+        {
+          "label": "Item table · bars to make each piece",
+          "url": "https://dwarffortresswiki.org/index.php/Melt_item"
+        },
+        {
+          "label": "Uniform templates and equipment status",
+          "url": "https://dwarffortresswiki.org/index.php/Squad"
+        },
+        {
+          "label": "Bay 12 Games · April 14 boot fix and November 9 release",
+          "url": "https://www.bay12games.com/dwarves/"
+        }
       ]
     },
     {
       "category": "military",
       "id": "defenses",
       "title": "Defenses",
-      "summary": "Defenses buy time, shape enemy movement and reduce how often heroism is required.",
+      "summary": "To close an entrance with solid ground under it, use a raising bridge. A retracting bridge disappears and leaves the floor below open. Check the direction, link the lever and try both positions before a siege.",
       "stats": [
-        "Drawbridges",
-        "Traps",
-        "Moats",
-        "Kill corridors",
-        "Fortifications"
+        "Solid anchor edge",
+        "Raising bridge",
+        "Interior lever",
+        "Three mechanisms",
+        "Mechanic"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Defenses buy time, shape enemy movement and reduce how often heroism is required.</p>"
+          "h": "Face the wall across the corridor",
+          "body": "<p>Imagine a roofed passage three tiles wide, running north to south. The fortress is south. Leave solid walls to the east and west. Build a bridge three tiles across and two tiles along the passage, over the existing floor.</p><p>Choose <strong>raise south</strong> so the southern row becomes a wall. The selected edge needs solid support. When raised, this bridge gives you a barrier three tiles wide, one tile thick and one level high. Choosing east or west instead would put the wall along the side of the passage and leave a route around it.</p><p>A retracting span makes sense over a gap where you want to remove the crossing. In this corridor, you need to add an obstacle to the existing floor.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Count building materials and mechanisms separately",
+          "body": "<p>For the deck, multiply width by length, divide by four, round down and add one. This three-by-two bridge has six tiles. Six divided by four is 1.5, so set aside <strong>two building materials</strong>, such as two stone blocks. A four-by-two bridge uses three blocks because eight divided by four is already two before adding one.</p><p>For a single bridge and a new lever, budget <strong>three mechanisms</strong>. One builds the lever. Two more connect it to the bridge. If you have only two mechanisms, you can build the lever but cannot finish the link.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Drawbridges",
-            "Traps",
-            "Moats",
-            "Kill corridors",
-            "Fortifications"
-          ]
+          "h": "Make a test pull from inside",
+          "body": "<ol><li>Build the lever on an accessible tile inside the fortress, away from the bridge. Name it for the gate it controls.</li><li>Select the lever, choose <strong>Link lever</strong> and click the completed bridge. Let a mechanic finish the link. Check that the right bridge appears in the lever’s linked buildings.</li><li>Clear the deck and keep traffic away. Choose <strong>Pull lever</strong>. A dwarf must reach the lever and pull it, then the bridge takes time to respond. Watch the southern edge for a wall across all three tiles.</li><li>Check the footprint again before pulling a second time. Confirm that the passage reopens. Raising can throw occupants and lowering can crush them.</li></ol>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Find the route the gate missed",
+          "body": "<p>With the gate up, trace a path from the outside to the stairs. Look for a side tunnel, another entrance or a route over the top. The wall blocks only its own row and level.</p><p>Give the order while the deck is clear. A sufficiently large creature standing on it can prevent movement. Keep a <a href=\"/military/squad-setup/\">trained squad</a> inside as a fallback if the gate never closes.</p>"
         }
       ],
       "related": [
         {
-          "label": "Drawbridges",
-          "href": "/military"
+          "label": "Train a reserve squad",
+          "href": "/military/squad-setup"
         },
         {
-          "label": "Traps",
-          "href": "/military"
-        },
-        {
-          "label": "Moats",
-          "href": "/military"
+          "label": "Check the guards’ armor",
+          "href": "/military/armor"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Fortress mode, unmodded PC, 53.17. Proposed dry, roofed corridor on one level. The design assumes a clear deck. Community references may retain older details.",
+      "references": [
+        {
+          "label": "Direction, material formula and movement hazards",
+          "url": "https://dwarffortresswiki.org/index.php/Bridge"
+        },
+        {
+          "label": "Linking, pulling and device delays",
+          "url": "https://dwarffortresswiki.org/index.php/Lever"
+        },
+        {
+          "label": "Mechanism cost per lever and link",
+          "url": "https://dwarffortresswiki.org/index.php/Mechanism"
+        },
+        {
+          "label": "Bay 12 Games · lever interface and 53.17 release",
+          "url": "https://www.bay12games.com/dwarves/"
+        }
       ]
     },
     {

@@ -164,13 +164,16 @@
   }
   function renderRightNav() {
     const steelPage = ['/industry/steel-production', '/guides/make-steel'].includes(route());
-    const foodNote = {
+    const guideNote = {
+      '/military/squad-setup': 'Check the current month’s orders before changing a quiet barracks.',
+      '/military/armor': 'On the Equip screen, check whether the item is assigned and whether the soldier is wearing it.',
+      '/military/defenses': 'Keep the bridge clear and watch it close before relying on the gate.',
       '/industry/farming': 'Check the crop selection for each season before expanding a plot.',
       '/industry/brewing': 'Count empty barrels or watertight pots before queuing more brewing jobs.',
       '/industry/cooking': 'Reserve your planting stock before giving the kitchen a repeat order.'
     }[route()];
     const tip = steelPage ? 'Each steel job needs one ordinary iron bar alongside the pig iron.'
-      : foodNote || D.tips[Math.floor(Math.random() * D.tips.length)];
+      : guideNote || D.tips[Math.floor(Math.random() * D.tips.length)];
     const tipEl = document.getElementById('overseerTip') || (rightNav && rightNav.querySelector('.overseer-note'));
     if (tipEl) tipEl.textContent = tip;
   }
