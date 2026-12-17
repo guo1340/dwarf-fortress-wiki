@@ -215,10 +215,10 @@
       "tags": "The trade depot is where fortress surplus becomes steel, food, livestock and diplomatic leverage. Caravans Broker Export strategies Weight Profit"
     },
     {
-      "title": "How Steel Production Works",
+      "title": "Dwarf Fortress Steel Calculator",
       "sub": "Industry",
       "href": "/industry/steel-production",
-      "tags": "Steel is the iconic Dwarf Fortress industry chain because every step matters. Iron bars Pig iron Flux stone Fuel Smelters"
+      "tags": "Find the iron, flux and fuel still missing for your target. See how many pig iron jobs to run before making steel. Target stock of steel Usable iron and pig iron Raw flux stones Charcoal or coke One smelter type What to count before placing orders Worked example with one steel bar already made Why magma still needs fuel Check the order count by hand"
     },
     {
       "title": "Industry Chains",
@@ -437,10 +437,10 @@
       "tags": "A good embark gives you resources, safety and interesting problems in the right order. Flux Trees Water Magma Neighbors"
     },
     {
-      "title": "How to Make Steel",
+      "title": "How to Make Your First Steel Bars",
       "sub": "Guides",
       "href": "/guides/make-steel",
-      "tags": "Steelmaking is the industry chain that teaches Dwarf Fortress logistics properly. Iron Flux Pig iron Fuel Work orders"
+      "tags": "Start with two iron bars. Turn one into pig iron, then combine it with the iron bar you saved. The second job produces two steel bars. Each step consumes a fresh flux stone and fuel. Working smelter Furnace operator 2 ordinary iron bars 2 flux stones 4 fuel bars or 2 with magma Set aside two piles for the first batch Run one pig iron job, then one steel job Starting with ore instead of bars Find the missing ingredient"
     },
     {
       "title": "Best Military Setup for Beginners",

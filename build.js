@@ -93,12 +93,19 @@ function buildPage(template, route) {
   if (route === '/') {
     html = html.replace('</head>', '  <script defer src="/js/hub-news.js"></script>\n  </head>');
   }
-  if (M.routeInfo(route).kind === 'info') {
+  if (M.routeInfo(route).kind === 'info' || route === '/industry/steel-production') {
     html = html.replace(/\s*<script\b[^>]*\bsrc="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/g, '');
   }
   html = html.replace(/<!-- dfw:head -->[\s\S]*?<!-- \/dfw:head -->/, '<!-- dfw:head -->\n' + headBlock(route) + '\n    <!-- /dfw:head -->');
   html = html.replace(/<script type="application\/ld\+json" id="dfw-jsonld">[\s\S]*?<\/script>/, '<script type="application/ld+json" id="dfw-jsonld">' + JSON.stringify(M.jsonLdFor(route)) + '</script>');
-  const mainHtml = renderMain(route);
+  let mainHtml = renderMain(route);
+  if (route === '/industry/steel-production') {
+    const marker = '<div class="info-grid">';
+    if (!mainHtml.includes(marker)) throw Error('Missing steel planner insertion point');
+    const planner = fs.readFileSync(path.join(ROOT, 'partials/steel.html'), 'utf8');
+    mainHtml = mainHtml.replace(marker, () => planner + marker);
+    html = html.replace('</head>', '  <link rel="stylesheet" href="/css/steel.css" />\n    <script defer src="/js/steel.js"></script>\n  </head>');
+  }
   html = html.replace(/<main id="main">[\s\S]*?<\/main>/, '<main id="main">' + mainHtml + '</main>');
   return html;
 }

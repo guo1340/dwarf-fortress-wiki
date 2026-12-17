@@ -1865,78 +1865,78 @@
     {
       "category": "industry",
       "id": "steel-production",
-      "title": "How Steel Production Works",
-      "summary": "Steel is the iconic Dwarf Fortress industry chain because every step matters.",
+      "title": "Dwarf Fortress Steel Calculator",
+      "summary": "Find the iron, flux and fuel still missing for your target. See how many pig iron jobs to run before making steel.",
       "stats": [
-        "Iron bars",
-        "Pig iron",
-        "Flux stone",
-        "Fuel",
-        "Smelters"
+        "Target stock of steel",
+        "Usable iron and pig iron",
+        "Raw flux stones",
+        "Charcoal or coke",
+        "One smelter type"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Steel is the iconic Dwarf Fortress industry chain because every step matters.</p>"
+          "h": "What to count before placing orders",
+          "body": "<p>Use whole bars and stones that the smelter can actually draw from. Leave out anything reserved for another project. Count <strong>ordinary iron</strong> separately from <strong>pig iron</strong>. Each existing pig iron bar can save a preparation job, but the final reaction still needs ordinary iron.</p><p>Count loose calcite, chalk, dolomite, limestone or marble as flux. Cut blocks cannot substitute. Add charcoal and coke together for the fuel supply. If your stock consists of ore, logs or raw coal, follow the <a href=\"/guides/make-steel/\">first-batch guide</a> to prepare the inputs. The plan excludes that work and any later forging.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Worked example with one steel bar already made",
+          "body": "<p>Suppose you want <strong>5 steel bars in total</strong>. You already have 1 steel bar, 3 iron bars, 1 pig iron bar, 3 flux stones and 5 bars of fuel. At a regular smelter, you are <strong>one fuel bar short</strong>.</p><ol><li>You need 5 − 1 = 4 more steel bars. Each steel job makes two, so you need two steel jobs.</li><li>Reserve two ordinary iron bars for those jobs. They also need two pig iron bars. You already have one, so make one more pig iron first.</li><li>That gives three smelter jobs in all. Each uses one ordinary iron bar, one flux stone and two fuel bars. You have enough iron and flux. The fuel cost is 3 × 2 = 6 bars, with 5 available.</li></ol><p>To check this against the stockpile, pause after the pig iron job. You should have two pig iron bars, two iron bars, two flux stones and three fuel bars if nothing else used them. One steel job can run now. Bring in another fuel bar before the last job, or supply all six before you start.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Iron bars",
-            "Pig iron",
-            "Flux stone",
-            "Fuel",
-            "Smelters"
-          ]
+          "h": "Why magma still needs fuel",
+          "body": "<p>For a regular smelter, one bar of charcoal or coke provides heat and another supplies carbon in each reaction. A magma smelter supplies its own heat. Both the pig iron job and the steel job still consume carbon.</p><p>Run the same example entirely with magma and the three jobs use three fuel bars, leaving two in storage. If you split the jobs across different smelter types, count two fuel bars for each regular job and one for each magma job by hand.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Check the order count by hand",
+          "body": "<ul><li><strong>Steel jobs.</strong> Subtract finished steel from your target. If the target is already met, stop. Otherwise divide the missing bars by two and round up to a whole job.</li><li><strong>Pig iron jobs.</strong> Set aside one pig iron bar per steel job. Make only the missing pig iron, then run the steel jobs.</li><li><strong>Iron and flux.</strong> Add the two job counts. That sum is how many ordinary iron bars you need and also how many flux stones you need. Compare each supply separately with the stockpile.</li></ul><p>If the gap is three steel bars, two jobs make four. You finish one bar above the target. If you already have three pig iron bars for those two jobs, skip preparation and keep the spare pig iron for later.</p>"
         }
       ],
       "related": [
         {
-          "label": "Iron bars",
-          "href": "/industry"
+          "href": "/guides/make-steel/",
+          "label": "Make your first steel bars"
         },
         {
-          "label": "Pig iron",
-          "href": "/industry"
+          "href": "/industry/smithing/",
+          "label": "Use finished bars at a forge"
         },
         {
-          "label": "Flux stone",
-          "href": "/industry"
+          "href": "/industry/mining/",
+          "label": "Find more raw materials"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Dwarf Fortress v53 · Standard fortress recipes. This plan starts with metal bars and refined fuel and ends with steel bars.",
+      "references": [
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Steel",
+          "label": "Dwarf Fortress Wiki · Steel reactions and yields"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Pig_iron",
+          "label": "Dwarf Fortress Wiki · Pig iron recipe"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Flux",
+          "label": "Dwarf Fortress Wiki · Flux stone and trade"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Fuel",
+          "label": "Dwarf Fortress Wiki · Refined fuel and magma"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Iron",
+          "label": "Dwarf Fortress Wiki · Iron ore and bar yields"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Stockpile",
+          "label": "Dwarf Fortress Wiki · Stockpile links"
+        }
       ]
     },
     {
@@ -4722,78 +4722,82 @@
     {
       "category": "guides",
       "id": "make-steel",
-      "title": "How to Make Steel",
-      "summary": "Steelmaking is the industry chain that teaches Dwarf Fortress logistics properly.",
+      "title": "How to Make Your First Steel Bars",
+      "summary": "Start with two iron bars. Turn one into pig iron, then combine it with the iron bar you saved. The second job produces two steel bars. Each step consumes a fresh flux stone and fuel.",
       "stats": [
-        "Iron",
-        "Flux",
-        "Pig iron",
-        "Fuel",
-        "Work orders"
+        "Working smelter",
+        "Furnace operator",
+        "2 ordinary iron bars",
+        "2 flux stones",
+        "4 fuel bars or 2 with magma"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Steelmaking is the industry chain that teaches Dwarf Fortress logistics properly.</p>"
+          "h": "Set aside two piles for the first batch",
+          "body": "<p>Use a smelter and a dwarf who can perform furnace operating work. At a regular smelter, gather <strong>two iron bars, two flux stones and four bars of charcoal or coke</strong>. Think of them as two equal sets of supplies, one for each job. With a working magma smelter you only need one fuel bar per set because magma supplies the heat.</p><p>For flux, look for a boulder of calcite, chalk, dolomite, limestone or marble. You can use a different kind for the second job. If your stoneworker has already cut the rock into blocks, set those aside for construction and find uncut stone.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Run one pig iron job, then one steel job",
+          "body": "<ol><li><strong>Make pig iron once.</strong> Spend one ordinary iron bar, one flux stone and the first set of fuel. Wait for one pig iron bar to appear. Check that the other ordinary iron bar is still available.</li><li><strong>Make steel once.</strong> Use that pig iron with the remaining ordinary iron, the second flux stone and the rest of the batch fuel. Look for two steel bars after the job finishes.</li></ol><p>If you turn both starting iron bars into pig iron, the second reaction has no ordinary iron left to use. With two pig iron bars and no ordinary iron, get one more ordinary iron bar for each steel job you want to run. Keep the pig iron you already made.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Iron",
-            "Flux",
-            "Pig iron",
-            "Fuel",
-            "Work orders"
-          ]
+          "h": "Starting with ore instead of bars",
+          "body": "<p>One boulder of hematite, magnetite or limonite smelts into <strong>four iron bars</strong>. At a regular smelter this costs one extra fuel bar before either steelmaking step. For just the first pair of steel bars, allow five fuel bars in all. You will still have two unused iron bars left.</p><p>To use all four iron bars, make pig iron twice, then steel twice. The two steel jobs produce four steel bars. With the ore job that makes five smelter jobs. Allow four flux stones. At a regular smelter, fuel comes to <strong>1 + 4 × 2 = 9 bars</strong>. With magma throughout, the ore job needs no fuel and the four later jobs use four bars in total. Both counts assume your charcoal or coke is ready.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Find the missing ingredient",
+          "body": "<ul><li><strong>The smelter needs refined coal.</strong> Check for charcoal or coke. Logs must first become charcoal at a wood furnace. Bituminous coal and lignite must be processed into coke. A regular smelter needs fuel to start that conversion, so keep a starter bar back if you rely on raw coal.</li><li><strong>The job needs flux despite a full stone pile.</strong> Check the actual stone type and whether the pile holds blocks. If local mining is unproductive, check whether dwarven merchants offer the stone you need through <a href=\"/industry/trade-depot/\">trade</a>.</li><li><strong>Everything is present but the job cannot find it.</strong> Check which stockpiles supply this smelter. A direct supply link restricts where the workshop can draw materials. Make sure the linked piles cover iron, fuel, flux and, for the last step, pig iron.</li></ul><p>Once the first batch works, count what you have left. The <a href=\"/industry/steel-production/\">steel calculator</a> lets you apply those leftovers to the next target.</p>"
         }
       ],
       "related": [
         {
-          "label": "Iron",
-          "href": "/guides"
+          "href": "/industry/steel-production/",
+          "label": "Plan a larger steel run"
         },
         {
-          "label": "Flux",
-          "href": "/guides"
+          "href": "/industry/mining/",
+          "label": "Mine ore and stone"
         },
         {
-          "label": "Pig iron",
-          "href": "/guides"
+          "href": "/industry/trade-depot/",
+          "label": "Bring in missing supplies"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Dwarf Fortress v53 · Standard fortress smelting. The first batch starts with iron bars and no pig iron. The separate ore example starts with a single boulder.",
+      "references": [
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Steel",
+          "label": "Dwarf Fortress Wiki · Steel reactions and yields"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Pig_iron",
+          "label": "Dwarf Fortress Wiki · Pig iron recipe"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Iron",
+          "label": "Dwarf Fortress Wiki · Iron ore and bar yields"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Flux",
+          "label": "Dwarf Fortress Wiki · Flux stone and trade"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Fuel",
+          "label": "Dwarf Fortress Wiki · Refined fuel and magma"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Smelter",
+          "label": "Dwarf Fortress Wiki · Smelter and labor"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Stockpile",
+          "label": "Dwarf Fortress Wiki · Stockpile links"
+        }
       ]
     },
     {

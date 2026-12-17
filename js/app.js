@@ -29,7 +29,7 @@
   const icon = (name) => `<svg viewBox="0 0 100 100" aria-hidden="true"><path d="${icons[name] || icons.fortress}" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
   function adSlot(kind) {
-    if (D.infoPages[route().split('/')[1]]) return '';
+    if (route() === '/industry/steel-production' || D.infoPages[route().split('/')[1]]) return '';
     const banner = kind === 'banner';
     return `<div class="ad-slot ad-${esc(kind)}" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;${banner ? 'width:100%;height:90px;' : ''}" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" ${banner ? '' : 'data-ad-format="auto"'} data-full-width-responsive="true"></ins></div>`;
   }
@@ -40,6 +40,10 @@
     });
   }
   function sourceNotes(entity) {
+    if (entity?.references?.length) {
+      const links = entity.references.map(s => `<li><a href="${esc(s.url)}">${esc(s.label)}</a></li>`).join('');
+      return `<aside class="source-notes"><b>Sources and scope</b><div class="src-meta"><span>${esc(entity.scope)}</span> <span>Updated <time datetime="${esc(entity.lastUpdated)}">${esc(entity.lastUpdated)}</time></span></div><ul>${links}</ul><a href="/contact/">Report a correction</a></aside>`;
+    }
     if (entity?.releaseSources) {
       const links = entity.releaseSources.map((s) => `<li><a href="${esc(s.url)}">${esc(s.label)}</a></li>`).join('');
       return `<aside class="source-notes"><b>Developer sources</b><div class="src-meta">Guide updated <time datetime="${esc(entity.lastUpdated)}">${esc(entity.lastUpdated)}</time></div><ul>${links}</ul><a href="https://gamewikihub.com/news/#dwarf-fortress">More Dwarf Fortress news on GameWikiHub</a></aside>`;
@@ -159,7 +163,9 @@
     });
   }
   function renderRightNav() {
-    const tip = D.tips[Math.floor(Math.random() * D.tips.length)];
+    const steelPage = ['/industry/steel-production', '/guides/make-steel'].includes(route());
+    const tip = steelPage ? 'Each steel job needs one ordinary iron bar alongside the pig iron.'
+      : D.tips[Math.floor(Math.random() * D.tips.length)];
     const tipEl = document.getElementById('overseerTip') || (rightNav && rightNav.querySelector('.overseer-note'));
     if (tipEl) tipEl.textContent = tip;
   }

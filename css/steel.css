@@ -1,0 +1,49 @@
+.steel-tool {
+  container-type: inline-size;
+  margin: 20px 0 28px;
+  background: var(--black);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--gold);
+  padding: clamp(12px, 2vw, 22px);
+  scroll-margin-top: 100px;
+}
+.steel-tool [hidden] {display:none}
+.steel-tool h2 {font-size:24px}
+.steel-tool p {margin:8px 0 14px}
+.steel-tool fieldset {border:0; margin:0; padding:0; min-width:0}
+.steel-tool legend {padding:0; color:var(--gold); font-weight:bold; margin:6px 0}
+.steel-inputs, .steel-actions {display:grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap:12px; align-items:end}
+.steel-actions {margin:12px 0; grid-template-columns: minmax(0,2fr) minmax(0,1fr)}
+.steel-tool label, .steel-tool dt {color:var(--muted); font-size:14px; line-height:1.4}
+.steel-tool input, .steel-tool select, .steel-tool button {
+  display:block; min-height:44px; width:100%; margin:4px 0 0; padding:8px;
+  color:var(--text); background:var(--stone-2); border:1px solid var(--line-bright);
+  font:16px var(--font);
+}
+.steel-tool button {color:var(--gold); cursor:pointer; font-weight:700}
+.steel-tool button:hover {background:var(--granite)}
+.steel-tool :focus-visible {outline:2px solid var(--gold); outline-offset:2px}
+.steel-tool [aria-invalid="true"] {border-color:#ff9286}
+#steel-error, #steel-status[data-state="short"] {color:#ffad86}
+#steel-status[data-state="ready"] {color:#a2d899}
+.steel-tool .steel-note, #steel-limits {font-size:14px; color:var(--muted)}
+#steel-result {border-top:1px solid var(--line)}
+#steel-result h3 {margin-top:15px}
+#steel-result table {border-collapse:collapse; width:100%; font-size:15px; font-variant-numeric:tabular-nums}
+#steel-result caption {text-align:left; color:var(--gold); margin-bottom:6px}
+#steel-result th, #steel-result td {text-align:right; padding:7px 10px; border:1px solid var(--line)}
+#steel-result th:first-child {text-align:left}
+#steel-result thead, .steel-tool dl>div {background:var(--stone-2)}
+#steel-result td:last-child {color:#ffd39c; font-weight:700}
+.steel-tool dl {display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:4px; margin:10px 0}
+.steel-tool dl>div {padding:10px; display:flex; flex-direction:column; justify-content:space-between}
+.steel-tool dd {margin:4px 0 0; font-size:19px; color:var(--text); font-weight:700}
+@container (max-width:640px) {
+  .steel-inputs, .steel-tool dl {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steel-actions {grid-template-columns:1fr}
+  #steel-result th, #steel-result td {padding:6px 4px; font-size:14px}
+}
+@container (max-width:340px) {
+  .steel-inputs {grid-template-columns:1fr}
+  #steel-result th, #steel-result td {font-size:13px; padding:4px 3px}
+}

@@ -1,0 +1,46 @@
+<section class="steel-tool" id="steel-planner" aria-labelledby="steel-title">
+  <h2 id="steel-title">Steel batch planner</h2>
+  <p>Set the total you want to have after smelting. Count only stock available for this batch. Start with iron bars. Ore processing and forging need separate budgets.</p>
+  <noscript><p>Use the worked example below to plan a batch by hand.</p></noscript>
+  <form id="steel-form" hidden novalidate>
+    <fieldset>
+      <legend>Target and current stock</legend>
+      <div class="steel-inputs">
+        <label>Target steel bars<input type="number" name="target" value="5" inputmode="numeric" min="0" max="99999" step="1" required aria-describedby="steel-limits steel-error"></label>
+        <label>Steel bars on hand<input type="number" name="steel" value="1" inputmode="numeric" min="0" max="99999" step="1" required aria-describedby="steel-limits steel-error"></label>
+        <label>Iron bars<input type="number" name="iron" value="3" inputmode="numeric" min="0" max="99999" step="1" required aria-describedby="steel-limits steel-error"></label>
+        <label>Pig iron bars<input type="number" name="pig" value="1" inputmode="numeric" min="0" max="99999" step="1" required aria-describedby="steel-limits steel-error"></label>
+        <label>Flux stones<input type="number" name="flux" value="3" inputmode="numeric" min="0" max="99999" step="1" required aria-describedby="steel-limits steel-error"></label>
+        <label>Coke + charcoal bars<input type="number" name="fuel" value="5" inputmode="numeric" min="0" max="99999" step="1" required aria-describedby="steel-limits steel-error"></label>
+      </div>
+      <div class="steel-actions">
+        <label>Smelter for all jobs<select name="smelter" aria-describedby="steel-error"><option value="normal">Normal smelter</option><option value="magma">Magma smelter</option></select></label>
+        <button type="reset" class="btn">Reset example</button>
+      </div>
+      <p id="steel-limits">Use whole numbers from 0 to 99,999. Results update as you type.</p>
+    </fieldset>
+    <p role="alert" id="steel-error" hidden></p>
+  </form>
+  <div id="steel-result" role="status" aria-atomic="true" hidden>
+    <h3 id="steel-status"></h3>
+    <p id="steel-order"></p>
+    <table>
+      <caption>Materials for all planned jobs</caption>
+      <thead><tr><th scope="col">Material</th><th scope="col">Needed</th><th scope="col">Missing</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Iron bars</th><td data-result="ironNeeded"></td><td data-result="ironShort"></td></tr>
+        <tr><th scope="row">Flux stones</th><td data-result="fluxNeeded"></td><td data-result="fluxShort"></td></tr>
+        <tr><th scope="row">Fuel bars</th><td data-result="fuelNeeded"></td><td data-result="fuelShort"></td></tr>
+      </tbody>
+    </table>
+    <p id="steel-heat"></p>
+    <dl>
+      <div><dt>Pig iron jobs</dt><dd data-result="pigJobs"></dd></div>
+      <div><dt>Steel jobs</dt><dd data-result="steelJobs"></dd></div>
+      <div><dt>New steel bars</dt><dd data-result="steelMade"></dd></div>
+      <div><dt>Steel after jobs</dt><dd data-result="finalSteel"></dd></div>
+      <div><dt>Above target</dt><dd data-result="extra"></dd></div>
+    </dl>
+    <p class="steel-note">Totals assume every planned job finishes after you fill any shortages.</p>
+  </div>
+</section>
