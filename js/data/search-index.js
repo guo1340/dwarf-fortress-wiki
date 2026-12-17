@@ -104,13 +104,13 @@
       "title": "Fortress Design",
       "sub": "Fortress",
       "href": "/fortress/fortress-design",
-      "tags": "A fortress is a machine for routing dwarves, goods, danger and happiness. Vertical layouts District systems Industry wings Secure vaults Barracks"
+      "tags": "Start with a stair and one busy hallway. Plan where the brewer will pick up plants and empty barrels before you dig a larger workshop floor. Connected stairs A main hallway Space for a still Plant storage Empty barrels or pots Decide what belongs on the same floor Compare two trips before expanding Fix a still that ignores the barrels Keep the main route clear"
     },
     {
       "title": "Bedrooms and Happiness",
       "sub": "Fortress",
       "href": "/fortress/bedrooms-happiness",
-      "tags": "Good rooms are not decoration. They are stress control infrastructure. Room value Furniture quality Engravings Stress reduction Noble demands"
+      "tags": "Before digging another bedroom, check who owns the old one. A misplaced assignment can leave a dwarf without a room even when you have spare beds. A placed bed A Bedroom zone Doors for this plan Room ownership Furniture for storage Find the missing room Dig four rooms off one hallway Count households and check the result"
     },
     {
       "title": "Tavern Systems",
@@ -134,7 +134,7 @@
       "title": "Hospitals",
       "sub": "Fortress",
       "href": "/fortress/hospitals",
-      "tags": "A hospital without soap, thread and crutches is mostly a room where dwarves wait badly. Doctors Soap Sutures Crutches Recovery rooms"
+      "tags": "If a wounded dwarf is waiting, check where care stopped. An immobile patient outside may need a rescuer. A patient in bed may still need a diagnosis. Hospital location Patient beds Diagnosis coverage Orderlies Water and supplies Make the beds part of a hospital Check the next job Check the route to water Count the tables before making traction benches"
     },
     {
       "title": "Justice System",

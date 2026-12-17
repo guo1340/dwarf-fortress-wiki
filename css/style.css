@@ -343,6 +343,16 @@ aside li a:hover, aside li a.active { background: rgba(213,179,111,.09); border-
 .lead { color: #e0d1b8; font-size: 17px; max-width: 78ch; }
 .article p, .article li, .legal-page p, .legal-page li { max-width: 78ch; }
 .article-section { border-bottom: 1px solid rgba(213,179,111,.14); padding-bottom: 8px; }
+.article-section .layout-plan {
+  padding: 14px 8px;
+  border: 1px solid var(--line);
+  background: #100f0c;
+  color: var(--gold);
+  text-align: center;
+  font: 700 17px/1.22 ui-monospace, Consolas, monospace;
+  letter-spacing: .55em;
+  overflow-x: auto;
+}
 .article-section a, .legal-page a, .source-notes a { color: var(--gold); font-weight: 900; }
 .article-section a:hover, .legal-page a:hover, .source-notes a:hover { color: #ffe1a0; }
 .link-list { list-style: none; margin: 0; padding: 0; }

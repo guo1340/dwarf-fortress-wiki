@@ -165,6 +165,9 @@
   function renderRightNav() {
     const steelPage = ['/industry/steel-production', '/guides/make-steel'].includes(route());
     const guideNote = {
+      '/fortress/fortress-design': 'If the still can only draw from linked piles, check where the empty barrels are stored.',
+      '/fortress/bedrooms-happiness': 'Check for a second bedroom in the same name before digging another room.',
+      '/fortress/hospitals': 'Keep one table for surgery before making traction benches.',
       '/military/squad-setup': 'Check the current month’s orders before changing a quiet barracks.',
       '/military/armor': 'On the Equip screen, check whether the item is assigned and whether the soldier is wearing it.',
       '/military/defenses': 'Keep the bridge clear and watch it close before relying on the gate.',

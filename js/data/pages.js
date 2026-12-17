@@ -403,154 +403,154 @@
       "category": "fortress",
       "id": "fortress-design",
       "title": "Fortress Design",
-      "summary": "A fortress is a machine for routing dwarves, goods, danger and happiness.",
+      "summary": "Start with a stair and one busy hallway. Plan where the brewer will pick up plants and empty barrels before you dig a larger workshop floor.",
       "stats": [
-        "Vertical layouts",
-        "District systems",
-        "Industry wings",
-        "Secure vaults",
-        "Barracks"
+        "Connected stairs",
+        "A main hallway",
+        "Space for a still",
+        "Plant storage",
+        "Empty barrels or pots"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>A fortress is a machine for routing dwarves, goods, danger and happiness.</p>"
+          "h": "Decide what belongs on the same floor",
+          "body": "<p>For a small fort in dry rock, put the stair near the center of your working area. Dig a corridor two tiles wide past the landing. Give the still a side room and keep a strip of clear floor near it for supplies. Leave space on the far side of the hallway for the next workshop.</p><p>On the floor below, take a short branch off the same stair for <a href=\"/fortress/bedrooms-happiness/\">private bedrooms</a>. Keep this branch separate from the workshop route so haulers need no shortcut through the bedrooms.</p><p>When carving the stair, select the same footprint across at least two levels. Check that the upper level has a way down and the lower one a way up. If you see a warning about wet or warm stone, stop and inspect the next level before you dig further.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Compare two trips before expanding",
+          "body": "<p>Suppose your brewable plants sit 12 tiles from the still and empty barrels sit 8 tiles away. For this sketch, measure along straight, open corridors from the same starting tile. Count one return trip per input.</p><p>Fetching the plants and a barrel covers <strong>24 + 16 = 40 tiles</strong>. If you put a small supply of each four tiles away instead, the two trips total <strong>8 + 8 = 16 tiles</strong>. That saves the brewer 24 tiles per pair of trips.</p><p>Someone still has to refill those piles. If the brewer is waiting for supplies, follow a hauler from the source before moving another room. Check both routes. The shorter trip at the still may mean a longer one for the hauler.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Vertical layouts",
-            "District systems",
-            "Industry wings",
-            "Secure vaults",
-            "Barracks"
-          ]
+          "h": "Fix a still that ignores the barrels",
+          "body": "<p>Try one <strong>Brew drink from plant</strong> job with a brewable plant and an available empty barrel or watertight large pot. Start with the nearby piles unlinked. Check that a brewer can get to both inputs.</p><p>If the plant pile is set to give to the still, that workshop only draws inputs from piles linked to supply it. A barrel in an unlinked pile can be right outside the door and still be unavailable. Link a pile that supplies empty containers as well, or remove the input restriction. Then try the same job again.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Keep the main route clear",
+          "body": "<p>If dwarves keep cutting through a work area, give them a direct hallway first. Then try High traffic on the hall and Low on the shortcut. A dwarf can still cross a Restricted tile to complete a job. Caravans and animals choose their own paths. Use a <a href=\"/military/defenses/\">physical barrier</a> where a route actually needs to close.</p>"
         }
       ],
       "related": [
         {
-          "label": "Vertical layouts",
-          "href": "/fortress"
+          "href": "/industry/brewing",
+          "label": "Check what the brewer needs"
         },
         {
-          "label": "District systems",
-          "href": "/fortress"
+          "href": "/fortress/bedrooms-happiness",
+          "label": "Dig a four-room sleeping wing"
         },
         {
-          "label": "Industry wings",
-          "href": "/fortress"
+          "href": "/fortress/hospitals",
+          "label": "Place a hospital near water"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Fortress mode, unmodded PC, 53.17. The layout and travel distances are examples. The comparison excludes refilling stockpiles, waiting and travel between floors.",
+      "references": [
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Stairs",
+          "label": "Stairs · mining between levels and warnings"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Traffic",
+          "label": "Traffic · hallway widths, priorities and limits"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Bedroom",
+          "label": "Bedroom · travel distance and multiple levels"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Workshop",
+          "label": "Workshop · fetching materials and work time"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Stockpile",
+          "label": "Stockpile · input links and the barrel problem"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Still",
+          "label": "Still · brewing jobs and usable containers"
+        },
+        {
+          "url": "https://www.bay12games.com/dwarves/",
+          "label": "Bay 12 Games · release notes for 53.17"
+        }
       ]
     },
     {
       "category": "fortress",
       "id": "bedrooms-happiness",
       "title": "Bedrooms and Happiness",
-      "summary": "Good rooms are not decoration. They are stress control infrastructure.",
+      "summary": "Before digging another bedroom, check who owns the old one. A misplaced assignment can leave a dwarf without a room even when you have spare beds.",
       "stats": [
-        "Room value",
-        "Furniture quality",
-        "Engravings",
-        "Stress reduction",
-        "Noble demands"
+        "A placed bed",
+        "A Bedroom zone",
+        "Doors for this plan",
+        "Room ownership",
+        "Furniture for storage"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Good rooms are not decoration. They are stress control infrastructure.</p>"
+          "h": "Find the missing room",
+          "body": "<p>A bed sitting in a workshop cannot take a sleeper. Build the bed in place and draw a <strong>Bedroom</strong> zone around it. A dwarf without a bedroom can claim an unowned one by sleeping there. You can also choose the owner yourself.</p><p>When moving a resident, check the old room as well. Assigning a new bedroom can leave the previous one in the same dwarf’s name. Release the old assignment before cutting a fresh room for someone else.</p><p>For a sudden wave of migrants, designate a <strong>Dormitory</strong> over a group of spare beds while you prepare private rooms. It offers shared sleeping space, but a dwarf can still have a bad thought about lacking a proper room.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Dig four rooms off one hallway",
+          "body": "<p>Each room below has a two-by-two interior. The two open rows in the middle form a hall running left to right. Each door opens onto that hall.</p><pre class=\"layout-plan\" aria-label=\"Four two-by-two bedrooms with individual doors on a central hallway\">#######\n#BC#BC#\n#H.#H.#\n##D##D#\n.......\n.......\n##D##D#\n#H.#H.#\n#BC#BC#\n#######</pre><p><strong>#</strong> is wall, <strong>.</strong> is open floor and <strong>D</strong> is a door. Place a bed at <strong>B</strong>. Save <strong>C</strong> for a cabinet to hold clothes and <strong>H</strong> for a chest to hold other belongings.</p><p>Build four beds and four doors first. Select <strong>Bedroom</strong>, switch to <strong>Multi</strong> and drag over the block. Check for four separate zones. If one is missing, look for an open gap in its walls, a missing door or a bed that never got built.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Room value",
-            "Furniture quality",
-            "Engravings",
-            "Stress reduction",
-            "Noble demands"
-          ]
-        },
-        {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Count households and check the result",
+          "body": "<p>Four single adults can each have a room here. A married couple can share one room and bed. If that couple joins the four singles, you need five rooms for six adults. Add one room or check for an unused assignment elsewhere.</p><p>A good bedroom can give a pleasant thought after sleep. Check the resident’s thoughts to see how they reacted. If the problem is room quality, look for a red <strong>Overlapping</strong> label before placing better furniture. Rooms can share a wall, but overlapping floor space can wipe out their value.</p><p>For a noble, compare the bedroom and furniture shown in the nobles menu with what the position requires. The compact design above is a starting point for ordinary residents.</p>"
         }
       ],
       "related": [
         {
-          "label": "Room value",
-          "href": "/fortress"
+          "href": "/fortress/fortress-design",
+          "label": "Connect bedrooms to the stair"
         },
         {
-          "label": "Furniture quality",
-          "href": "/fortress"
-        },
-        {
-          "label": "Engravings",
-          "href": "/fortress"
+          "href": "/fortress/hospitals",
+          "label": "Keep patient beds separate"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Fortress mode, unmodded PC, 53.17. Example for civilian households. The four-room plan assumes ordinary adults. Personal reactions can differ.",
+      "references": [
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Bedroom",
+          "label": "Bedroom · placement, ownership and sharing"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Zone",
+          "label": "Zone · Multi, furniture, room value and overlapping floors"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Dormitory",
+          "label": "Dormitory · temporary shared sleeping space"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Thought",
+          "label": "Thought · sleeping conditions and room quality"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Bed",
+          "label": "Bed · building and sleeping"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Noble",
+          "label": "Noble · required rooms and furniture"
+        },
+        {
+          "url": "https://www.bay12games.com/dwarves/",
+          "label": "Bay 12 Games · release notes for 53.17"
+        }
       ]
     },
     {
@@ -788,77 +788,81 @@
       "category": "fortress",
       "id": "hospitals",
       "title": "Hospitals",
-      "summary": "A hospital without soap, thread and crutches is mostly a room where dwarves wait badly.",
+      "summary": "If a wounded dwarf is waiting, check where care stopped. An immobile patient outside may need a rescuer. A patient in bed may still need a diagnosis.",
       "stats": [
-        "Doctors",
-        "Soap",
-        "Sutures",
-        "Crutches",
-        "Recovery rooms"
+        "Hospital location",
+        "Patient beds",
+        "Diagnosis coverage",
+        "Orderlies",
+        "Water and supplies"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>A hospital without soap, thread and crutches is mostly a room where dwarves wait badly.</p>"
+          "h": "Make the beds part of a hospital",
+          "body": "<p>Draw a <strong>Meeting Area</strong> over the treatment space. Use the plus button to assign a location, select <strong>Hospital</strong> and create one. If this is an extension, choose the existing hospital instead. Open its details and check the equipment counts.</p><p>Place beds inside the zone for resting patients. Put a table nearby for operations and a chest inside the zone for reserved supplies. A hospital can draw on supplies elsewhere, too. If the chest is empty, check both the requested quantities and whether a dwarf can reach the stock.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Check the next job",
+          "body": "<p><strong>The patient is still outside.</strong> Check the path back and the Orderlies work detail. Recovering wounded is part of that detail by default. If the route is dangerous, secure it before sending more dwarves through.</p><p><strong>The patient is in bed but has no treatment plan.</strong> Check the chief medical dwarf on the nobles screen. Then check the occupations at this hospital. Assign a doctor or diagnostician who can examine the patient. Appointing a chief alone does not tell you who is available to diagnose.</p><p><strong>A procedure is listed but nobody starts.</strong> Open the patient’s health screen. Check the relevant staff and supplies together. A doctor can perform surgery or set bones. The default Orderlies detail covers suturing and dressing wounds. Look for thread for sutures and cloth for dressings. If you use a burrow for staff, check that it includes those supplies.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Doctors",
-            "Soap",
-            "Sutures",
-            "Crutches",
-            "Recovery rooms"
-          ]
+          "h": "Check the route to water",
+          "body": "<p>Patients need fresh water to drink, even in a fort stocked with alcohol. Make a safe source and a usable bucket accessible. The Orderlies detail also covers feeding patients. Keep soap available for wound cleaning to reduce infection risk.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Count the tables before making traction benches",
+          "body": "<p>For a small ward, suppose you want one operating table and two traction benches. Each bench holds one patient at a time for immobilization. At a mechanic’s workshop, each bench takes one table, one mechanism and either a rope or a chain.</p><p>Start with <strong>three tables</strong>, two mechanisms and two ropes, or substitute a chain for either rope. Building the two benches consumes two of the tables. If you started with only two, you would have no separate operating table left. Place the finished benches inside the hospital and check the equipment count again.</p>"
         }
       ],
       "related": [
         {
-          "label": "Doctors",
-          "href": "/fortress"
+          "href": "/fortress/fortress-design",
+          "label": "Check material routes"
         },
         {
-          "label": "Soap",
-          "href": "/fortress"
-        },
-        {
-          "label": "Sutures",
-          "href": "/fortress"
+          "href": "/fortress/bedrooms-happiness",
+          "label": "Plan beds for the rest of the fort"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Fortress mode, unmodded PC, 53.17. Example ward for dwarves. The furniture count is a shopping list. The community health reference also lists unresolved treatment bugs.",
+      "references": [
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Health_care",
+          "label": "Health care · hospital setup, duties, treatment and supplies"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Location",
+          "label": "Location · assign an area and inspect its contents"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Chief_medical_dwarf",
+          "label": "Chief medical dwarf · appointment and responsibilities"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Labor",
+          "label": "Labor · default Orderlies work detail"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Water",
+          "label": "Water · drinking for wounded dwarves"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Soap",
+          "label": "Soap · wound cleaning"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Mechanic%27s_workshop",
+          "label": "Mechanic’s workshop · traction bench ingredients"
+        },
+        {
+          "url": "https://www.bay12games.com/dwarves/",
+          "label": "Bay 12 Games · release notes for 53.17"
+        }
       ]
     },
     {
