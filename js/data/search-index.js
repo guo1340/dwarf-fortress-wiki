@@ -422,7 +422,7 @@
       "title": "Best Fortress Layouts",
       "sub": "Guides",
       "href": "/guides/best-fortress-layouts",
-      "tags": "The best layout reduces hauling, isolates danger and lets industries expand. Central stairs Stockpile rings Industry wings Residential zones Defense layers"
+      "tags": "Plan an eight-bedroom wing around a hallway or split it across two floors. Compare tile counts, doors, stairs and access before digging. Eight private rooms One bed per room Two-tile hallway Matching stairs Separate wagon route One long hall or two short floors? Sketch four doors on each side Split the plan across two levels Trace the routes before you expand"
     },
     {
       "title": "How to Survive First Winter",
@@ -434,7 +434,7 @@
       "title": "Best Embark Locations",
       "sub": "Guides",
       "href": "/guides/best-embark-locations",
-      "tags": "A good embark gives you resources, safety and interesting problems in the right order. Flux Trees Water Magma Neighbors"
+      "tags": "Choose a first fortress site by comparing soil, trees, surroundings and aquifers. Decide when iron and flux are worth a harder dig. Local map tiles Soil depth Trees for beds Aquifer type Iron and flux Pick a site for the first job Check the tiles inside the rectangle Decide how much water work to accept Break a tie between two sites"
     },
     {
       "title": "How to Make Your First Steel Bars",
@@ -473,10 +473,10 @@
       "tags": "Lava solves fuel and creates new ways to regret geometry. Magma forges Pumps Channels Safety Moats"
     },
     {
-      "title": "How to Handle Forgotten Beasts",
+      "title": "Forgotten Beasts and Cavern Defense",
       "sub": "Guides",
       "href": "/guides/forgotten-beasts",
-      "tags": "Forgotten beasts demand identification before heroics. Materials Syndromes Quarantine Military response Cages"
+      "tags": "A forgotten beast has arrived. Check its attack, find every route into the fortress and decide whether you can close the cavern safely. Read the attack warning Find the workers Trace cavern openings Check the bridge Review military orders Read the attack before sending a squad Check civilian jobs and military orders Close the route while the bridge is clear Look for the opening you missed"
     },
     {
       "title": "Starter Fortress Blueprint",

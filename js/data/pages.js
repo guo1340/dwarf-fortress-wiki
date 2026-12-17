@@ -4473,77 +4473,85 @@
       "category": "guides",
       "id": "best-fortress-layouts",
       "title": "Best Fortress Layouts",
-      "summary": "The best layout reduces hauling, isolates danger and lets industries expand.",
+      "summary": "Plan an eight-bedroom wing around a hallway or split it across two floors. Compare tile counts, doors, stairs and access before digging.",
       "stats": [
-        "Central stairs",
-        "Stockpile rings",
-        "Industry wings",
-        "Residential zones",
-        "Defense layers"
+        "Eight private rooms",
+        "One bed per room",
+        "Two-tile hallway",
+        "Matching stairs",
+        "Separate wagon route"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>The best layout reduces hauling, isolates danger and lets industries expand.</p>"
+          "h": "One long hall or two short floors?",
+          "body": "<p>Use a <strong>single hallway</strong> if you have a clear stretch of rock and want to see every bedroom at once. Split the rooms between <strong>two floors</strong> if an existing stair makes a shorter wing easier to fit. Either way, keep the main workshop route outside the bedrooms.</p><p>Start with a sketch for eight rooms. The dimensions below are design choices. Count the open floors of the rooms and hallway separately from doors, connecting stairs and walls.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Sketch four doors on each side",
+          "body": "<p>Make each room two tiles wide along the hall and three tiles deep. Four rooms in a row need eight tiles of room frontage and three single-tile dividing walls. Run an <strong>11-tile hall</strong> between two facing rows, two tiles wide. Reserve a wall between the hall and each row, with one doorway per room.</p><p>Eight rooms use 48 interior tiles. The hall occupies 22 more. That gives <strong>70 floor tiles</strong> before doorways and stairs. Place a bed in each room and designate separate bedroom zones. If a room stays empty, <a href=\"/fortress/bedrooms-happiness/\">check who owns the bedroom</a>.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Central stairs",
-            "Stockpile rings",
-            "Industry wings",
-            "Residential zones",
-            "Defense layers"
-          ]
+          "h": "Split the plan across two levels",
+          "body": "<p>Put two rooms on each side per floor. Two room fronts and one divider need five tiles of hall length. At two tiles wide that is ten hallway tiles per floor. Across both levels you have the same 48 bedroom tiles plus 20 hallway tiles, or <strong>68 floor tiles</strong>.</p><p>The difference is just two tiles before stair access. Check that the lower stair goes up and the upper one leads down at the same position. Choose this plan for the shorter footprint when you already have a stair nearby.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Trace the routes before you expand",
+          "body": "<p>Trace three trips on the plan. Can a dwarf reach every bedroom from the stair? Can a worker carry materials from a stockpile to a workshop without using the bedroom hall? Can a caravan wagon reach the depot without stairs? Wagons need ramps for changes in elevation.</p><p>If the bedroom hall is the only path to the workshops, sketch a separate <a href=\"/fortress/fortress-design/\">stockpile and workshop route</a>. Before extending a stair into the caverns, decide where a <a href=\"/military/defenses/\">raising bridge</a> could close the approach during a <a href=\"/guides/forgotten-beasts/\">forgotten beast encounter</a>.</p>"
         }
       ],
       "related": [
         {
-          "label": "Central stairs",
-          "href": "/guides"
+          "label": "Check bedroom ownership",
+          "href": "/fortress/bedrooms-happiness"
         },
         {
-          "label": "Stockpile rings",
-          "href": "/guides"
+          "label": "Plan workshop hauling routes",
+          "href": "/fortress/fortress-design"
         },
         {
-          "label": "Industry wings",
-          "href": "/guides"
+          "label": "Test a raising bridge",
+          "href": "/military/defenses"
+        },
+        {
+          "label": "Respond to a forgotten beast",
+          "href": "/guides/forgotten-beasts"
+        },
+        {
+          "label": "Compare embark sites",
+          "href": "/guides/best-embark-locations"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Fortress mode, unmodded PC 53.17. Two original eight-room plans. Floor counts exclude doorways, walls, approaches and stairs.",
+      "references": [
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Bedroom",
+          "label": "Dwarf Fortress Wiki · Placed beds and bedroom zones"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Bedroom_design",
+          "label": "Dwarf Fortress Wiki · Room shapes and door placement"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Stairs",
+          "label": "Dwarf Fortress Wiki · Connections between floors and wagon access"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Design_strategies",
+          "label": "Dwarf Fortress Wiki · Workshop and stockpile placement"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Bridge",
+          "label": "Dwarf Fortress Wiki · Raising bridges as barriers"
+        },
+        {
+          "url": "https://www.bay12games.com/dwarves/",
+          "label": "Bay 12 Games · PC release history"
+        }
       ]
     },
     {
@@ -4635,77 +4643,81 @@
       "category": "guides",
       "id": "best-embark-locations",
       "title": "Best Embark Locations",
-      "summary": "A good embark gives you resources, safety and interesting problems in the right order.",
+      "summary": "Choose a first fortress site by comparing soil, trees, surroundings and aquifers. Decide when iron and flux are worth a harder dig.",
       "stats": [
-        "Flux",
-        "Trees",
-        "Water",
-        "Magma",
-        "Neighbors"
+        "Local map tiles",
+        "Soil depth",
+        "Trees for beds",
+        "Aquifer type",
+        "Iron and flux"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>A good embark gives you resources, safety and interesting problems in the right order.</p>"
+          "h": "Pick a site for the first job",
+          "body": "<p>For a first fortress, look for <strong>Calm surroundings, trees, soil and no listed aquifer</strong>. That combination makes it easier to cut wood for beds and dig a farm before you tackle water management. Calm is a low-savagery, neutral setting. You can still encounter danger.</p><p>If your first goal is a workshop that turns local ore into steel, add iron ore and flux stone to the checklist. Keep two candidate sites on your list until you have compared the ground under both.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Check the tiles inside the rectangle",
+          "body": "<p>Hover over the local map one tile at a time. A single embark can cross biome boundaries. At the default four tiles by four, that gives you 16 tiles to check. Mark where the trees and soil overlap with your intended entrance.</p><p>Read the soil depth in the site information. Deep soil gives you room to dig an <a href=\"/industry/farming/\">underground farm</a> without first irrigating stone. Check where your <a href=\"/guides/best-fortress-layouts/\">first bedrooms</a> will go before you fill that space with workshops.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Flux",
-            "Trees",
-            "Water",
-            "Magma",
-            "Neighbors"
-          ]
+          "h": "Decide how much water work to accept",
+          "body": "<ul><li><strong>Light aquifer.</strong> Water seeps in slowly. If you want to learn how to get through one, plan to dig and wall off one level at a time.</li><li><strong>Heavy aquifer.</strong> Water enters quickly. Consider moving the embark if the first project depends on digging straight down.</li><li><strong>Varied aquifer.</strong> Both types occur in the rectangle. Check each tile before choosing where to dig.</li></ul><p>A neighboring biome can introduce water-bearing terrain near a boundary. Treat the map as a planning aid and check the actual dig.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Break a tie between two sites",
+          "body": "<p>Imagine two wooded sites with soil. A shows no aquifer and no local flux. B shows a heavy aquifer, iron ore and flux. Pick A to practice farming and housing. Consider B if you already have a way through the water and want to <a href=\"/guides/make-steel/\">smelt local steel</a>.</p><p>The ore and flux labels only answer part of the supply question. You still need coke or charcoal for the reactions. Use the <a href=\"/industry/steel-production/\">steel calculator</a> to check your fuel budget before committing to the larger project.</p>"
         }
       ],
       "related": [
         {
-          "label": "Flux",
-          "href": "/guides"
+          "label": "Set up underground farming",
+          "href": "/industry/farming"
         },
         {
-          "label": "Trees",
-          "href": "/guides"
+          "label": "Plan a bedroom wing",
+          "href": "/guides/best-fortress-layouts"
         },
         {
-          "label": "Water",
-          "href": "/guides"
+          "label": "Plan workshop hauling routes",
+          "href": "/fortress/fortress-design"
+        },
+        {
+          "label": "Make the first steel bars",
+          "href": "/guides/make-steel"
+        },
+        {
+          "label": "Steel calculator",
+          "href": "/industry/steel-production"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Fortress mode, unmodded PC 53.17. First-site checklist with two hypothetical map choices.",
+      "references": [
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Embark",
+          "label": "Dwarf Fortress Wiki · Site details, local biomes and resources"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Surroundings",
+          "label": "Dwarf Fortress Wiki · Calm and other surroundings"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Aquifer",
+          "label": "Dwarf Fortress Wiki · Light, heavy and varied aquifers"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Steel",
+          "label": "Dwarf Fortress Wiki · Iron, flux and fuel"
+        },
+        {
+          "url": "https://www.bay12games.com/dwarves/",
+          "label": "Bay 12 Games · PC release history"
+        }
       ]
     },
     {
@@ -5186,78 +5198,86 @@
     {
       "category": "guides",
       "id": "forgotten-beasts",
-      "title": "How to Handle Forgotten Beasts",
-      "summary": "Forgotten beasts demand identification before heroics.",
+      "title": "Forgotten Beasts and Cavern Defense",
+      "summary": "A forgotten beast has arrived. Check its attack, find every route into the fortress and decide whether you can close the cavern safely.",
       "stats": [
-        "Materials",
-        "Syndromes",
-        "Quarantine",
-        "Military response",
-        "Cages"
+        "Read the attack warning",
+        "Find the workers",
+        "Trace cavern openings",
+        "Check the bridge",
+        "Review military orders"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Forgotten beasts demand identification before heroics.</p>"
+          "h": "Read the attack before sending a squad",
+          "body": "<p>Start with the beast’s description. Forgotten beasts vary in material, movement and special attacks. For a first response, look for <strong>webs, deadly dust or flight</strong> and check where your workers are relative to the beast.</p><ul><li><strong>Webs.</strong> Keep melee soldiers back. Webs can leave them helpless in close combat.</li><li><strong>Deadly dust.</strong> Avoid gathering dwarves in the approach. Dust can throw them around and expose them to harmful syndromes.</li><li><strong>Flight.</strong> Inspect open space above the route as well as the floor.</li></ul>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Check civilian jobs and military orders",
+          "body": "<p>If you have an interior burrow, check that it is active and that the intended civilians are assigned. It restricts which jobs they will take. Check their actual positions before you seal anything.</p><p>Active military orders can override burrow assignments. Review the <a href=\"/military/squad-setup/\">squad’s orders</a> for training or combat on the cavern side of the gate. Look for anyone still outside the barrier before operating it.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Materials",
-            "Syndromes",
-            "Quarantine",
-            "Military response",
-            "Cages"
-          ]
+          "h": "Close the route while the bridge is clear",
+          "body": "<p>A raised bridge forms a wall one level high along its selected edge. Keep the span clear and close it early. A forgotten beast standing on the bridge can prevent it from rising. Confirm the position of the wall before assuming the route is closed.</p><p>A locked door is a poor fallback. Forgotten beasts can destroy buildings, including doors. They normally avoid traps, so an ordinary cage trap in the hallway is a risky last line of defense. Review the <a href=\"/military/defenses/\">bridge and lever setup</a> before the next breach.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Look for the opening you missed",
+          "body": "<p>Imagine the only two entrances are a gated hallway and a mining stair. Raising the gate leaves the stair open. Trace it through every level of your <a href=\"/guides/best-fortress-layouts/\">fortress layout</a>. With a flying beast, check for an open shaft above either entrance as well.</p><p>If you cannot account for every opening, keep workers away from the exposed side. If the beast is isolated, leave the barrier in place while you check on casualties and <a href=\"/fortress/hospitals/\">prepare the hospital</a>.</p>"
         }
       ],
       "related": [
         {
-          "label": "Materials",
-          "href": "/guides"
+          "label": "Test a raising bridge",
+          "href": "/military/defenses"
         },
         {
-          "label": "Syndromes",
-          "href": "/guides"
+          "label": "Check squad orders",
+          "href": "/military/squad-setup"
         },
         {
-          "label": "Quarantine",
-          "href": "/guides"
+          "label": "Prepare a hospital",
+          "href": "/fortress/hospitals"
+        },
+        {
+          "label": "Plan a bedroom wing",
+          "href": "/guides/best-fortress-layouts"
+        },
+        {
+          "label": "Plan workshop hauling routes",
+          "href": "/fortress/fortress-design"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Fortress mode, unmodded PC 53.17. Cavern containment with an existing gate. The two-entrance example assumes a walking beast.",
+      "references": [
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Forgotten_beast",
+          "label": "Dwarf Fortress Wiki · Attacks, trap avoidance and bridge limits"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Cavern",
+          "label": "Dwarf Fortress Wiki · Cavern arrivals"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Burrow",
+          "label": "Dwarf Fortress Wiki · Job limits and military orders"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Bridge",
+          "label": "Dwarf Fortress Wiki · Raising direction and clearance"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Door",
+          "label": "Dwarf Fortress Wiki · Locked doors and building destroyers"
+        },
+        {
+          "url": "https://www.bay12games.com/dwarves/",
+          "label": "Bay 12 Games · PC release history"
+        }
       ]
     },
     {

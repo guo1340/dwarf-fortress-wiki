@@ -165,6 +165,9 @@
   function renderRightNav() {
     const steelPage = ['/industry/steel-production', '/guides/make-steel'].includes(route());
     const guideNote = {
+      '/guides/best-embark-locations': 'Check each local tile before choosing where to dig through an aquifer.',
+      '/guides/best-fortress-layouts': 'Count the dividing walls when you mark the length of the bedroom hall.',
+      '/guides/forgotten-beasts': 'Check the mining stairs as well as the gate for a route out of the caverns.',
       '/fortress/fortress-design': 'If the still can only draw from linked piles, check where the empty barrels are stored.',
       '/fortress/bedrooms-happiness': 'Check for a second bedroom in the same name before digging another room.',
       '/fortress/hospitals': 'Keep one table for surgery before making traction benches.',
