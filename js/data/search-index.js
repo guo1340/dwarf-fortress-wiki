@@ -152,19 +152,19 @@
       "title": "Farming Guide",
       "sub": "Industry",
       "href": "/industry/farming",
-      "tags": "Farming is the base layer of food, drink, cloth and survival. Plump helmets Surface farming Underground farming Fertilizer Crop planning"
+      "tags": "Plant plump helmets on subterranean soil or muddy stone. Set each season separately and save enough spawn to replant the plot. Subterranean soil or mud Plump helmet spawn An available planter A crop for this season Find ground that can grow plump helmets Budget spawn for the first planting Keep the next crop out of the kitchen When a planter reports missing seeds When extra tiles cost no extra potash"
     },
     {
       "title": "Brewing Guide",
       "sub": "Industry",
       "href": "/industry/brewing",
-      "tags": "A fortress without alcohol is a fortress writing its own obituary. Still setup Booze chains Plant stockpiles Barrels Tavern supply"
+      "tags": "Each plump helmet yields five drinks at a still. Count the plant stacks as well as the mushrooms to work out how many empty containers you need. A still A brewer Brewable plants Empty barrels or watertight large pots Make a first batch of dwarven wine Why six mushrooms can need two barrels Read a cancelled brewing job Check what the kitchen took"
     },
     {
       "title": "Cooking Guide",
       "sub": "Industry",
       "href": "/industry/cooking",
-      "tags": "Prepared meals create value, mood support and trade goods when the pantry is organized. Kitchens Prepared meals Ingredient control Seeds Trade value"
+      "tags": "Protect seeds and drinks in Labor → Kitchen, then match the meal order to the number of available stacks. Every recipe needs at least one solid ingredient. A kitchen A dwarf with Cooking labour At least two eligible stacks One or more solid ingredients Protect next season’s supplies first Choose an order by counting stacks What three stacks can make When an order fails"
     },
     {
       "title": "Smithing Guide",

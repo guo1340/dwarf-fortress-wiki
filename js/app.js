@@ -164,8 +164,13 @@
   }
   function renderRightNav() {
     const steelPage = ['/industry/steel-production', '/guides/make-steel'].includes(route());
+    const foodNote = {
+      '/industry/farming': 'Check the crop selection for each season before expanding a plot.',
+      '/industry/brewing': 'Count empty barrels or watertight pots before queuing more brewing jobs.',
+      '/industry/cooking': 'Reserve your planting stock before giving the kitchen a repeat order.'
+    }[route()];
     const tip = steelPage ? 'Each steel job needs one ordinary iron bar alongside the pig iron.'
-      : D.tips[Math.floor(Math.random() * D.tips.length)];
+      : foodNote || D.tips[Math.floor(Math.random() * D.tips.length)];
     const tipEl = document.getElementById('overseerTip') || (rightNav && rightNav.querySelector('.overseer-note'));
     if (tipEl) tipEl.textContent = tip;
   }

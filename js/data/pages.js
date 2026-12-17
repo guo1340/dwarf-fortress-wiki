@@ -1019,231 +1019,244 @@
       "category": "industry",
       "id": "farming",
       "title": "Farming Guide",
-      "summary": "Farming is the base layer of food, drink, cloth and survival.",
+      "summary": "Plant plump helmets on subterranean soil or muddy stone. Set each season separately and save enough spawn to replant the plot.",
       "stats": [
-        "Plump helmets",
-        "Surface farming",
-        "Underground farming",
-        "Fertilizer",
-        "Crop planning"
+        "Subterranean soil or mud",
+        "Plump helmet spawn",
+        "An available planter",
+        "A crop for this season"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Farming is the base layer of food, drink, cloth and survival.</p>"
+          "h": "Find ground that can grow plump helmets",
+          "body": "<p>Dig into a soil layer that has never been open to the sky. If you are working in rock, look for a floor already covered in mud. Bare stone cannot support a farm plot. Choose <strong>Build → Workshops → Farming → Farm Plot</strong> and mark the opposite corners of a small rectangle.</p><p>If the crop list looks wrong, check whether the tiles count as above ground or subterranean. A roof over a former surface field does not turn it into mushroom ground. A plot that straddles the boundary can offer a crop that grows on only part of the plot.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Budget spawn for the first planting",
+          "body": "<p>One planted tile uses one seed. Plump helmet seeds are called <strong>spawn</strong>. A 3 × 3 plot has nine tiles. With seven accessible spawn you can plant at most seven of them before more spawn arrives. If you prefer a full field and a spare, start with 2 × 3 tiles instead. Six can be planted and one spawn stays in reserve.</p><p>Once the plot is built, click it and choose plump helmets for each season you want to use. They can grow in all four. A fallow season leaves the plot idle. Check <strong>Labor → Kitchen → Seeds</strong> for your stock, then make sure a planter can reach it.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Plump helmets",
-            "Surface farming",
-            "Underground farming",
-            "Fertilizer",
-            "Crop planning"
-          ]
+          "h": "Keep the next crop out of the kitchen",
+          "body": "<p>In the Kitchen tab, disable cooking for both plump helmets and their spawn. Leave brewing enabled. Eating the mushrooms raw or <a href=\"/industry/brewing/\">brewing them into wine</a> can return spawn, subject to seed limits. <a href=\"/industry/cooking/\">Cooking the mushrooms</a> gives you no spawn back.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
+          "h": "When a planter reports missing seeds",
+          "body": "<ul><li><strong>No seedlings anywhere.</strong> Check the current season, the Planters work detail and the route to the plot. Look for a forbidden seed bag or a locked door.</li><li><strong>The count looks high enough.</strong> A hauler may have the whole bag in transit. Watch where it goes before you order extra seed. If this keeps happening, try a seed stockpile near the farm with its barrel limit set to zero. That removes the barrel from the trip, though a bag can still be busy.</li></ul>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "When extra tiles cost no extra potash",
+          "body": "<p>Fertilizer is optional. For one application, divide the plot area by four, discard the fraction and add one potash. A 3 × 4 plot needs four potash. So does a 3 × 5 plot. A 4 × 4 plot needs five. If you have four potash and fifteen spawn, the 3 × 5 rectangle lets you fertilize all fifteen tiles. The calculation covers input costs. The harvest also depends on planting skill and growing conditions.</p>"
         }
       ],
       "related": [
         {
-          "label": "Plump helmets",
-          "href": "/industry"
+          "label": "Brewing Guide",
+          "href": "/industry/brewing"
         },
         {
-          "label": "Surface farming",
-          "href": "/industry"
+          "label": "Cooking Guide",
+          "href": "/industry/cooking"
         },
         {
-          "label": "Underground farming",
-          "href": "/industry"
+          "label": "Survive First Winter",
+          "href": "/guides/survive-first-winter"
+        },
+        {
+          "label": "Ultimate Food Guide",
+          "href": "/guides/ultimate-food-guide"
+        },
+        {
+          "label": "First Fortress Tutorial",
+          "href": "/beginner-guide/first-fortress-tutorial"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Fortress mode · Unmodded PC · Dwarf Fortress Wiki’s 53.17 branch",
+      "references": [
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Farming",
+          "label": "Farm plots, crop selection and the potash table"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Plump_helmet",
+          "label": "Plump helmets, spawn and dwarven wine"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Seed",
+          "label": "Seed production, caps and hauling conflicts"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Kitchen",
+          "label": "Kitchen permissions, meal recipes and storage"
+        }
       ]
     },
     {
       "category": "industry",
       "id": "brewing",
       "title": "Brewing Guide",
-      "summary": "A fortress without alcohol is a fortress writing its own obituary.",
+      "summary": "Each plump helmet yields five drinks at a still. Count the plant stacks as well as the mushrooms to work out how many empty containers you need.",
       "stats": [
-        "Still setup",
-        "Booze chains",
-        "Plant stockpiles",
-        "Barrels",
-        "Tavern supply"
+        "A still",
+        "A brewer",
+        "Brewable plants",
+        "Empty barrels or watertight large pots"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>A fortress without alcohol is a fortress writing its own obituary.</p>"
+          "h": "Make a first batch of dwarven wine",
+          "body": "<p>Build a still under <strong>Workshops → Farming</strong>. Have a dwarf available for Brewing and an empty barrel or watertight large pot in reach. Open <strong>Labor → Kitchen</strong> and make sure plump helmets are allowed for brewing. Disable cooking for them if you need the next crop.</p><p>At the still, add <strong>Brew drink from plant</strong>. Plump helmets use the plant job. Fruit has a separate task and honey uses Make mead. If other plants are also eligible, check what the brewer actually took before predicting which drink you will get.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Why six mushrooms can need two barrels",
+          "body": "<p>One brewing job takes one plant stack and puts its output into one empty container. Each mushroom in the stack yields five units of dwarven wine. Consider these two arrangements of the same harvest, with no containers emptied or reused during brewing.</p><ul><li><strong>One stack of six.</strong> One job produces 30 drinks in one container.</li><li><strong>A stack of four and a stack of two.</strong> Two jobs produce 20 and 10 drinks in separate containers. The total is still 30.</li></ul><p>With just one empty barrel and split stacks, only one of those jobs can finish before another container becomes available. If the smaller stack goes first, you have 10 drinks, even though you started with enough plants for 30.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Still setup",
-            "Booze chains",
-            "Plant stockpiles",
-            "Barrels",
-            "Tavern supply"
-          ]
+          "h": "Read a cancelled brewing job",
+          "body": "<ol><li><strong>No plant.</strong> Check that the stack has not rotted, that brewing is allowed and that you chose the plant task. Check the <a href=\"/industry/farming/\">farm plot</a> if the latest crop never arrived.</li><li><strong>No container.</strong> Count empties. A barrel with some drink left in it cannot receive the next batch.</li><li><strong>Everything seems to be in stock.</strong> Inspect stockpiles set to give to this still. Once you restrict its inputs, the linked piles must supply the containers as well as the plants. A barrel elsewhere may be out of reach for this job.</li><li><strong>The job waits.</strong> Check Brewing labour and the route from the brewer to the stock, then to the still. Check burrow restrictions too.</li></ol>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Check what the kitchen took",
+          "body": "<p>If the still produced wine but the drink supply keeps shrinking, open the <a href=\"/industry/cooking/\">Kitchen permissions</a> for alcohol. Wine used in meals no longer counts as drink. Brewing plump helmets can also replenish spawn until seed limits apply. If the field is still empty, inspect the seed bags separately.</p>"
         }
       ],
       "related": [
         {
-          "label": "Still setup",
-          "href": "/industry"
+          "label": "Farming Guide",
+          "href": "/industry/farming"
         },
         {
-          "label": "Booze chains",
-          "href": "/industry"
+          "label": "Cooking Guide",
+          "href": "/industry/cooking"
         },
         {
-          "label": "Plant stockpiles",
-          "href": "/industry"
+          "label": "Survive First Winter",
+          "href": "/guides/survive-first-winter"
+        },
+        {
+          "label": "Ultimate Food Guide",
+          "href": "/guides/ultimate-food-guide"
+        },
+        {
+          "label": "Industry Chains",
+          "href": "/industry/industry-chains"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Fortress mode · Unmodded PC · Dwarf Fortress Wiki’s 53.17 branch",
+      "references": [
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Still",
+          "label": "Still jobs, empty containers and brewing reactions"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Brewing",
+          "label": "Brewer labour, batch size and cancellations"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Plump_helmet",
+          "label": "Plump helmets, spawn and dwarven wine"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Stockpile",
+          "label": "Stockpile links and workshop inputs"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Kitchen",
+          "label": "Kitchen permissions, meal recipes and storage"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Seed",
+          "label": "Seed production, caps and hauling conflicts"
+        }
       ]
     },
     {
       "category": "industry",
       "id": "cooking",
       "title": "Cooking Guide",
-      "summary": "Prepared meals create value, mood support and trade goods when the pantry is organized.",
+      "summary": "Protect seeds and drinks in Labor → Kitchen, then match the meal order to the number of available stacks. Every recipe needs at least one solid ingredient.",
       "stats": [
-        "Kitchens",
-        "Prepared meals",
-        "Ingredient control",
-        "Seeds",
-        "Trade value"
+        "A kitchen",
+        "A dwarf with Cooking labour",
+        "At least two eligible stacks",
+        "One or more solid ingredients"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Prepared meals create value, mood support and trade goods when the pantry is organized.</p>"
+          "h": "Protect next season’s supplies first",
+          "body": "<p>Open <strong>Labor → Kitchen</strong> before you queue meals. Turn off cooking for the seeds you need to plant and for any drinks you want to keep. Cooking alcohol converts it into food. It cannot also meet drink demand.</p><p>Check the crop itself too. If you grow <a href=\"/industry/farming/\">plump helmets</a>, protecting only the spawn still lets a cook use the mushrooms. Cooking them produces no new spawn. Leave <a href=\"/industry/brewing/\">brewing</a> enabled if you want wine and a way to recover more spawn.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Choose an order by counting stacks",
+          "body": "<p>At a kitchen with an available cook, choose the order that fits your ingredients. A stack is a group of items stored together. Its size tells you how many units it contains.</p><ul><li><strong>Prepare Easy Meal</strong> takes two stacks and makes biscuits.</li><li><strong>Prepare Fine Meal</strong> takes three stacks and makes stew.</li><li><strong>Prepare Lavish Meal</strong> takes four stacks and makes roast.</li></ul><p>The stacks may be of the same ingredient. At least one must be solid. Milk, syrup and wine alone cannot make a stew, even though you have three stacks.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Kitchens",
-            "Prepared meals",
-            "Ingredient control",
-            "Seeds",
-            "Trade value"
-          ]
+          "h": "What three stacks can make",
+          "body": "<p>Suppose a cook can use three stacks containing four pieces of meat, three pieces of cheese and two eggs. One fine meal job can use all three stacks to make <strong>4 + 3 + 2 = 9</strong> portions of stew. A lavish meal job still needs a fourth stack. If the cook instead uses just the meat and cheese for an easy meal, that gives seven biscuits and leaves both eggs.</p><p>These are example inputs. Check which ingredients the cook selected before counting the remainder. An order for one meal job can consume a whole stack you meant to save.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "When an order fails",
+          "body": "<p><strong>After a permission change</strong>, check whether you disallowed a selected ingredient. This can cancel a job in progress. Recount eligible stacks before ordering a replacement. If the kitchen takes only from linked stockpiles, count what those piles can supply.</p><p><strong>When meals stay in the workshop</strong>, check the output pile. Barrels and pots hold at most 60 prepared meals. A stack of 61 cannot fit, so leave a tile free of containers in a stockpile that accepts prepared meals.</p>"
         }
       ],
       "related": [
         {
-          "label": "Kitchens",
-          "href": "/industry"
+          "label": "Farming Guide",
+          "href": "/industry/farming"
         },
         {
-          "label": "Prepared meals",
-          "href": "/industry"
+          "label": "Brewing Guide",
+          "href": "/industry/brewing"
         },
         {
-          "label": "Ingredient control",
-          "href": "/industry"
+          "label": "Ultimate Food Guide",
+          "href": "/guides/ultimate-food-guide"
+        },
+        {
+          "label": "Survive First Winter",
+          "href": "/guides/survive-first-winter"
+        },
+        {
+          "label": "First Fortress Tutorial",
+          "href": "/beginner-guide/first-fortress-tutorial"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Fortress mode · Unmodded PC · Dwarf Fortress Wiki’s 53.17 branch",
+      "references": [
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Kitchen",
+          "label": "Kitchen permissions, meal recipes and storage"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Cook",
+          "label": "Cooking labour and meal orders"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Plump_helmet",
+          "label": "Plump helmets, spawn and dwarven wine"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Stockpile",
+          "label": "Stockpile links and workshop inputs"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Still",
+          "label": "Still jobs, empty containers and brewing reactions"
+        }
       ]
     },
     {
