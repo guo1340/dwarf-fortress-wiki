@@ -185,10 +185,10 @@
       "tags": "Stone is furniture, blocks, mechanisms, traps and fortress identity. Blocks Furniture Mechanisms Work orders Stockpiles"
     },
     {
-      "title": "Cloth Industry",
+      "title": "Cloth Industry from Pig Tails",
       "sub": "Industry",
       "href": "/industry/cloth-industry",
-      "tags": "Cloth production prevents naked misery and supports hospitals, trade and uniforms. Pig tails Looms Dyers Clothing Thread"
+      "tags": "Process pig tails at a farmer’s workshop and weave the thread at a loom. Save thread for sutures before making bags or clothing. Harvested pig tails Farmer’s workshop Loom Clothier’s shop Keep part of the harvest for thread Choose the job for the material you have Divide seven spools between three uses"
     },
     {
       "title": "Leather Industry",
@@ -197,10 +197,10 @@
       "tags": "Leather is armor, bags, waterskins and the useful end of animal processing. Tanneries Hunting Butchering Leather armor Bags"
     },
     {
-      "title": "Glass Industry",
+      "title": "Glass Industry and Sand Collection",
       "sub": "Industry",
       "href": "/industry/glass-industry",
-      "tags": "Glassmaking turns sand and fuel into crafts, windows, traps and magma economy. Green glass Crystal glass Sand collection Furnaces Magma glass"
+      "tags": "Collect sand in a bag and order a green glass window directly at a glass furnace. The raw glass job makes material for a gem cutter. A sand collection zone An empty bag An item hauler A glass furnace Fuel for ordinary glassmaking Find a tile that yields sand Follow the bag from the zone to the furnace Budget four green glass window jobs When the job calls for pearlash"
     },
     {
       "title": "Soap Industry",
@@ -224,7 +224,7 @@
       "title": "Industry Chains",
       "sub": "Industry",
       "href": "/industry/industry-chains",
-      "tags": "Industrial success comes from connecting workshops, materials and work orders into stable loops. Steel chain Clothing chain Soap chain Glass chain Crossbow chain"
+      "tags": "When a production line stalls, find the last item a dwarf actually finished. Then check who can take it, which job needs it and what else that job consumes. A product to trace Input stockpile links Output stockpile links A manager for work orders Find the first missing ingredient Look inside the workshop for finished goods Read the conditions on a waiting order Why a target of 10 can leave you with 13"
     },
     {
       "title": "Squad Setup",

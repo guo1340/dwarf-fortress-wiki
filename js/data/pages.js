@@ -1497,78 +1497,93 @@
     {
       "category": "industry",
       "id": "cloth-industry",
-      "title": "Cloth Industry",
-      "summary": "Cloth production prevents naked misery and supports hospitals, trade and uniforms.",
+      "title": "Cloth Industry from Pig Tails",
+      "summary": "Process pig tails at a farmer’s workshop and weave the thread at a loom. Save thread for sutures before making bags or clothing.",
       "stats": [
-        "Pig tails",
-        "Looms",
-        "Dyers",
-        "Clothing",
-        "Thread"
+        "Harvested pig tails",
+        "Farmer’s workshop",
+        "Loom",
+        "Clothier’s shop"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Cloth production prevents naked misery and supports hospitals, trade and uniforms.</p>"
+          "h": "Keep part of the harvest for thread",
+          "body": "<p>Pig tails grow underground in summer and autumn. Check the seasonal choices on your <a href=\"/industry/farming/\">farm plot</a>. If the harvest keeps turning into dwarven ale, open <strong>Labor → Kitchen</strong> and disable brewing for pig tails while you build a thread supply. Keep another crop available for <a href=\"/industry/brewing/\">the still</a>.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Choose the job for the material you have",
+          "body": "<ol><li><strong>Pig tails.</strong> At the farmer’s workshop choose <strong>Process Plants</strong>. The similarly named job that processes plants into a bag is for quarry bushes. Spin Thread is for wool or hair.</li><li><strong>Pig tail thread.</strong> At a loom choose <strong>Weave Cloth (Plant Thread)</strong>. If thread disappears before you can pick the task, check for cloth. Looms weave automatically by default.</li><li><strong>Plant cloth.</strong> At the clothier’s shop order a bag or a shirt. Use <strong>Specify cloth</strong> to narrow the material. For clothing intended for a different race, check <strong>Specify size</strong> too.</li></ol>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Pig tails",
-            "Looms",
-            "Dyers",
-            "Clothing",
-            "Thread"
-          ]
-        },
-        {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Divide seven spools between three uses",
+          "body": "<p>A <a href=\"/fortress/hospitals/\">hospital</a> uses thread for sutures and cloth for wound dressings. To control the split, turn off automatic weaving under <strong>Labor → Standing orders → Automated Workshops</strong> before the next batch.</p><p>Suppose you have seven full spools of pig tail thread. Keep two for sutures and weave the other five. Each gives one item of cloth. Two bag jobs use one cloth each, so <strong>5 − 2 = 3</strong> cloth items remain for dressings or clothing.</p><p>Those reserves are a planning choice. Count them again before starting another run. If the <a href=\"/industry/glass-industry/\">glass furnace</a> still needs an empty bag, check whether anyone has already filled the new ones with seeds.</p>"
         }
       ],
       "related": [
         {
-          "label": "Pig tails",
-          "href": "/industry"
+          "label": "Plan a farm plot",
+          "href": "/industry/farming"
         },
         {
-          "label": "Looms",
-          "href": "/industry"
+          "label": "Check brewing permissions",
+          "href": "/industry/brewing"
         },
         {
-          "label": "Dyers",
-          "href": "/industry"
+          "label": "Stock a hospital",
+          "href": "/fortress/hospitals"
+        },
+        {
+          "label": "Fill bags with sand",
+          "href": "/industry/glass-industry"
+        },
+        {
+          "label": "Check workshop links",
+          "href": "/industry/industry-chains"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Fortress mode on PC 53.17, unmodded plant cloth production.",
+      "references": [
+        {
+          "label": "Pig tail seasons, uses and plant data",
+          "url": "https://dwarffortresswiki.org/index.php/Pig_tail"
+        },
+        {
+          "label": "Kitchen permissions for brewing",
+          "url": "https://dwarffortresswiki.org/index.php/Still"
+        },
+        {
+          "label": "Plant processing and spinning jobs",
+          "url": "https://dwarffortresswiki.org/index.php/Farmer%27s_workshop"
+        },
+        {
+          "label": "Weaving yield and automatic jobs",
+          "url": "https://dwarffortresswiki.org/index.php/Loom"
+        },
+        {
+          "label": "Clothing, material and size controls",
+          "url": "https://dwarffortresswiki.org/index.php/Clothier%27s_shop"
+        },
+        {
+          "label": "Sutures and thread",
+          "url": "https://dwarffortresswiki.org/index.php/Thread"
+        },
+        {
+          "label": "Wound dressings and woven cloth",
+          "url": "https://dwarffortresswiki.org/index.php/Cloth"
+        },
+        {
+          "label": "Bag materials and seed storage",
+          "url": "https://dwarffortresswiki.org/index.php/Bag"
+        },
+        {
+          "label": "Bay 12 Games — 53.17 release",
+          "url": "https://www.bay12games.com/dwarves/"
+        }
       ]
     },
     {
@@ -1651,78 +1666,90 @@
     {
       "category": "industry",
       "id": "glass-industry",
-      "title": "Glass Industry",
-      "summary": "Glassmaking turns sand and fuel into crafts, windows, traps and magma economy.",
+      "title": "Glass Industry and Sand Collection",
+      "summary": "Collect sand in a bag and order a green glass window directly at a glass furnace. The raw glass job makes material for a gem cutter.",
       "stats": [
-        "Green glass",
-        "Crystal glass",
-        "Sand collection",
-        "Furnaces",
-        "Magma glass"
+        "A sand collection zone",
+        "An empty bag",
+        "An item hauler",
+        "A glass furnace",
+        "Fuel for ordinary glassmaking"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Glassmaking turns sand and fuel into crafts, windows, traps and magma economy.</p>"
+          "h": "Find a tile that yields sand",
+          "body": "<p>Look for exposed sand such as red or white sand. Sandy loam, loamy sand and sandy clay will fail. Designate a <strong>Sand Collection</strong> zone on a reachable sand floor. One usable tile can supply repeated trips.</p><p>If the zone worked yesterday and now reports no valid sand, inspect the ground. Grass can cover the sand. A paved road over the tile clears the grass and lets collection continue.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Follow the bag from the zone to the furnace",
+          "body": "<p>Order <strong>Collect Sand</strong> at the glass furnace. An item hauler needs an <a href=\"/industry/cloth-industry/\">empty bag</a>. The job occupies that furnace until collection finishes. If you have a second furnace, you can dedicate one to collection.</p><p>Look in the zone for the filled bag. To move sand closer to the glassmaker, enable <strong>Sand bags</strong> in a furniture stockpile. If the furnace has <a href=\"/industry/industry-chains/\">linked suppliers</a>, check that they cover both sand bags and fuel for ordinary green glass.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Green glass",
-            "Crystal glass",
-            "Sand collection",
-            "Furnaces",
-            "Magma glass"
-          ]
+          "h": "Budget four green glass window jobs",
+          "body": "<p>Each job needs one bagful of sand. An ordinary furnace also burns one unit of charcoal or coke per glassmaking job. A magma glass furnace provides the heat without that fuel.</p><p>Suppose you have three filled bags and five bars of coke ready for the window jobs. You can finish three now and still have two bars. Collect one more bagful to finish the fourth. That leaves <strong>5 − 4 = 1</strong> bar of coke. This budget covers window production only.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "When the job calls for pearlash",
+          "body": "<ul><li><strong>Green glass</strong> uses sand. The sand’s color makes no difference.</li><li><strong>Clear glass</strong> adds one bar of pearlash to the sand.</li><li><strong>Crystal glass</strong> uses a bar of pearlash and a rough rock crystal in place of the sand recipe. A cut gem will not work.</li></ul><p>Short on both pearlash and rock crystal? Choose green glass. If the local ground has no sand, look for bags of sand at the <a href=\"/industry/trade-depot/\">trade depot</a>. Raw glass from a caravan cannot fill a normal window order.</p>"
         }
       ],
       "related": [
         {
-          "label": "Green glass",
-          "href": "/industry"
+          "label": "Make cloth bags",
+          "href": "/industry/cloth-industry"
         },
         {
-          "label": "Crystal glass",
-          "href": "/industry"
+          "label": "Check supplier links",
+          "href": "/industry/industry-chains"
         },
         {
-          "label": "Sand collection",
-          "href": "/industry"
+          "label": "Look for caravan supplies",
+          "href": "/industry/trade-depot"
+        },
+        {
+          "label": "Choose an embark site",
+          "href": "/guides/best-embark-locations"
+        },
+        {
+          "label": "Plan a workshop layout",
+          "href": "/fortress/fortress-design"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Fortress mode on PC 53.17, unmodded glassmaking and window jobs.",
+      "references": [
+        {
+          "label": "Valid sand tiles, ground cover and hauling",
+          "url": "https://dwarffortresswiki.org/index.php/Sand"
+        },
+        {
+          "label": "Collection jobs, windows and furnace inputs",
+          "url": "https://dwarffortresswiki.org/index.php/Glass_furnace"
+        },
+        {
+          "label": "Glass recipes, trade and heat sources",
+          "url": "https://dwarffortresswiki.org/index.php/Glass_industry"
+        },
+        {
+          "label": "Uses and limits of raw glass",
+          "url": "https://dwarffortresswiki.org/index.php/Glass"
+        },
+        {
+          "label": "Sand bags in furniture stockpiles",
+          "url": "https://dwarffortresswiki.org/index.php/Bag"
+        },
+        {
+          "label": "Workshop input restrictions",
+          "url": "https://dwarffortresswiki.org/index.php/Stockpile"
+        },
+        {
+          "label": "Bay 12 Games — 53.17 release",
+          "url": "https://www.bay12games.com/dwarves/"
+        }
       ]
     },
     {
@@ -1960,77 +1987,84 @@
       "category": "industry",
       "id": "industry-chains",
       "title": "Industry Chains",
-      "summary": "Industrial success comes from connecting workshops, materials and work orders into stable loops.",
+      "summary": "When a production line stalls, find the last item a dwarf actually finished. Then check who can take it, which job needs it and what else that job consumes.",
       "stats": [
-        "Steel chain",
-        "Clothing chain",
-        "Soap chain",
-        "Glass chain",
-        "Crossbow chain"
+        "A product to trace",
+        "Input stockpile links",
+        "Output stockpile links",
+        "A manager for work orders"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Industrial success comes from connecting workshops, materials and work orders into stable loops.</p>"
+          "h": "Find the first missing ingredient",
+          "body": "<p>Suppose your glass furnace has sand nearby and a dwarf keeps cancelling the window job. Check the piles set to <strong>give to</strong> the furnace. Once you link an input pile, the workshop can draw only from its linked suppliers.</p><p>If the only supplier holds sand bags, even a room full of charcoal next door leaves an ordinary furnace short of fuel. Link a pile that supplies charcoal or coke, or remove the input restriction. Try one <a href=\"/industry/glass-industry/\">green glass window</a> before adding more orders.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Look inside the workshop for finished goods",
+          "body": "<p>Follow the links in the other direction if work finishes but the shelves stay empty. Suppose a pile takes shirts from your clothier’s shop. The shop now makes bags as well. If none of its linked destinations accepts bags, the bags can sit in the shop while a suitable unlinked pile stays empty.</p><p>Connect a destination that accepts bags. Before you order <a href=\"/industry/cloth-industry/\">more cloth</a>, see whether the bags you needed were already waiting for a hauler.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Steel chain",
-            "Clothing chain",
-            "Soap chain",
-            "Glass chain",
-            "Crossbow chain"
-          ]
+          "h": "Read the conditions on a waiting order",
+          "body": "<p>With a manager appointed, open Work Orders and look at the conditions and how often they are checked. All conditions must pass together. For a two-job steel order, try <strong>fewer than 10 steel bars</strong> and <strong>at least 2 pig iron bars</strong>.</p><ul><li>With 9 steel and 1 pig iron, the second condition fails. Make the missing pig iron first.</li><li>With 10 steel and 2 pig iron, the first condition fails. The order can wait.</li><li>With 9 steel and 2 pig iron, both pass. Check the rest of the ingredients before counting on the output.</li></ul>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Why a target of 10 can leave you with 13",
+          "body": "<p>Each steel job makes two bars. If both jobs finish and nothing else changes, <strong>9 + 2 × 2 = 13</strong> steel bars. The condition determines when the batch starts. Choose a smaller batch if you want less surplus.</p><p>Starting with pig iron already made, those two jobs at a normal smelter also need two ordinary iron bars, two flux stones and four bars of charcoal or coke. Use the <a href=\"/industry/steel-production/\">steel calculator</a> to include any <a href=\"/guides/make-steel/\">pig iron preparation</a> or switch to magma heat.</p>"
         }
       ],
       "related": [
         {
-          "label": "Steel chain",
-          "href": "/industry"
+          "label": "Trace a missing brewing container",
+          "href": "/industry/brewing"
         },
         {
-          "label": "Clothing chain",
-          "href": "/industry"
+          "label": "Check glassmaking inputs",
+          "href": "/industry/glass-industry"
         },
         {
-          "label": "Soap chain",
-          "href": "/industry"
+          "label": "Turn thread into bags",
+          "href": "/industry/cloth-industry"
+        },
+        {
+          "label": "Prepare iron for steel",
+          "href": "/guides/make-steel"
+        },
+        {
+          "label": "Calculate a steel batch",
+          "href": "/industry/steel-production"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Fortress mode on PC 53.17, unmodded workshops and example work orders.",
+      "references": [
+        {
+          "label": "Stockpile links and workshop restrictions",
+          "url": "https://dwarffortresswiki.org/index.php/Stockpile"
+        },
+        {
+          "label": "Glass furnace inputs and window jobs",
+          "url": "https://dwarffortresswiki.org/index.php/Glass_furnace"
+        },
+        {
+          "label": "Clothier’s shop products",
+          "url": "https://dwarffortresswiki.org/index.php/Clothier%27s_shop"
+        },
+        {
+          "label": "Work order conditions, comparisons and frequency",
+          "url": "https://dwarffortresswiki.org/index.php/Work_orders"
+        },
+        {
+          "label": "Steel and pig iron reactions",
+          "url": "https://dwarffortresswiki.org/index.php/Steel"
+        },
+        {
+          "label": "Bay 12 Games — 53.17 release",
+          "url": "https://www.bay12games.com/dwarves/"
+        }
       ]
     },
     {

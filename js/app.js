@@ -175,6 +175,9 @@
       '/military/armor': 'On the Equip screen, check whether the item is assigned and whether the soldier is wearing it.',
       '/military/defenses': 'Keep the bridge clear and watch it close before relying on the gate.',
       '/industry/farming': 'Check the crop selection for each season before expanding a plot.',
+      '/industry/industry-chains': 'Check both the size of a batch and the condition that starts it.',
+      '/industry/cloth-industry': 'Keep thread for sutures before weaving the rest into cloth.',
+      '/industry/glass-industry': 'Order a window directly. Raw glass goes to the gem cutter.',
       '/industry/brewing': 'Count empty barrels or watertight pots before queuing more brewing jobs.',
       '/industry/cooking': 'Reserve your planting stock before giving the kitchen a repeat order.'
     }[route()];
