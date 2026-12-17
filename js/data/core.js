@@ -133,7 +133,7 @@
     },
     "contact": {
       "title": "Contact",
-      "body": "<p>Use this page to report corrections, suggest guide topics, request removals or ask about the Dwarf Fortress Wiki project.</p><h3>Email</h3><p><a href=\"mailto:contact@gamewikihub.com\">contact@gamewikihub.com</a></p><h3>What to include</h3><ul><li>The page URL or title.</li><li>What information is wrong, missing or outdated.</li><li>A source, screenshot, patch note or clear explanation when available.</li></ul><h3>Official support</h3><p>For official support, purchases, bug reports or account issues, contact Bay 12 Games, Kitfox Games or the relevant platform support channel.</p>"
+      "body": "<p>Use this page to report corrections, suggest guide topics, request removals or ask about the Dwarf Fortress Wiki project.</p><h3>Email</h3><p><a href=\"mailto:contact@gamewikihub.com\">contact@gamewikihub.com</a></p><h3>What to include</h3><ul><li>The page URL or title.</li><li>What information is wrong, missing or outdated.</li><li>A source, screenshot, patch note or clear explanation when available.</li></ul><h3>Official support</h3><p>For official support, purchases, bug reports or account issues, contact Bay 12 Games, Kitfox Games or the relevant platform support channel.</p><nav class=\"related\" aria-label=\"Related site pages\"><h3>Site information</h3><div class=\"related-grid\"><a href=\"/\">Wiki home</a><a href=\"/about/\">About this wiki</a><a href=\"/privacy-policy/\">Privacy Policy</a></div></nav>"
     }
   }
 });
