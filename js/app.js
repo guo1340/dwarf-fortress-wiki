@@ -165,6 +165,9 @@
   function renderRightNav() {
     const steelPage = ['/industry/steel-production', '/guides/make-steel'].includes(route());
     const guideNote = {
+      '/beginner-guide/getting-started': 'Zoom out to the regional map if you cannot see Find embark location.',
+      '/beginner-guide/first-fortress-tutorial': 'Place the finished bed before drawing the dormitory over it.',
+      '/beginner-guide/common-beginner-mistakes': 'Check the order quantity as well as the condition that starts the next batch.',
       '/guides/best-embark-locations': 'Check each local tile before choosing where to dig through an aquifer.',
       '/guides/best-fortress-layouts': 'Count the dividing walls when you mark the length of the bedroom hall.',
       '/guides/forgotten-beasts': 'Check the mining stairs as well as the gate for a route out of the caverns.',

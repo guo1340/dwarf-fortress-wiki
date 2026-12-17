@@ -74,19 +74,19 @@
       "title": "Getting Started",
       "sub": "Beginner Guide",
       "href": "/beginner-guide/getting-started",
-      "tags": "Set up Dwarf Fortress with sensible defaults before the simulation starts asking hard questions. Steam vs Classic version Initial settings World size Embark settings UI overview"
+      "tags": "Choose the tutorial or pick your own site in Dwarf Fortress. Read the embark map, check for aquifers and find your wagon again after zooming out. A new world Fortress mode A mouse and keyboard Choose who picks the site Take the guided route or open the map Trim a wet edge off a promising site Stop at the wagon"
     },
     {
       "title": "First Fortress Tutorial",
       "sub": "Beginner Guide",
       "href": "/beginner-guide/first-fortress-tutorial",
-      "tags": "A first fortress should be small, boring and hard to kill: drink, food, beds, workshops, stockpiles, a sealed entrance and a tiny military before ambition takes over. Safe embark First-week digging Food and alcohol Bedrooms and morale Starter defense"
+      "tags": "Dig down from the wagon, move supplies under cover and set up a dormitory. Plant plump helmets and check that your first brewing job finishes. A miner with a pick Dry soil below ground Logs and workshop materials Plump helmets and spawn An empty barrel for brewing Dig one stair before marking rooms Bring food and people inside Make a bed, then place it Count spawn before sizing the farm Check the first batch of wine"
     },
     {
       "title": "Common Beginner Mistakes",
       "sub": "Beginner Guide",
       "href": "/beginner-guide/common-beginner-mistakes",
-      "tags": "The biggest beginner mistakes are overbuilding, under-brewing, ignoring stress, skipping defense and expanding faster than the fortress can support. Alcohol shortages Overexpansion No military Bad stockpiles Unsealed danger"
+      "tags": "Trace a cancelled brewing job, find a work order that went to a different workshop and fix a bed order that starts too late or makes too many. An active fortress A workshop to inspect A manager for work orders Find the failed job first The still needs a barrel, but you own one You ordered beds, but this shop is idle Your bed order stops at five or runs past it"
     },
     {
       "title": "Beginner Fortress Layouts",

@@ -8,155 +8,131 @@
       "category": "beginner-guide",
       "id": "getting-started",
       "title": "Getting Started",
-      "summary": "Set up Dwarf Fortress with sensible defaults before the simulation starts asking hard questions.",
+      "summary": "Choose the tutorial or pick your own site in Dwarf Fortress. Read the embark map, check for aquifers and find your wagon again after zooming out.",
       "stats": [
-        "Steam vs Classic version",
-        "Initial settings",
-        "World size",
-        "Embark settings",
-        "UI overview"
+        "A new world",
+        "Fortress mode",
+        "A mouse and keyboard"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Set up Dwarf Fortress with sensible defaults before the simulation starts asking hard questions.</p>"
+          "h": "Choose who picks the site",
+          "body": "<p>For a first look at the controls, let the tutorial pick your home. If you want to decide where to dig, you can still use the standard crew and supplies.</p><p>Choose <strong>Create new world</strong> from the main menu. Try Medium for world map size and 100 years for history. These are starting suggestions. The history setting caps how many years the game can simulate before you start your fortress.</p><p>When generation finishes, choose <strong>Play now</strong>, then <strong>Fortress</strong>. The next choice determines how much setup you do.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Take the guided route or open the map",
+          "body": "<ul><li><strong>Start tutorial</strong> picks the site, dwarves and supplies for you. Once you arrive, use the <strong>?</strong> beside the minimap to replay a lesson. Roll up a lesson with <strong>^</strong> if it covers a button.</li><li><strong>Skip tutorial</strong> lets you choose your site. Look for <strong>Find embark location</strong> on the zoomed-out map. If you can only see the local view, right-click to close any open menu, then right-click to zoom out.</li></ul>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Steam vs Classic version",
-            "Initial settings",
-            "World size",
-            "Embark settings",
-            "UI overview"
-          ]
+          "h": "Trim a wet edge off a promising site",
+          "body": "<p>For an easy first dig, look for calm surroundings with trees, soil and no aquifer. The finder can return partial matches. Left-click a candidate to zoom in and inspect the local squares under your proposed rectangle. Check the <a href=\"/guides/best-embark-locations/\">site warnings</a> before committing.</p><p>Imagine the only aquifer warnings are in the east column of the default 4 × 4 selection. Use the arrows at the top left to narrow it to 3 × 4, then position it over the western three columns. You keep 12 of the original 16 squares. Check all 12 again for soil, trees and water warnings.</p><p>Each local square spans 48 × 48 tiles in play. Trimming one column takes 48 tiles off the width of your map, from 192 to 144. If that costs you the only woodland, try another site.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Stop at the wagon",
+          "body": "<p>After you choose a site manually, use <strong>Play Now!</strong> for a preset party and equipment. On arrival, check the pause state. Press Space if time is running. Version 53.18 fixes an extra pause that could occur after resuming with pause on load enabled.</p><p>Pan with WASD. Scroll the wheel to change levels, or hold Ctrl while scrolling to zoom. If you lose sight of the wagon, press F1 to return to it. Find a dry spot nearby to begin <a href=\"/beginner-guide/first-fortress-tutorial/\">your first shelter</a>.</p>"
         }
       ],
       "related": [
         {
-          "label": "Steam vs Classic version",
-          "href": "/beginner-guide"
+          "href": "/beginner-guide/first-fortress-tutorial",
+          "label": "Dig your first stair"
         },
         {
-          "label": "Initial settings",
-          "href": "/beginner-guide"
+          "href": "/guides/best-embark-locations",
+          "label": "Compare two sites"
         },
         {
-          "label": "World size",
-          "href": "/beginner-guide"
+          "href": "/fortress/fortress-design",
+          "label": "Plan the entrance"
+        },
+        {
+          "href": "/guides/best-fortress-layouts",
+          "label": "Leave room to expand"
+        },
+        {
+          "href": "/beginner-guide/common-beginner-mistakes",
+          "label": "Find a stalled job"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Steam Fortress mode, default PC controls. Setup follows the 53.17 wiki. The pause fix applies to 53.18.",
+      "references": [
+        {
+          "label": "Dwarf Fortress Wiki on world settings, the tutorial and wagon controls",
+          "url": "https://dwarffortresswiki.org/index.php/Quickstart_guide"
+        },
+        {
+          "label": "How the history limit works",
+          "url": "https://dwarffortresswiki.org/index.php/World_generation"
+        },
+        {
+          "label": "Local squares, site resources and party setup",
+          "url": "https://dwarffortresswiki.org/index.php/Embark"
+        },
+        {
+          "label": "Bay 12 Games on the 53.18 pause fix",
+          "url": "https://bay12games.com/dwarves/index.html#2026-12-17"
+        }
       ]
     },
     {
       "category": "beginner-guide",
       "id": "first-fortress-tutorial",
       "title": "First Fortress Tutorial",
-      "summary": "A first fortress should be small, boring and hard to kill: drink, food, beds, workshops, stockpiles, a sealed entrance and a tiny military before ambition takes over.",
+      "summary": "Dig down from the wagon, move supplies under cover and set up a dormitory. Plant plump helmets and check that your first brewing job finishes.",
       "stats": [
-        "Safe embark",
-        "First-week digging",
-        "Food and alcohol",
-        "Bedrooms and morale",
-        "Starter defense"
+        "A miner with a pick",
+        "Dry soil below ground",
+        "Logs and workshop materials",
+        "Plump helmets and spawn",
+        "An empty barrel for brewing"
       ],
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Your first fortress is not the place to prove you can build a mountain-spanning palace. It is where you learn the survival loop: shelter, food, alcohol, beds, basic workshops, trade goods and controlled access. The best beginner fort is plain because plain forts are recoverable.</p>"
+          "h": "Dig one stair before marking rooms",
+          "body": "<p>Pause at the wagon. Check first whether time is already stopped, especially with pause on load enabled. Version 53.18 fixes a second pause after resuming on embark.</p><ol><li>Choose flat ground near the wagon with dry soil below it. Press <strong>m</strong>, then <strong>t</strong> for stairs. Click the surface, scroll down one level and click again in the same column.</li><li>Press Space to resume. Watch for a miner to dig the stair. If nothing happens, check for an available miner and a pick. If the game removes a mining mark after a wet or warm warning, stop and choose another route.</li><li>Pause again. On the lower level, press <strong>m</strong> and mark a short passage from the stair. Dig storage and workshop space on one side and a sleeping room on the other. Leave some underground soil for crops.</li></ol><p>Let the miners finish. You should be able to follow a continuous path from the wagon to the lower floor. Plan a separate approach for trade wagons, which cannot use stairs.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>The first year teaches what the game actually tests. If brewing, hauling, food and defense only work while you stare at them, the second year will expose the weakness. A compact fort lets you see problems before they become legends carved on slabs.</p>"
+          "h": "Bring food and people inside",
+          "body": "<p>Press <strong>p</strong> to draw a stockpile beside the passage. Click <strong>Accept</strong> and choose <strong>Food</strong>. Let time run and check for supplies moving off the wagon. Leave the stockpile unlinked for now.</p><p>In another cleared space, press <strong>z</strong>, choose <strong>Meeting Area</strong>, draw the zone and accept it. This gives the group an indoor gathering place. The stair is still open to the surface, so plan <a href=\"/military/defenses/\">how to close the entrance</a> before expanding.</p>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>Pick a calm embark with soil, trees, water access and no terrifying neighbors. Dig one central stair and carve short rooms off it. Keep the farm, still, food stockpile and dining area close. Make a carpenter, stoneworker, still, kitchen, trade depot and dorm or simple bedrooms before chasing grand architecture.</p>"
+          "h": "Make a bed, then place it",
+          "body": "<p>Allow a 3 × 3 space for a carpenter’s workshop. Press <strong>b, o, p</strong> in sequence to build it. If wood runs short, use <strong>l</strong> to mark a tree for a woodcutter with an axe.</p><p>Once the shop is ready, click it and choose <strong>Add new task</strong>, then <strong>Make bed</strong>. Each bed takes one log. Three bed jobs take three logs in addition to anything spent on construction. Start with one if wood is scarce.</p><p>Press <strong>b, f, b</strong> to place a finished bed in the sleeping room. Watch for its installation, then open <strong>z</strong>, choose <strong>Dormitory</strong>, paint over the beds and accept. You can add <a href=\"/fortress/bedrooms-happiness/\">private bedrooms</a> later.</p>"
         },
         {
-          "h": "Strengths",
-          "body": "<p>This plan is easy to troubleshoot, keeps hauling short, and gives every dwarf a useful job. It also leaves room to expand into better bedrooms, temples, taverns, hospitals, metalworking and military wings later.</p>"
+          "h": "Count spawn before sizing the farm",
+          "body": "<p>Use <strong>b, o, f, p</strong> to lay out a farm plot on underground soil. When it is built, click the plot and choose plump helmets on each season tab. Check that a dwarf can plant with Farming (Fields) enabled.</p><p>A 2 × 3 plot has six tiles. One planting across the whole plot takes six plump helmet spawn. With only five available, at least one tile will stay empty until more spawn arrive. Check the <a href=\"/industry/farming/\">crop and season settings</a> if the whole plot sits idle.</p>"
         },
         {
-          "h": "Weaknesses",
-          "body": "<p>A compact starter fort is not glamorous. It can feel slow if you want magma, glass towers or a royal avenue immediately. That restraint is the point: you are building reliability before style.</p>"
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>Experienced players usually recommend building smaller than your imagination wants. Repeated community advice focuses on alcohol first, safe entrances, stockpile discipline, and avoiding casual cavern breaches.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Digging huge rooms before the survival loop works.",
-            "Building workshops far from inputs.",
-            "Forgetting alcohol because food still looks fine.",
-            "Leaving the entrance open to animals, thieves and sieges.",
-            "Waiting too long to appoint a manager and militia commander."
-          ]
-        },
-        {
-          "h": "Recommendations",
-          "body": "<p>Use this priority order: shelter, drink, food, beds, manager, trade goods, entrance control, militia. Everything else can wait. Once those systems are stable, branch into <a href=\"/industry/industry-chains\">Industry Chains</a>, <a href=\"/fortress/fortress-design\">Fortress Design</a> and <a href=\"/military/squad-setup\">Squad Setup</a>.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "body": "<p>Continue with <a href=\"/guides/why-fortresses-fail\">Why Fortresses Fail</a>, <a href=\"/guides/survive-first-winter\">Survive First Winter</a>, <a href=\"/beginner-guide/common-beginner-mistakes\">Common Beginner Mistakes</a>, <a href=\"/industry/brewing\">Brewing</a> and <a href=\"/military/squad-setup\">Squad Setup</a>.</p>"
+          "h": "Check the first batch of wine",
+          "body": "<p>Plump helmets can feed dwarves raw or become dwarven wine. In <strong>Labor</strong> (<strong>y</strong>), open <strong>Kitchen</strong>. Allow brewing for plump helmets and switch off cooking for the mushrooms, their spawn and the drinks you want to keep.</p><p>Build a still with <strong>b, o, f, l</strong> in a clear 3 × 3 space. With a brewer, a stack of plump helmets and an empty barrel available, add one <strong>Brew drink from plant</strong> task. Look for dwarven wine in the barrel. If the job cancels, <a href=\"/beginner-guide/common-beginner-mistakes/\">trace the ingredients</a> before ordering more.</p>"
         }
       ],
       "related": [
         {
-          "label": "Why Fortresses Fail",
-          "href": "/guides/why-fortresses-fail"
+          "href": "/industry/farming",
+          "label": "Choose a crop for each season"
         },
         {
-          "label": "Survive First Winter",
-          "href": "/guides/survive-first-winter"
+          "href": "/industry/brewing",
+          "label": "Keep drinks in stock"
         },
         {
-          "label": "Brewing",
-          "href": "/industry/brewing"
+          "href": "/fortress/bedrooms-happiness",
+          "label": "Move out of the dormitory"
         },
         {
-          "label": "Fortress Design",
-          "href": "/fortress/fortress-design"
+          "href": "/military/defenses",
+          "label": "Protect the entrance"
         },
         {
-          "label": "Squad Setup",
-          "href": "/military/squad-setup"
+          "href": "/beginner-guide/common-beginner-mistakes",
+          "label": "Check a cancelled job"
         }
       ],
       "sources": [
@@ -164,78 +140,112 @@
         "bay12",
         "reddit",
         "steamDiscussions"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Steam Fortress mode, default PC controls. Steps follow the 53.17 wiki. The startup pause note covers 53.18.",
+      "references": [
+        {
+          "label": "Dwarf Fortress Wiki on digging, meeting areas and workshop shortcuts",
+          "url": "https://dwarffortresswiki.org/index.php/Quickstart_guide"
+        },
+        {
+          "label": "Stair connections, mining warnings and wagon access",
+          "url": "https://dwarffortresswiki.org/index.php/Stairs"
+        },
+        {
+          "label": "Mining and pick availability",
+          "url": "https://dwarffortresswiki.org/index.php/Mining"
+        },
+        {
+          "label": "Creating a stockpile and hauling supplies",
+          "url": "https://dwarffortresswiki.org/index.php/Stockpile"
+        },
+        {
+          "label": "Woodcutting tools and logs",
+          "url": "https://dwarffortresswiki.org/index.php/Wood_cutter"
+        },
+        {
+          "label": "Carpenter’s workshop shortcut and tasks",
+          "url": "https://dwarffortresswiki.org/index.php/Carpenter%27s_workshop"
+        },
+        {
+          "label": "One log per bed, the Make bed task and placement",
+          "url": "https://dwarffortresswiki.org/index.php/Bed"
+        },
+        {
+          "label": "Drawing a shared sleeping zone",
+          "url": "https://dwarffortresswiki.org/index.php/Dormitory"
+        },
+        {
+          "label": "Seed use per tile and planting labor",
+          "url": "https://dwarffortresswiki.org/index.php/Farming"
+        },
+        {
+          "label": "Underground plots, spawn and dwarven wine",
+          "url": "https://dwarffortresswiki.org/index.php/Plump_helmet"
+        },
+        {
+          "label": "Cooking and brewing permissions",
+          "url": "https://dwarffortresswiki.org/index.php/Kitchen"
+        },
+        {
+          "label": "Plant brewing tasks and containers",
+          "url": "https://dwarffortresswiki.org/index.php/Still"
+        },
+        {
+          "label": "Bay 12 Games on resuming a new fortress in 53.18",
+          "url": "https://bay12games.com/dwarves/index.html#2026-12-17"
+        }
       ]
     },
     {
       "category": "beginner-guide",
       "id": "common-beginner-mistakes",
       "title": "Common Beginner Mistakes",
-      "summary": "The biggest beginner mistakes are overbuilding, under-brewing, ignoring stress, skipping defense and expanding faster than the fortress can support.",
+      "summary": "Trace a cancelled brewing job, find a work order that went to a different workshop and fix a bed order that starts too late or makes too many.",
       "stats": [
-        "Alcohol shortages",
-        "Overexpansion",
-        "No military",
-        "Bad stockpiles",
-        "Unsealed danger"
+        "An active fortress",
+        "A workshop to inspect",
+        "A manager for work orders"
       ],
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Most beginner mistakes are understandable. The game shows you a mountain and your brain designs a capital city. Your seven starting dwarves are not ready to support one. They need a working survival machine first.</p>"
+          "h": "Find the failed job first",
+          "body": "<p>Before adding another order, read the latest cancellation. In 53.18, announcements show the newest entry first unless you choose oldest first. Match the job name to the task you expected to finish.</p><ul><li>If a brewer needs a container, check what the still can take.</li><li>If a shop is idle, check whether you asked that shop to do the job.</li><li>If the order itself is waiting, inspect its status and conditions with <strong>o</strong>.</li></ul>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Fixing these mistakes has more impact than memorizing every item. A reliable still, clean stockpiles and a small trained squad save more forts than perfect knowledge of every workshop.</p>"
+          "h": "The still needs a barrel, but you own one",
+          "body": "<p>Suppose you moved the harvest to a new plant stockpile and set it to give to the still. The first brew after that change fails. Your empty barrels are still in the furniture stockpile across the hall.</p><p>Open the still’s stockpile links. Once you restrict its inputs, the still draws only from piles set to give to it. Link the furniture pile as another supplier, or remove the plant-only restriction. A pile taking finished drinks from the still sends nothing back on that link.</p><p>Check for an available empty barrel or suitable large pot and a brewable plant. Under <strong>Labor → Kitchen</strong>, make sure the plant is allowed for brewing. On the still’s <strong>Tasks</strong> tab, add one <strong>Brew drink from plant</strong> job. Wait for it to finish before restarting a <a href=\"/industry/brewing/\">larger brewing order</a>.</p>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>Use this as a seasonal audit. If one of the top mistakes applies, fix it before starting a new wing, cavern project, noble suite or magma industry.</p>"
+          "h": "You ordered beds, but this shop is idle",
+          "body": "<p>Check the other carpenter’s workshop. A general work order can send jobs to either eligible shop. In 53.18 the game prefers shops with fewer tasks. To use one shop specifically, create the order from its <strong>Work orders</strong> tab.</p><p>For a single bed, check first that the original order has not already produced one. Then try <strong>Tasks → Add new task → Make bed</strong> at the intended shop. If the task sits there, look for a log, check the path to it and see whether the <strong>Workers</strong> tab reserves that shop for a busy dwarf.</p><p>If local jobs work but an order waits for validation, open <strong>Nobles</strong> with <strong>n</strong>. Check who is Manager. Use <strong>z</strong> to create an Office zone, assign it to that dwarf and install a chair inside. Check for a green Study icon in Nobles and give the manager time to work.</p>"
         },
         {
-          "h": "Strengths",
-          "body": "<p>The advice is simple, high-impact and useful across most normal embarks. It helps explain why a fort that looked fine suddenly collapsed.</p>"
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>Some advice is conservative. Experienced players can break these rules on purpose, but beginners should learn why the rules exist first.</p>"
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>The community enjoys spectacular disasters, but practical advice is steady: keep drink flowing, stay compact, train early and do not trust open caverns. Perfect layouts are debated; dry, sprawling, undefended forts are not.</p>"
-        },
-        {
-          "h": "Ranked Common Mistakes",
-          "body": "<p><strong>1. Running out of alcohol.</strong> Food hides the problem, but drink shortages slow work and stack bad thoughts.</p><p><strong>2. Building too large too early.</strong> Huge halls create hauling debt.</p><p><strong>3. Having no military plan.</strong> A squad created during a siege is late.</p><p><strong>4. Ignoring stress.</strong> Bedrooms, temples, taverns, clothing and corpse handling are infrastructure.</p><p><strong>5. Opening unsafe paths.</strong> Caverns, rivers and map edges need control points.</p>"
-        },
-        {
-          "h": "Recommendations",
-          "body": "<p>When lost, do not add complexity. Stabilize alcohol, prepared meals, beds, refuse, entrance control and a small squad. Once those are boring, the fun projects become safer.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "body": "<p>Read <a href=\"/guides/why-fortresses-fail\">Why Fortresses Fail</a>, <a href=\"/beginner-guide/first-fortress-tutorial\">First Fortress Tutorial</a>, <a href=\"/guides/survive-first-winter\">Survive First Winter</a>, <a href=\"/fortress/bedrooms-happiness\">Bedrooms and Happiness</a> and <a href=\"/world/caverns\">Caverns</a>.</p>"
+          "h": "Your bed order stops at five or runs past it",
+          "body": "<p>Open the order with <strong>o</strong> and compare its quantity with the condition that starts it. Suppose a batch makes two beds and its only condition is <strong>Less Than 5</strong> matching beds.</p><ul><li>With five at the next check, it waits. <strong>At Most 5</strong> would include five.</li><li>With four, the condition passes. If both jobs finish and the new beds count, four plus two makes six, assuming no beds were used in the meantime. The condition controls when the batch starts.</li></ul><p>If you want to go from four to five, try a quantity of one. If nothing starts, check the schedule and every other condition. They must all pass at the same check. When the beds are ready, <a href=\"/fortress/bedrooms-happiness/\">place them in rooms</a> before ordering replacements.</p>"
         }
       ],
       "related": [
         {
-          "label": "Why Fortresses Fail",
-          "href": "/guides/why-fortresses-fail"
+          "href": "/industry/industry-chains",
+          "label": "Trace a missing workshop input"
         },
         {
-          "label": "First Fortress Tutorial",
-          "href": "/beginner-guide/first-fortress-tutorial"
+          "href": "/industry/brewing",
+          "label": "Check the still"
         },
         {
-          "label": "Survive First Winter",
-          "href": "/guides/survive-first-winter"
+          "href": "/industry/cooking",
+          "label": "Keep ingredients out of meals"
         },
         {
-          "label": "Bedrooms and Happiness",
-          "href": "/fortress/bedrooms-happiness"
+          "href": "/fortress/bedrooms-happiness",
+          "label": "Put beds to use"
         },
         {
-          "label": "Caverns",
-          "href": "/world/caverns"
+          "href": "/beginner-guide/first-fortress-tutorial",
+          "label": "Set up a small shelter"
         }
       ],
       "sources": [
@@ -243,6 +253,38 @@
         "bay12",
         "reddit",
         "steamDiscussions"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Steam Fortress mode, default PC controls. Order settings follow the 53.17 wiki. Announcement order and workshop selection cover 53.18.",
+      "references": [
+        {
+          "label": "Bay 12 Games on 53.18 announcements and workshop preference",
+          "url": "https://bay12games.com/dwarves/index.html#2026-12-17"
+        },
+        {
+          "label": "Dwarf Fortress Wiki on link direction and empty barrels",
+          "url": "https://dwarffortresswiki.org/index.php/Stockpile"
+        },
+        {
+          "label": "Brewing inputs and tasks",
+          "url": "https://dwarffortresswiki.org/index.php/Still"
+        },
+        {
+          "label": "Local tasks, worker restrictions and work orders",
+          "url": "https://dwarffortresswiki.org/index.php/Workshop"
+        },
+        {
+          "label": "Appointing a manager and assigning an office",
+          "url": "https://dwarffortresswiki.org/index.php/Manager"
+        },
+        {
+          "label": "Condition checks, comparisons and repeat schedules",
+          "url": "https://dwarffortresswiki.org/index.php/Work_orders"
+        },
+        {
+          "label": "Wood and the Make bed task",
+          "url": "https://dwarffortresswiki.org/index.php/Bed"
+        }
       ]
     },
     {
