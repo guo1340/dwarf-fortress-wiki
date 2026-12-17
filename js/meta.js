@@ -35,7 +35,7 @@
 
   function seoFor(route) {
     const info = routeInfo(route);
-    const canonical = S.baseUrl + (info.route === '/' ? '/' : info.route);
+    const canonical = S.baseUrl + (info.route.endsWith('/') || info.route.endsWith('.html') ? info.route : info.route + '/');
     let title = S.shortName + ' - Dwarven Engineering Archive';
     let description = S.defaultDescription;
     let keywords = ['Dwarf Fortress wiki', 'Dwarf Fortress guide'];
