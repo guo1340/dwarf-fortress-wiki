@@ -398,19 +398,19 @@
       "title": "DFHack Installation",
       "sub": "Mods & DFHack",
       "href": "/mods/dfhack-installation",
-      "tags": "DFHack is a toolbox for automation, inspection and controlled mercy. Installation Version matching Launcher Permissions Backups"
+      "tags": "Install DFHack for Dwarf Fortress 53.17 on Windows. Choose Steam or a manual ZIP, then test the launcher before opening a save. 64-bit Windows Dwarf Fortress 53.17 DFHack 53.17-r2 A separate save backup Match the release before opening a save Start the Steam app once Check the folder level for a manual install Test at the title screen"
     },
     {
       "title": "Best DFHack Commands",
       "sub": "Mods & DFHack",
       "href": "/mods/dfhack-commands",
-      "tags": "DFHack commands can save time, diagnose problems and ruin discipline if used blindly. cleanowned autolabor workflow fix commands Performance"
+      "tags": "Find a hospital, check a walking route or trace wagon access with DFHack. Preview a command before you run it and learn what the map colors mean. DFHack 53.17-r2 A loaded fortress The command launcher Read the help before you run a tool Find the hospital entrance Trace a route back to the stockpile Use a different check for wagons"
     },
     {
       "title": "Performance Optimization",
       "sub": "Mods & DFHack",
       "href": "/mods/performance-optimization",
-      "tags": "FPS death is an engineering problem with pathing, population and item count at its center. Population caps Pathing Item cleanup Cavern access DFHack tools"
+      "tags": "Read both FPS numbers before changing a fortress. Compare the same save under two settings and check what DFHack measured while play was unpaused. A repeatable view Game and graphics caps An unpaused sample DFHack for optional checks Which number is slow? Try one reversible change Check which DFHack tools were active When only one job has stopped"
     },
     {
       "title": "How to Stop Tantrum Spirals",

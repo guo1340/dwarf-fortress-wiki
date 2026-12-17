@@ -4199,231 +4199,263 @@
       "category": "mods",
       "id": "dfhack-installation",
       "title": "DFHack Installation",
-      "summary": "DFHack is a toolbox for automation, inspection and controlled mercy.",
+      "summary": "Install DFHack for Dwarf Fortress 53.17 on Windows. Choose Steam or a manual ZIP, then test the launcher before opening a save.",
       "stats": [
-        "Installation",
-        "Version matching",
-        "Launcher",
-        "Permissions",
-        "Backups"
+        "64-bit Windows",
+        "Dwarf Fortress 53.17",
+        "DFHack 53.17-r2",
+        "A separate save backup"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>DFHack is a toolbox for automation, inspection and controlled mercy.</p>"
+          "h": "Match the release before opening a save",
+          "body": "<p>Close the game and keep a separate copy of any saves you care about. For Dwarf Fortress <strong>53.17</strong>, the matching DFHack release covered here is <strong>53.17-r2</strong>. The release supports Steam, Itch and Classic. The <code>r2</code> identifies the DFHack revision.</p><p>If your game has moved past 53.17, stop here and look for a release that supports your version. An older DFHack build cannot support a newer game release. Choose one installation method below.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Start the Steam app once",
+          "body": "<p>For a Steam copy of the game, install the separate <strong>DFHack</strong> app from the Steam store. Looking through Workshop subscriptions will miss it. Start DFHack itself from your library once so it can install into the game folder. After that, launching either app can start the game with DFHack.</p><p>For example, if both apps show as installed but you have only opened Dwarf Fortress, close the game and launch DFHack before trying any manual file changes.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Installation",
-            "Version matching",
-            "Launcher",
-            "Permissions",
-            "Backups"
-          ]
+          "h": "Check the folder level for a manual install",
+          "body": "<p>On the GitHub release page linked below, expand <strong>Assets</strong> and choose the Windows 64-bit release ZIP. Skip the source code archives. Extract the package and copy all its contents into the Dwarf Fortress folder that already contains <code>data</code>.</p><p>Check the result from that folder. You should see <code>data</code> and <code>hack</code> side by side. If you have to enter another folder to find <code>hack</code>, you copied the wrapper folder. Check the extraction location before trying again.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Test at the title screen",
+          "body": "<p>Open the game and press <strong>Ctrl+Shift+D</strong> or the backtick key. If the launcher appears, type <code>gui/launcher</code>. Look for the help text in the lower panel, then press Esc. This checks the interface without loading your fortress.</p><p>Once the fortress is open, try <a href=\"/mods/dfhack-commands/\">finding a location by name</a>. If the launcher works but play feels slower, <a href=\"/mods/performance-optimization/\">compare the two FPS readings</a> before changing any settings.</p>"
         }
       ],
       "related": [
         {
-          "label": "Installation",
-          "href": "/mods"
+          "label": "Find a room with DFHack",
+          "href": "/mods/dfhack-commands"
         },
         {
-          "label": "Version matching",
-          "href": "/mods"
+          "label": "Read the FPS counter",
+          "href": "/mods/performance-optimization"
         },
         {
-          "label": "Launcher",
-          "href": "/mods"
+          "label": "Choose a first embark site",
+          "href": "/guides/best-embark-locations"
+        },
+        {
+          "label": "Plan a fortress layout",
+          "href": "/guides/best-fortress-layouts"
+        },
+        {
+          "label": "Check the hospital setup",
+          "href": "/fortress/hospitals"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Dwarf Fortress 53.17 with DFHack 53.17-r2 on 64-bit Windows. Steam app for a Steam copy or manual installation.",
+      "references": [
+        {
+          "label": "DFHack version matching and archive installation",
+          "url": "https://docs.dfhack.org/en/53.17-r2/docs/Installing.html"
+        },
+        {
+          "label": "DFHack on Steam and the first launch",
+          "url": "https://store.steampowered.com/app/2346660/DFHack"
+        },
+        {
+          "label": "DFHack launcher shortcuts and help preview",
+          "url": "https://docs.dfhack.org/en/53.17-r2/docs/tools/gui/launcher.html"
+        },
+        {
+          "label": "DFHack 53.17-r2 release and supported editions",
+          "url": "https://github.com/DFHack/dfhack/releases/tag/53.17-r2"
+        },
+        {
+          "label": "Bay 12 Games — 53.17 release",
+          "url": "https://www.bay12games.com/dwarves/"
+        }
       ]
     },
     {
       "category": "mods",
       "id": "dfhack-commands",
       "title": "Best DFHack Commands",
-      "summary": "DFHack commands can save time, diagnose problems and ruin discipline if used blindly.",
+      "summary": "Find a hospital, check a walking route or trace wagon access with DFHack. Preview a command before you run it and learn what the map colors mean.",
       "stats": [
-        "cleanowned",
-        "autolabor",
-        "workflow",
-        "fix commands",
-        "Performance"
+        "DFHack 53.17-r2",
+        "A loaded fortress",
+        "The command launcher"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>DFHack commands can save time, diagnose problems and ruin discipline if used blindly.</p>"
+          "h": "Read the help before you run a tool",
+          "body": "<p>Press <strong>Ctrl+Shift+D</strong> to open the launcher. Type <code>gui/pathable</code> and stop before pressing Enter. The lower panel shows how the tool works. Press Esc to leave it unopened. If the launcher never appears, check the <a href=\"/mods/dfhack-installation/\">first launch steps</a>.</p><p>To browse from a blank line, run <code>ls inspection</code> with Enter. This lists commands tagged for inspection. Run <code>help gui/pathable</code> to read the instructions for that tool. If the panel still shows output while you type a new name, press Ctrl+T to return to help.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Find the hospital entrance",
+          "body": "<p>Suppose a patient needs supplies and you have forgotten which level holds the hospital. Run <code>gui/sitemap</code>, search the locations for your hospital and click its entry to center the map. If the location spans several zones, click the same entry again to cycle through them.</p><p>Pick a floor tile at the entrance as a starting point. If the room itself needs attention, check the <a href=\"/fortress/hospitals/\">hospital furniture and supplies</a> separately.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "cleanowned",
-            "autolabor",
-            "workflow",
-            "fix commands",
-            "Performance"
-          ]
+          "h": "Trace a route back to the stockpile",
+          "body": "<p>Run <code>gui/pathable</code> in <strong>Follow mouse</strong> mode. Hover over that entrance and look at the visible tiles leading to the supply pile. In graphics mode a yellow box marks a reachable tile, a red X marks one the tool reports as out of reach and a dot in the box marks the origin. In ASCII mode look for green, red and cyan respectively.</p><p>If the route lights up but a workshop still lacks material, check its <a href=\"/industry/industry-chains/\">input stockpile links</a>. A route on the map tells you nothing about which pile the workshop may use.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Use a different check for wagons",
+          "body": "<p>For a wagon approach, switch to <strong>Depot</strong> mode. It checks tiles wagons can traverse toward the trade depot. The targets now mark entry tiles at the map edge. Keep that result separate from the route you traced on foot.</p><p>The map check misses routes that require climbing or flight. A red mark near a cavern opening cannot rule out a <a href=\"/guides/forgotten-beasts/\">flying threat</a> coming through it.</p>"
         }
       ],
       "related": [
         {
-          "label": "cleanowned",
-          "href": "/mods"
+          "label": "Check your DFHack installation",
+          "href": "/mods/dfhack-installation"
         },
         {
-          "label": "autolabor",
-          "href": "/mods"
+          "label": "Compare simulation speed and graphics",
+          "href": "/mods/performance-optimization"
         },
         {
-          "label": "workflow",
-          "href": "/mods"
+          "label": "Inspect the hospital",
+          "href": "/fortress/hospitals"
+        },
+        {
+          "label": "Trace missing materials",
+          "href": "/industry/industry-chains"
+        },
+        {
+          "label": "Review the fortress entrance",
+          "href": "/military/defenses"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Fortress mode on PC 53.17 with DFHack 53.17-r2 and default launcher keys.",
+      "references": [
+        {
+          "label": "DFHack launcher keys and help panel",
+          "url": "https://docs.dfhack.org/en/53.17-r2/docs/tools/gui/launcher.html"
+        },
+        {
+          "label": "DFHack command and tag search",
+          "url": "https://docs.dfhack.org/en/53.17-r2/docs/tools/ls.html"
+        },
+        {
+          "label": "DFHack help syntax",
+          "url": "https://docs.dfhack.org/en/53.17-r2/docs/tools/help.html"
+        },
+        {
+          "label": "DFHack location search",
+          "url": "https://docs.dfhack.org/en/53.17-r2/docs/tools/gui/sitemap.html"
+        },
+        {
+          "label": "DFHack path colors, modes and limitations",
+          "url": "https://docs.dfhack.org/en/53.17-r2/docs/tools/gui/pathable.html"
+        },
+        {
+          "label": "Dwarf Fortress Wiki on workshop supply links",
+          "url": "https://dwarffortresswiki.org/index.php/Stockpile"
+        },
+        {
+          "label": "DFHack 53.17-r2 release and supported editions",
+          "url": "https://github.com/DFHack/dfhack/releases/tag/53.17-r2"
+        },
+        {
+          "label": "Bay 12 Games — 53.17 release",
+          "url": "https://www.bay12games.com/dwarves/"
+        }
       ]
     },
     {
       "category": "mods",
       "id": "performance-optimization",
       "title": "Performance Optimization",
-      "summary": "FPS death is an engineering problem with pathing, population and item count at its center.",
+      "summary": "Read both FPS numbers before changing a fortress. Compare the same save under two settings and check what DFHack measured while play was unpaused.",
       "stats": [
-        "Population caps",
-        "Pathing",
-        "Item cleanup",
-        "Cavern access",
-        "DFHack tools"
+        "A repeatable view",
+        "Game and graphics caps",
+        "An unpaused sample",
+        "DFHack for optional checks"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>FPS death is an engineering problem with pathing, population and item count at its center.</p>"
+          "h": "Which number is slow?",
+          "body": "<p>In Settings, open <strong>Game</strong> and turn on <strong>Show frames-per-second</strong>. With play running, read the number on the left for simulation ticks per second. The number in parentheses counts graphical frames per second.</p><p>If the fortress progresses slowly, check the <strong>Game frames-per-second cap</strong> under Game. For choppy drawing, look at the <strong>Graphical FPS cap</strong> under Video. Write down both caps before changing either. If a rate is already at its cap, you need a higher limit to test whether it can go faster.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Try one reversible change",
+          "body": "<p>Start from the same save and camera position for each run. Compare equal stretches of unpaused play. If you are testing the graphics limit, keep the simulation cap fixed and change only the graphical cap. Record both readings at the same intervals, then restore the original setting and repeat.</p><p>For a hypothetical test, raise the graphical cap from 30 to 50. Suppose the readings change from <strong>72 (30)</strong> to <strong>72 (42)</strong>. In this example the display draws 42 - 30 = 12 more frames per second. Simulation speed changes by 72 - 72 = 0 ticks per second. The new graphical rate is still below its cap.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Population caps",
-            "Pathing",
-            "Item cleanup",
-            "Cavern access",
-            "DFHack tools"
-          ]
+          "h": "Check which DFHack tools were active",
+          "body": "<p>If you use <a href=\"/mods/dfhack-installation/\">DFHack</a>, load the fortress and press <strong>Ctrl+Shift+E</strong> to open its control panel. Under Automation, look for tools switched on in the <strong>Enabled</strong> list. Autostart covers tools set to run when the game or a new fort starts. Record the active tools before comparing saves.</p><p>DFHack writes <code>dfhack-perf-counters.dat</code> alongside the save files. By default its report covers unpaused time from loading to saving. A report from a long session includes activity outside your test window. Use a fresh load for a cleaner comparison.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "When only one job has stopped",
+          "body": "<p>If the simulation keeps moving and a single workshop is idle, check that job first. Use the <a href=\"/mods/dfhack-commands/\">route display</a> to inspect access, then check the <a href=\"/industry/industry-chains/\">workshop supply links</a>. Neither FPS number tells you whether a worker can fetch a particular item.</p>"
         }
       ],
       "related": [
         {
-          "label": "Population caps",
-          "href": "/mods"
+          "label": "Use the route display",
+          "href": "/mods/dfhack-commands"
         },
         {
-          "label": "Pathing",
-          "href": "/mods"
+          "label": "Check DFHack versions",
+          "href": "/mods/dfhack-installation"
         },
         {
-          "label": "Item cleanup",
-          "href": "/mods"
+          "label": "Find a stalled workshop job",
+          "href": "/industry/industry-chains"
+        },
+        {
+          "label": "Trace workshop access",
+          "href": "/fortress/fortress-design"
+        },
+        {
+          "label": "Review a fortress layout",
+          "href": "/guides/best-fortress-layouts"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Fortress mode on PC 53.17. Optional tools use DFHack 53.17-r2 and default shortcuts.",
+      "references": [
+        {
+          "label": "Dwarf Fortress Wiki on game and graphics caps",
+          "url": "https://dwarffortresswiki.org/index.php/Settings"
+        },
+        {
+          "label": "Dwarf Fortress Wiki on simulation and graphics rates",
+          "url": "https://dwarffortresswiki.org/index.php/Frames_per_second"
+        },
+        {
+          "label": "DFHack performance monitoring",
+          "url": "https://docs.dfhack.org/en/53.17-r2/docs/Core.html"
+        },
+        {
+          "label": "DFHack active tools and startup settings",
+          "url": "https://docs.dfhack.org/en/53.17-r2/docs/tools/gui/control-panel.html"
+        },
+        {
+          "label": "DFHack route display",
+          "url": "https://docs.dfhack.org/en/53.17-r2/docs/tools/gui/pathable.html"
+        },
+        {
+          "label": "Dwarf Fortress Wiki on workshop supply links",
+          "url": "https://dwarffortresswiki.org/index.php/Stockpile"
+        },
+        {
+          "label": "DFHack 53.17-r2 release and supported editions",
+          "url": "https://github.com/DFHack/dfhack/releases/tag/53.17-r2"
+        },
+        {
+          "label": "Bay 12 Games — 53.17 release",
+          "url": "https://www.bay12games.com/dwarves/"
+        }
       ]
     },
     {
