@@ -112,36 +112,110 @@
       "id": "industry",
       "title": "Industry",
       "icon": "anvil",
-      "summary": "Farming, brewing, cooking, mining, smithing, soap, glass, cloth, leather and trade."
+      "summary": "Farming, brewing, cooking, mining, smithing, soap, glass, cloth, leather and trade.",
+      "directory": {
+        "lead": "Trace a stalled workshop order back to its last finished ingredient. For steel, start by counting ordinary iron and pig iron separately.",
+        "heading": "Do you need another pig iron job?",
+        "tip": "For each pig iron bar you make, keep one ordinary iron bar for the steel job.",
+        "body": "Suppose you have three ordinary iron bars and one pig iron bar. You want four steel bars. Set aside two ordinary bars for the two steel jobs. Turn only the third into pig iron. You now have two pairs, each worth two steel bars. With a conventional smelter, budget three flux stones and six units of fuel across those three jobs. If all three jobs use magma, you still need three units of fuel for carbon.",
+        "cards": {
+          "steel-production": "Change the target or enter the pig iron you already have to check the remaining materials.",
+          "industry-chains": "If the ingredients look right, check which workshop can take the order and how large a batch it requests.",
+          "farming": "Check the season and the planting stock before expanding a plot.",
+          "brewing": "Match the stacks of plants to the empty containers available at the still.",
+          "cooking": "Review the kitchen settings before committing planting stock to meals."
+        },
+        "updated": "2026-12-18"
+      }
     },
     {
       "id": "military",
       "title": "Military",
       "icon": "shield",
-      "summary": "Squads, weapons, armor, defenses, sieges, war animals and megaproject weapons."
+      "summary": "Squads, weapons, armor, defenses, sieges, war animals and megaproject weapons.",
+      "directory": {
+        "lead": "Test the gate, the barracks and the equipment list separately. A squad at the entrance can hide a gap in the defenses.",
+        "heading": "Will the gate actually block the road?",
+        "tip": "Clear the bridge before testing the lever. Watch which edge rises into a wall.",
+        "body": "Imagine an entrance with solid ground under the whole bridge. A retracting bridge disappears and leaves the road open. Choose a raising bridge with the wall edge across the road. Starting from scratch, reserve three mechanisms for the controls. One builds the lever and two link it to the bridge. Clear the deck before the test because a raising bridge can fling anyone standing on it.",
+        "cards": {
+          "defenses": "Check the wall position and test the linked lever before relying on the gate.",
+          "squad-setup": "If a melee squad stands idle, check its training assignment in the barracks and its orders.",
+          "armor": "Open the Equip screen to compare the uniform with what each soldier is actually wearing."
+        },
+        "updated": "2026-12-18"
+      }
     },
     {
       "id": "creatures",
       "title": "Creatures",
       "icon": "dragon",
-      "summary": "Civilized races, underground creatures, forgotten beasts, titans, necromancers and werebeasts."
+      "summary": "Civilized races, underground creatures, forgotten beasts, titans, necromancers and werebeasts.",
+      "directory": {
+        "lead": "Start with the alert and the route into your fortress. A threat under the workshops calls for a different search than one on the surface.",
+        "heading": "Which entrance should you check first?",
+        "tip": "Look for a line of sight to the remains if the combat log reports a necromancer raising the dead.",
+        "body": "Suppose your surface gate is shut but a forgotten beast appears in the caverns. Trace the stairs from the cavern work site back to the dining hall. A closed front gate does nothing for that route. If the beast shoots webs, even a gap it cannot cross may leave your workers exposed. For a titan, start with surface approaches instead.",
+        "cards": {
+          "necromancers": "If the combat log shows the dead rising, check who can see the bodies before sending more soldiers into the same space."
+        },
+        "updated": "2026-12-18"
+      }
     },
     {
       "id": "world",
       "title": "World",
       "icon": "mountain",
-      "summary": "World generation, biomes, caverns, magma, aquifers, weather and climate."
+      "summary": "World generation, biomes, caverns, magma, aquifers, weather and climate.",
+      "directory": {
+        "lead": "Compare aquifer labels before you embark. A site that looks ideal on the surface can put fast-flowing water in the path of your main stairs.",
+        "heading": "Light or varied aquifer?",
+        "tip": "When a miner strikes damp stone, check for water beside or above the tile before assuming you found an aquifer.",
+        "body": "Imagine two sites with the same timber and ores. One shows a light aquifer and the other says varied. Choose the light site if your priority is reaching dry stone quickly. A varied site includes both light and heavy aquifers. The default four-by-four selection covers 16 embark tiles, and the label does not tell you which kind lies under your planned staircase. Even at the light site, try a small shaft first. Work down one level at a time and wall off leaks before opening the next level. Waiting for an aquifer to run dry will leave the miners waiting forever.",
+        "cards": {
+          "aquifers": "Check what the damp stone warning means before you resume digging.",
+          "world-generation": "Decide which settings to change before you generate another world.",
+          "biomes": "Compare the resources and hazards at your candidate sites.",
+          "weather-climate": "Check the local climate before planning surface work.",
+          "caverns": "Plan how to close the access route before you send workers below.",
+          "magma": "Check the forge layout before opening a channel."
+        },
+        "updated": "2026-12-18"
+      }
     },
     {
       "id": "adventure-mode",
       "title": "Adventure Mode",
       "icon": "sword",
+      "directory": {
+        "lead": "Choose a skill before you leave town or check where a dodge will put you once a fight starts.",
+        "heading": "Would you dodge toward the river?",
+        "body": "Imagine a dwarf with no swimming experience fighting on the bank. A manual dodge moves one tile. If that tile is 7/7 surface water, an untrained dwarf starts drowning. Look for an empty tile along the bank instead. A creature standing on your escape tile blocks the dodge. Even a trained swimmer can drown under another layer of water.",
+        "tip": "Check the landing tile before choosing a dodge direction.",
+        "cards": {
+          "character-creation": "Planning a river crossing? Check the swimming choice alongside your starting weapon and skill.",
+          "combat-guide": "Already fighting? Check the ground around you before taking time to aim at a particular body part."
+        },
+        "updated": "2026-12-18"
+      },
       "summary": "Character creation, combat, survival, quests, exploration and companions."
     },
     {
       "id": "mods",
       "title": "Mods & DFHack",
       "icon": "gear",
+      "directory": {
+        "lead": "Check a DFHack version, choose a route diagnostic or compare performance on the same save.",
+        "heading": "Can a dwarf reach the depot but a wagon cannot?",
+        "body": "In DFHack 53.17-r2, open gui/pathable and choose the mode that matches the problem. Follow mouse checks which tiles are reachable from the tile under the cursor. Depot checks wagon access to the trade depot. If you checked the walking route first, switch to Depot before widening any tunnels.",
+        "tip": "Check the Dwarf Fortress version before installing DFHack. A newer game build can require a newer release.",
+        "cards": {
+          "dfhack-installation": "Check the Windows setup for Dwarf Fortress 53.17 and test the launcher.",
+          "dfhack-commands": "Look up the route overlay and its map colors before changing your entrance.",
+          "performance-optimization": "If the problem is speed, compare the two FPS readings under controlled conditions."
+        },
+        "updated": "2026-12-18"
+      },
       "summary": "Best mods, Steam Workshop, graphics packs, DFHack installation and commands."
     },
     {
@@ -167,13 +241,35 @@
       "id": "blueprints",
       "title": "Blueprints",
       "icon": "grid",
+      "directory": {
+        "lead": "Choose a starting layout or trace a missing input through an existing workshop floor.",
+        "heading": "Why is the workshop ignoring nearby stone?",
+        "body": "Sketch a workshop with two stockpiles beside it. Only the west pile gives to the workshop, and that pile is empty. Granite in the east pile can sit one tile away and still be unavailable. Once you link an input pile, the workshop takes materials only from its linked suppliers. Check the direction of the link and the materials allowed in each pile before you move the workshop.",
+        "tip": "Draw an arrow from each supplying pile to its workshop. Check which supplies those arrows leave out.",
+        "cards": {
+          "starter-fortress": "Planning the first floor? Mark your entrance and the space you want to reserve for new workshops.",
+          "industry-layouts": "Expanding an industry? Trace one material from its input stockpile through the workshop to storage."
+        },
+        "updated": "2026-12-18"
+      },
       "summary": "Fortress layouts, industry layouts, defense patterns and megaproject inspiration."
     },
     {
       "id": "updates",
       "title": "Updates",
       "icon": "horn",
-      "summary": "Steam update summaries, patch notes, dev diary summaries and roadmap watchpoints."
+      "summary": "Steam update summaries, patch notes, dev diary summaries and roadmap watchpoints.",
+      "directory": {
+        "lead": "Start with the version on your save. The December 2026 changes to burrows and work orders call for different checks than the older changes to world generation.",
+        "heading": "Where did the next work order go?",
+        "tip": "In 53.18, burrow assignment shows work details, squads and other burrows. Check those columns before moving a group.",
+        "body": "Bay 12 released 53.18 on December 17, 2026. Work orders now favor workshops with fewer tasks. If two workshops can do the same job and one has a longer queue, check the quieter shop before submitting a duplicate order. The change describes a preference, so check both queues. If you are looking for the extinct animals introduced in 53.15, a workshop check will not help. That release requires a newly generated world for those animals. Check the extinct animal setting during generation, since one option keeps them extinct.",
+        "cards": {
+          "patch-notes": "Compare the 53.15 animal settings, the 53.16 tavern fix and the mining sounds in 53.17.",
+          "dev-diary-summaries": "Match a development announcement to a release before expecting a feature in your fortress."
+        },
+        "updated": "2026-12-18"
+      }
     }
   ],
   "tips": [

@@ -258,7 +258,7 @@
         <p class="lead">${esc(directory.lead)}</p>
         <h2>${esc(directory.heading)}</h2><p>${esc(directory.body)}</p>
         <div class="cards">${cards.join('')}</div>
-        ${other.length ? `<h2>More in this section</h2><ul>${other.map(p => `<li><a href="/${esc(id)}/${esc(p.id)}/">${esc(p.title)}</a></li>`).join('')}</ul>` : ''}
+${other.length ? `        <h2>More in this section</h2><ul>${other.map(p => `<li><a href="/${esc(id)}/${esc(p.id)}/">${esc(p.title)}</a></li>`).join('')}</ul>` : ''}
         <p>Check the version and sources in each featured guide before applying it to your save. <a href="/contact/">Report a correction</a>.</p>
       </section>${adSlot('in-article')}`;
       return;
