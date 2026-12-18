@@ -332,7 +332,7 @@
       "title": "Magma Guide",
       "sub": "World",
       "href": "/world/magma",
-      "tags": "Magma turns fuel problems into engineering problems. Volcanoes Magma sea Magma forges Pumps Safety"
+      "tags": "A magma forge needs an opening under an outer tile. Check the position and depth before digging another channel or moving an anvil. 3 × 3 forge Eight outer positions 4/7 minimum depth Magma-safe anvil"
     },
     {
       "title": "Aquifer Guide",
@@ -356,7 +356,7 @@
       "title": "Adventure Mode Combat",
       "sub": "Adventure Mode",
       "href": "/adventure-mode/combat-guide",
-      "tags": "Adventure combat rewards targeting, wrestling, positioning and knowing when to leave. Wrestling Weapon combat Targeted attacks Bleeding Retreat"
+      "tags": "Check your footing before aiming. Choose a body part and an attack together, then decide whether the extra accuracy is worth the time. Dodge space Aimed attacks Quick or precise Opportunity markers"
     },
     {
       "title": "Adventure Survival",

@@ -3382,77 +3382,53 @@
       "category": "world",
       "id": "magma",
       "title": "Magma Guide",
-      "summary": "Magma turns fuel problems into engineering problems.",
+      "summary": "A magma forge needs an opening under an outer tile. Check the position and depth before digging another channel or moving an anvil.",
       "stats": [
-        "Volcanoes",
-        "Magma sea",
-        "Magma forges",
-        "Pumps",
-        "Safety"
+        "3 × 3 forge",
+        "Eight outer positions",
+        "4/7 minimum depth",
+        "Magma-safe anvil"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Magma turns fuel problems into engineering problems.</p>"
+          "h": "Mark the footprint on two levels",
+          "body": "<p>Plan a three-by-three magma forge on the workshop level. Count nine positions and cross out the center. That leaves eight possible positions for the heat opening. You only need one. Check the tile directly below it, one level down. The magma there must be at least <strong>4/7</strong> deep.</p><p>For example, choose the northwest corner. Put your cursor on that corner and look down one level without moving sideways. If the deep magma is below the center instead, try shifting the planned footprint one tile before changing the pool.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Three layouts that look almost right",
+          "body": "<ul><li><strong>7/7 below the center only.</strong> The depth is enough, but the position fails. Move the plan so the opening falls on the outer ring.</li><li><strong>3/7 below an open corner.</strong> The position works but the depth is short by one step. Look for a deeper spot.</li><li><strong>4/7 below a solid corner floor.</strong> The depth and position work, but the floor separates the forge from its heat source. Plan an opening at that position before construction.</li></ul>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Volcanoes",
-            "Magma sea",
-            "Magma forges",
-            "Pumps",
-            "Safety"
-          ]
-        },
-        {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Check materials and protect the opening",
+          "body": "<p>Choose magma-safe construction materials and a magma-safe anvil. If an unusual artifact anvil is missing from the list, check its material before blaming the layout.</p><p>Allow for a fall or a creature coming up from below. The workshop itself does not seal the hole. Keep the planned opening away from through traffic and check access from the magma side before putting the forge into service.</p><p>The forge draws heat without consuming the magma. If a working setup loses depth, inspect the pool and its connections before planning regular top-ups for smithing.</p>"
         }
       ],
       "related": [
         {
-          "label": "Volcanoes",
-          "href": "/world"
+          "label": "Plan smithing jobs",
+          "href": "/industry/smithing"
         },
         {
-          "label": "Magma sea",
-          "href": "/world"
-        },
-        {
-          "label": "Magma forges",
-          "href": "/world"
+          "label": "Check steel production",
+          "href": "/industry/steel-production"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "scope": "Fortress Mode, v53.17 community references. Placement checks for a magma forge. The examples assume a single possible heat opening.",
+      "datePublished": "2026-05-24",
+      "lastUpdated": "2026-12-18",
+      "references": [
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Magma_forge",
+          "label": "Dwarf Fortress Wiki · Anvil, construction materials and placement"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Magma",
+          "label": "Dwarf Fortress Wiki · Workshop heat, depth, access and consumption"
+        }
       ]
     },
     {
@@ -3665,77 +3641,53 @@
       "category": "adventure-mode",
       "id": "combat-guide",
       "title": "Adventure Mode Combat",
-      "summary": "Adventure combat rewards targeting, wrestling, positioning and knowing when to leave.",
+      "summary": "Check your footing before aiming. Choose a body part and an attack together, then decide whether the extra accuracy is worth the time.",
       "stats": [
-        "Wrestling",
-        "Weapon combat",
-        "Targeted attacks",
-        "Bleeding",
-        "Retreat"
+        "Dodge space",
+        "Aimed attacks",
+        "Quick or precise",
+        "Opportunity markers"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Adventure combat rewards targeting, wrestling, positioning and knowing when to leave.</p>"
+          "h": "Would you fight here?",
+          "body": "<p>Imagine an enemy at the end of a narrow ledge and a broad patch of ground behind you. If you still have room to choose, make the enemy come to you on the broad ground. A successful dodge can take you over an edge into a pit or water. A better Dodger skill helps you avoid blows, but the landing still matters.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Read the target and the attack together",
+          "body": "<p>In an aimed attack, choose a body part and then examine the attacks available against it. Look for the difficulty label on the actual move. If you see a <strong>!</strong> on a body part, inspect the next list. The opening belongs to a particular attack. Picking a different attack against that same part can waste it.</p><p>Suppose you planned to hit the head, but that attack looks difficult and an arm shows an opening. Check which move has the advantage on the arm. If your immediate goal is to land a hit, I would take the favorable arm attack instead of committing to a difficult head strike.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Wrestling",
-            "Weapon combat",
-            "Targeted attacks",
-            "Bleeding",
-            "Retreat"
-          ]
-        },
-        {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Choose how much time to spend",
+          "body": "<ul><li><strong>Quick</strong> trades power for speed. Use it when you want a shorter commitment and can accept a weaker hit.</li><li><strong>Heavy</strong> hits harder but takes longer. Consider it when the target already looks easy to hit.</li><li><strong>Precise</strong> improves accuracy at a large time cost. If a target looks difficult, compare another body part before choosing this option.</li></ul><p>Before attacking again, check your new position. If you are now beside a drop, reconsider where the next dodge could end.</p>"
         }
       ],
       "related": [
         {
-          "label": "Wrestling",
-          "href": "/adventure-mode"
+          "label": "Choose starting combat skills",
+          "href": "/adventure-mode/character-creation"
         },
         {
-          "label": "Weapon combat",
-          "href": "/adventure-mode"
-        },
-        {
-          "label": "Targeted attacks",
-          "href": "/adventure-mode"
+          "label": "Plan your next journey",
+          "href": "/adventure-mode/quests-exploration"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "scope": "Adventure Mode, v53.17 community references. Use the attack choices shown in your build. Examples assume an opponent with a head and arms.",
+      "datePublished": "2026-05-24",
+      "lastUpdated": "2026-12-18",
+      "references": [
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Combat",
+          "label": "Dwarf Fortress Wiki · Aimed attacks, openings and attack styles"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Combat_skill",
+          "label": "Dwarf Fortress Wiki · Dodger and falls across levels"
+        }
       ]
     },
     {
