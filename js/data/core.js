@@ -50,12 +50,36 @@
       "id": "beginner-guide",
       "title": "Beginner Guide",
       "icon": "mug",
+      "directory": {
+        "lead": "Choose your next step in Dwarf Fortress from the embark map, the starting wagon or a cancelled workshop job.",
+        "heading": "Where are you stuck?",
+        "tip": "If you already see the wagon, start with the first stair.",
+        "body": "At the wagon, try one small project before planning a whole floor. Follow a bed from the workshop to its final position. If the bed never gets made, check the order. If you have a finished bed, go back to the tutorial for placement and the dormitory.",
+        "cards": {
+          "getting-started": "Still looking at the map? Choose between the tutorial and your own site, then learn how to find the wagon.",
+          "first-fortress-tutorial": "At the wagon? Dig a stair, shelter the supplies and set up a dormitory. Follow your first crop through to a drink.",
+          "common-beginner-mistakes": "Job cancelled? Check the brewing container, the workshop handling the order and the size of the batch."
+        },
+        "updated": "2026-12-18"
+      },
       "summary": "Steam setup, first fortress tutorials, starter layouts and beginner mistakes."
     },
     {
       "id": "fortress",
       "title": "Fortress",
       "icon": "fortress",
+      "directory": {
+        "lead": "Trace a stalled job, an unclaimed room or a delay in hospital care before you dig more space.",
+        "heading": "A bed is empty. What did you expect to happen?",
+        "tip": "A spare bed tells you little about who owns the bedroom.",
+        "body": "For a resident who needs a private room, inspect the bedroom assignment. For an injured dwarf waiting outside, check the route to the hospital and look for a rescue job. If the patient is already inside, check for a diagnosis. Each problem calls for a different check before you order another bed.",
+        "cards": {
+          "bedrooms-happiness": "Check ownership and household assignments before adding another row of bedrooms.",
+          "hospitals": "Follow an injured dwarf from rescue to diagnosis. Check the hospital area, beds and access to water.",
+          "fortress-design": "Still standing idle? Trace the route from the plant and barrel stockpiles and inspect the workshop links."
+        },
+        "updated": "2026-12-18"
+      },
       "summary": "Bedrooms, taverns, temples, libraries, hospitals, justice, nobility and fortress design."
     },
     {
@@ -98,6 +122,19 @@
       "id": "guides",
       "title": "Guides",
       "icon": "scroll",
+      "directory": {
+        "lead": "Choose a fortress guide for a cavern breach, an embark decision, bedroom planning or a stalled steel job.",
+        "heading": "Is the danger already inside?",
+        "tip": "For a cavern breach, include mining stairs when you look for a second route.",
+        "body": "If a forgotten beast has appeared, pause to trace the paths between it and your working dwarves. A gate across the main hall leaves a gap if mining stairs bypass it. Check those routes before deciding whether to close the gate or move a squad. For a quiet fort, start with the next decision you can still change.",
+        "cards": {
+          "forgotten-beasts": "Read the attack description, check civilian jobs and look for a second route around the bridge.",
+          "best-embark-locations": "Choosing between two sites? Compare soil, trees and aquifers inside the proposed boundary.",
+          "best-fortress-layouts": "Before digging, compare a single bedroom hall with a plan split across floors. Check the walls and stairs.",
+          "make-steel": "Have pig iron but no steel? Check for a separate iron bar, flux and fuel at the smelter."
+        },
+        "updated": "2026-12-18"
+      },
       "summary": "High-traffic strategy guides for fortress collapse, tantrums, winter survival, embark choices, food, military, FPS and engineering."
     },
     {

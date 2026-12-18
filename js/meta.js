@@ -42,7 +42,7 @@
     let ogType = 'website';
     if (info.kind === 'category') {
       title = info.category.title + ' | ' + S.titleSuffix;
-      description = clip(info.category.summary + ' Practical Dwarf Fortress guides with requirements, mistakes, optimization tips and FAQ.');
+      description = info.category.directory?.lead || clip(info.category.summary + ' Practical Dwarf Fortress guides with requirements, mistakes, optimization tips and FAQ.');
       keywords = ['Dwarf Fortress ' + info.category.title.toLowerCase(), 'Dwarf Fortress wiki', 'Dwarf Fortress guide'];
     } else if (info.kind === 'detail') {
       title = info.page.title + ' | ' + S.titleSuffix;

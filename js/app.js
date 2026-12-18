@@ -164,7 +164,7 @@
   }
   function renderRightNav() {
     const steelPage = ['/industry/steel-production', '/guides/make-steel'].includes(route());
-    const guideNote = {
+    const guideNote = category(route().slice(1))?.directory?.tip || {
       '/creatures/necromancers': 'Trace the walk between your work areas before sealing the gate.',
       '/beginner-guide/getting-started': 'Zoom out to the regional map if you cannot see Find embark location.',
       '/beginner-guide/first-fortress-tutorial': 'Place the finished bed before drawing the dormitory over it.',
@@ -202,6 +202,24 @@
     const c = category(id);
     if (!c) return render404(id);
     const pages = pagesIn(id);
+    const directory = c.directory;
+    if (directory) {
+      const cards = Object.entries(directory.cards).map(([slug, summary]) => {
+        const guide = page(id, slug);
+        if (!guide) throw Error('Missing directory entry ' + slug);
+        return `<a class="card" href="/${esc(id)}/${esc(slug)}/"><h4>${esc(guide.title)}</h4><p>${esc(summary)}</p></a>`;
+      });
+      const other = pages.filter(p => !Object.hasOwn(directory.cards, p.id));
+      main.innerHTML = `${adSlot('banner')}<section class="page">
+        <h1>${esc(c.title)}</h1><div class="breadcrumb">Home / ${esc(c.title)}</div>
+        <p class="lead">${esc(directory.lead)}</p>
+        <h2>${esc(directory.heading)}</h2><p>${esc(directory.body)}</p>
+        <div class="cards">${cards.join('')}</div>
+        ${other.length ? `<h2>More in this section</h2><ul>${other.map(p => `<li><a href="/${esc(id)}/${esc(p.id)}/">${esc(p.title)}</a></li>`).join('')}</ul>` : ''}
+        <p>Check the version and sources in each featured guide before applying it to your save. <a href="/contact/">Report a correction</a>.</p>
+      </section>${adSlot('in-article')}`;
+      return;
+    }
     const guidance = categoryGuidance[id] ? `<div class="category-guidance">${sectionsHTML(categoryGuidance[id])}</div>` : '';
     main.innerHTML = `${adSlot('banner')}<section class="page"><h1>${esc(c.title)}</h1><div class="breadcrumb">Home / ${esc(c.title)}</div><p class="lead">${esc(c.summary)}</p>${guidance}<div class="cards">${pages.map((p) => `<a class="card" href="/${esc(p.category)}/${esc(p.id)}"><h4>${esc(p.title)}</h4><p>${esc(p.summary)}</p></a>`).join('')}</div></section>${adSlot('in-article')}`;
   }
