@@ -326,7 +326,7 @@
       "title": "Caverns",
       "sub": "World",
       "href": "/world/caverns",
-      "tags": "Caverns open resources, threats, spores and pathing complications. Cavern layers Flora Fauna Breaching Sealing"
+      "tags": "If you want underground grazing, discover a cavern with floor fungus and close the access tunnel. You can grow grazing cover inside your fortress without sending the herd into the cavern. Separate exploration tunnel First layer · floor fungus Second layer · cave moss Unsmooth stone with mud"
     },
     {
       "title": "Magma Guide",

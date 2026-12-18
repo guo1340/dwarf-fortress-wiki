@@ -3305,77 +3305,61 @@
       "category": "world",
       "id": "caverns",
       "title": "Caverns",
-      "summary": "Caverns open resources, threats, spores and pathing complications.",
+      "summary": "If you want underground grazing, discover a cavern with floor fungus and close the access tunnel. You can grow grazing cover inside your fortress without sending the herd into the cavern.",
       "stats": [
-        "Cavern layers",
-        "Flora",
-        "Fauna",
-        "Breaching",
-        "Sealing"
+        "Separate exploration tunnel",
+        "First layer · floor fungus",
+        "Second layer · cave moss",
+        "Unsmooth stone with mud"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Caverns open resources, threats, spores and pathing complications.</p>"
+          "h": "When to stop digging",
+          "body": "<p>Decide what you need from the cavern before your miner reaches it. If you want grass for grazers, look for <strong>floor fungus</strong> in the first layer. Once you discover a cavern containing it, the fungus can spread to suitable ground elsewhere underground. You can wall off the access tunnel at that point.</p><p>For a scouting trip, use a separate tunnel instead of extending your central stairs straight into unknown space. If you intend to keep exploring for timber, wait until you can spare defenders. Giant cave spiders and other creatures can make even the first layer dangerous.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Check above and below the opening",
+          "body": "<p>A wall across a side passage addresses that passage only. Inspect the bottom of your main stairs one level at a time. Flying creatures can reach a staircase through an opening underneath it, even when you see no walking path from the cavern floor.</p><p>Imagine you found two connections, a horizontal mining tunnel and an open stair shaft. After closing the tunnel you still have the shaft. Trace it from the cavern ceiling back toward your living quarters before counting the cavern as isolated.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Cavern layers",
-            "Flora",
-            "Fauna",
-            "Breaching",
-            "Sealing"
-          ]
+          "h": "Which room can support an underground herd?",
+          "body": "<p>Compare two empty underground rooms, each five tiles wide and four long. One has natural soil. The other has a smoothed stone floor. Each has 20 tiles, but only the soil room offers 20 possible growing spots for floor fungus as it stands. Choose that room and wait for visible growth before moving your grazers.</p><p>If you only have rock, look for <strong>unsmoothed stone with mud</strong>. Adding more mud to an already muddy tile does not speed growth. The tile count measures potential cover. It cannot tell you how many animals the room will feed.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "If the floor stays bare",
+          "body": "<p>First confirm that the cavern you discovered actually contained the plant you want. Check the floor material next. Digging deeper will not fix a smoothed floor. If you specifically want <strong>cave moss</strong>, look in the second layer. Grazers can eat either plant, so I would stop at floor fungus if feeding the herd is the only goal.</p>"
         }
       ],
       "related": [
         {
-          "label": "Cavern layers",
-          "href": "/world"
+          "label": "Check the magma forge footprint",
+          "href": "/world/magma"
         },
         {
-          "label": "Flora",
-          "href": "/world"
-        },
-        {
-          "label": "Fauna",
-          "href": "/world"
+          "label": "Plan your mining routes",
+          "href": "/industry/mining"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "scope": "Fortress Mode, v53.17 community references. The room example assumes empty tiles underground. Growth and animal capacity depend on your map.",
+      "datePublished": "2026-05-24",
+      "lastUpdated": "2026-12-18",
+      "references": [
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Cavern",
+          "label": "Dwarf Fortress Wiki · Exploration, layers, barriers and flying creatures"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Floor_fungus",
+          "label": "Dwarf Fortress Wiki · First-layer grazing cover and soil requirements"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Cave_moss",
+          "label": "Dwarf Fortress Wiki · Second-layer grazing cover and mud conditions"
+        }
       ]
     },
     {
