@@ -13,6 +13,32 @@
     "lastUpdated": "2026-06-02",
     "buildStatus": "Steam and Classic guidance; verify exact mechanics against your game version."
   },
+  "home": {
+    "lastUpdated": "2026-12-18",
+    "scope": "Fortress mode with standard crops and available ingredients. The example assumes the stacks stay separate and the wine stays in storage.",
+    "references": [
+      {
+        "label": "Still",
+        "url": "https://dwarffortresswiki.org/index.php/Still"
+      },
+      {
+        "label": "Brewer",
+        "url": "https://dwarffortresswiki.org/index.php/Brewer"
+      },
+      {
+        "label": "Plump helmet",
+        "url": "https://dwarffortresswiki.org/index.php/Plump_helmet"
+      },
+      {
+        "label": "Kitchen",
+        "url": "https://dwarffortresswiki.org/index.php/Kitchen"
+      },
+      {
+        "label": "Farming",
+        "url": "https://dwarffortresswiki.org/index.php/Farming"
+      }
+    ]
+  },
   "sourceRegistry": {
     "bay12": {
       "label": "Bay 12 Games",

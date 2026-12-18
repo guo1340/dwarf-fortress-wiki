@@ -165,6 +165,7 @@
   function renderRightNav() {
     const steelPage = ['/industry/steel-production', '/guides/make-steel'].includes(route());
     const guideNote = category(route().slice(1))?.directory?.tip || {
+      '/': 'Count stacks of plump helmets to plan brewing jobs. Count individual mushrooms to predict drinks.',
       '/creatures/necromancers': 'Trace the walk between your work areas before sealing the gate.',
       '/beginner-guide/getting-started': 'Zoom out to the regional map if you cannot see Find embark location.',
       '/beginner-guide/first-fortress-tutorial': 'Place the finished bed before drawing the dormitory over it.',
@@ -195,8 +196,50 @@
   }
 
   function renderHome() {
-    const featured = ['first-fortress-tutorial', 'fortress-design', 'bedrooms-happiness', 'brewing', 'farming', 'squad-setup', 'steel-production', 'best-embark-locations', 'dfhack-commands'].map((id) => D.pages.find((p) => p.id === id)).filter(Boolean);
-    main.innerHTML = `<section class="hero"><img src="/assets/images/hero/homepage-hero.svg" alt="Dwarf Fortress tile-map mountainhome with halls, workshops, magma and carved records" /><div class="hero-content"><span class="hero-kicker">Strike the earth // overseer ledger</span><h1>Dwarf Fortress Wiki</h1><p>A carved engineering archive for fortress management, dwarven industry, military disasters, world generation, megaprojects and the glorious machinery of losing.</p><div class="hero-buttons"><a class="btn" href="/beginner-guide/getting-started">Start Playing</a><a class="btn" href="/fortress">Fortress Guides</a><a class="btn" href="/beginner-guide/first-fortress-tutorial">Beginner Tutorials</a><a class="btn" href="/industry/industry-chains">Industry Chains</a></div></div></section><nav class="game-news" aria-label="Game updates"><strong>News</strong><a data-gwh-news="dwarf-fortress" href="https://gamewikihub.com/news/#dwarf-fortress">Dwarf Fortress news on GameWikiHub</a><a href="/updates/patch-notes/">Patch guide</a></nav>${adSlot('banner')}<h2 class="section-head">Featured Categories</h2><div class="cards cat-cards">${D.categories.map((c) => `<a class="card cat-card" href="/${esc(c.id)}"><span class="ico">${icon(c.icon)}</span><h4>${esc(c.title)}</h4><p>${esc(c.summary)}</p><div class="tags"><span>Simulation</span><span>${esc(c.title.split(' ')[0])}</span></div></a>`).join('')}</div><div class="home-grid"><section class="page"><h2>High-Value Guides</h2><div class="breadcrumb">The pages overseers come back to.</div><ul class="link-list">${featured.map((p) => `<li><a href="/${esc(p.category)}/${esc(p.id)}">${esc(p.title)}<span>${esc(p.summary)}</span></a></li>`).join('')}</ul></section><section class="page"><h2>First Fortress Checklist</h2><div class="breadcrumb">Before the first winter.</div><ol><li>Dig bedrooms, dining space and stockpile rooms.</li><li>Start farming and brewing before drink runs low.</li><li>Assign manager, bookkeeper, broker and militia commander.</li><li>Build a trade depot and prepare export goods.</li><li>Seal dangerous paths before breaching caverns.</li><li>Train a small squad before the first siege.</li></ol></section></div>${adSlot('in-article')}`;
+    const guides = {
+      'first-fortress-tutorial': 'Follow the first dig from the wagon to your underground rooms.',
+      'best-embark-locations': 'Compare soil, trees and aquifers before settling on a site.',
+      'fortress-design': 'Sketch a route between storage and workshops before you expand.',
+      'bedrooms-happiness': 'Check room assignments before you dig more bedrooms.',
+      farming: 'Check the plot, the current season and your supply of spawn.',
+      brewing: 'Match stacks of plants to empty containers.',
+      'squad-setup': 'Check your training area and orders before changing the squad schedule.',
+      'steel-production': 'Enter a steel target and subtract the materials you already have.',
+      'dfhack-commands': 'Look up commands for hospitals, walking routes and wagon access.'
+    };
+    const topics = {
+      'beginner-guide': 'Choose an edition, start a fortress and check the first layout.',
+      fortress: 'Plan bedrooms, taverns, temples and hospitals.',
+      industry: 'Follow a product from a farm or mine to the workshop.',
+      military: 'Organize squads, choose equipment and prepare for sieges.',
+      creatures: 'Look up forgotten beasts, necromancers and werebeasts.',
+      world: 'Explore biomes, aquifers, caverns and magma.',
+      'adventure-mode': 'Create an adventurer and find companions.',
+      mods: 'Browse Workshop mods, graphics packs and DFHack commands.',
+      guides: 'Troubleshoot winter shortages, falling frame rates and fortress failures.',
+      blueprints: 'Compare starter layouts, defenses and workshop plans.',
+      updates: 'Find patch notes and developer diary summaries.'
+    };
+    const featured = Object.keys(guides).map(id => D.pages.find(p => p.id === id));
+    main.innerHTML = `<section class="hero"><img src="/assets/images/hero/homepage-hero.svg" alt="Dwarf Fortress tile-map mountainhome with halls, workshops, magma and carved records" /><div class="hero-content"><span class="hero-kicker">Fortress mode</span><h1>Dwarf Fortress Wiki</h1><p>Plan your first dig, trace a shortage from the farm to the still, or calculate how much iron to set aside for steel.</p><div class="hero-buttons"><a class="btn" href="/beginner-guide/getting-started">Getting started</a><a class="btn" href="/fortress">Fortress Guides</a><a class="btn" href="/beginner-guide/first-fortress-tutorial">First fortress tutorial</a><a class="btn" href="/industry/industry-chains">Industry Chains</a></div></div></section><nav class="game-news" aria-label="Game updates"><strong>News</strong><a data-gwh-news="dwarf-fortress" href="https://gamewikihub.com/news/#dwarf-fortress">Dwarf Fortress news on GameWikiHub</a><a href="/updates/patch-notes/">Patch guide</a></nav>
+      <div class="home-grid">
+        <section class="page">
+          <h2>Four plump helmets and one empty barrel</h2>
+          <p>You want 20 drinks. Before you queue more work at the still, check how the mushrooms are stacked. Each plump helmet yields five units of dwarven wine, but a brewing job takes one stack and needs its own empty container.</p>
+          <p><strong>One stack of four.</strong> Order Brew drink from plant once. All four mushrooms go into one job and the barrel takes all 20 drinks.</p>
+          <p><strong>Two stacks of two.</strong> The first job gives you 10 drinks. To brew the second stack while the first barrel holds wine, supply another empty barrel or a watertight large pot. With only one container, adding a second still will leave you stuck.</p>
+          <h2>What if the next crop fails?</h2>
+          <p>Open Labor and select Kitchen. Keep brewing enabled for plump helmets and disable cooking for both the mushrooms and their spawn. Brewing can return spawn for replanting, but cooking destroys it. If you already have spawn, check the <a href="/industry/farming/">farm plot</a> next.</p>
+          <p>Choose plump helmets for the current season on an underground plot of soil or muddy ground. Set each season separately if you want them all year.</p>
+          ${sourceNotes(D.home)}
+        </section>
+        <section class="page">
+          <h2>Choose a fortress project</h2>
+          <ul class="link-list">${featured.map(p => `<li><a href="/${esc(p.category)}/${esc(p.id)}/">${esc(p.title)}<span>${esc(guides[p.id])}</span></a></li>`).join('')}</ul>
+        </section>
+      </div>
+      ${adSlot('banner')}<h2 class="section-head">Browse by topic</h2>
+      <div class="cards cat-cards">${D.categories.map(c => `<a class="card cat-card" href="/${esc(c.id)}/"><span class="ico">${icon(c.icon)}</span><h4>${esc(c.title)}</h4><p>${esc(topics[c.id] || c.summary)}</p></a>`).join('')}</div>${adSlot('in-article')}`;
   }
   function renderCategory(id) {
     const c = category(id);
