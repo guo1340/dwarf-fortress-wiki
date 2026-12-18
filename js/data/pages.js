@@ -3629,77 +3629,52 @@
       "category": "adventure-mode",
       "id": "character-creation",
       "title": "Character Creation",
-      "summary": "Adventure mode starts with a person, a goal and many ways to become history.",
+      "summary": "For a first adventure, choose Hero for directions and Normal for the starting budget. Match one weapon to a skill, then check how your character will handle a fall into water.",
       "stats": [
-        "Skills",
-        "Attributes",
-        "Starting gear",
-        "Civilization",
-        "Roleplay"
+        "A playable world",
+        "A starting site",
+        "A destiny",
+        "A difficulty",
+        "A skill and gear plan"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Adventure mode starts with a person, a goal and many ways to become history.</p>"
+          "h": "Choose guidance and starting points separately",
+          "body": "<p><strong>Destiny</strong> answers “How will I find my way?” Hero gives compass guidance to nearby sites. Choose Ordinary if you want to navigate without it. If the character you want disappears when you change destiny, try Ordinary before discarding the world. Starting site restrictions can limit the choices.</p><p><strong>Difficulty</strong> sets three separate budgets. If you want compass help with fewer points, try Hero with Hard. For more room to experiment without directions, try Ordinary with Easy.</p><ul><li><strong>Hard</strong> gives 15 attribute, 35 skill and 55 equipment points.</li><li><strong>Normal</strong> gives 35 attribute, 95 skill and 255 equipment points.</li><li><strong>Easy</strong> gives 105 attribute, 161 skill and 1,255 equipment points.</li></ul><p>Moving from Hard to Normal gives you 20 more attribute points, 60 more skill points and 200 more equipment points. If only your gear is over budget, try changing the loadout first. You may prefer to keep the smaller skill and attribute budgets.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Build a traveler around one weapon",
+          "body": "<p>For a first trip between settlements, try a member of a human civilization. Check the available starting weapons before settling on a specialty. A weapon archetype distributes skill and attribute points for you. Blank slate gives you a reason to inspect each choice yourself.</p><ol><li><strong>Pick a matched pair.</strong> For a spear, look for Spearman. For a sword, look for Swordsman. If your chosen weapon is missing, change the weapon and skill together or check a different civilization.</li><li><strong>Plan for the first missed attack.</strong> Pair a shield with Shield User if available. Check Dodger if you prefer to evade. Fighter supports melee across weapons, while the weapon skill is specific to your choice.</li><li><strong>Check awareness.</strong> Observer helps you anticipate attacks. If your plan depends on seeing a charge coming, compare the Observer rank on two presets before choosing between them.</li></ol>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Skills",
-            "Attributes",
-            "Starting gear",
-            "Civilization",
-            "Roleplay"
-          ]
+          "h": "The river test for a blank slate",
+          "body": "<p>Imagine your traveler can either take a longer dry route or follow a bank above deep water. Check the actual Swimmer rank, even if you chose a preset.</p><ul><li><strong>Novice:</strong> a controlled swim and a fall have different risks. A stunned novice can start drowning. Take the dry route if a fall is plausible.</li><li><strong>Adequate:</strong> this is the threshold the wiki documents for avoiding that panic response while stunned. It does not guarantee a safe crossing. Check for a way out before entering.</li></ul><p>If both presets carry the same weapon and only one reaches Adequate, pick that one for the river route. On the dry route you might instead favor the better Observer. This is a choice between two hypothetical characters, not a claim about the ranks of a named preset.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Before you start as an outsider",
+          "body": "<p>Look for a backpack and waterskin in your starting equipment. An outsider has a broad weapon selection but lacks those starting items. If you want to learn the controls before solving a supply problem, choose a civilization and check its gear list instead.</p>"
         }
       ],
-      "related": [
-        {
-          "label": "Skills",
-          "href": "/adventure-mode"
-        },
-        {
-          "label": "Attributes",
-          "href": "/adventure-mode"
-        },
-        {
-          "label": "Starting gear",
-          "href": "/adventure-mode"
-        }
-      ],
+      "related": [],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Adventure Mode · v53 reference for the Destiny and Difficulty screens. Use the values shown in your build if they differ. Suggested choices are examples.",
+      "references": [
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Adventurer_mode",
+          "label": "Dwarf Fortress Wiki · Destiny, difficulty budgets, civilization and archetypes"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Swimmer",
+          "label": "Dwarf Fortress Wiki · Swimming ranks and falls into water"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Observer",
+          "label": "Dwarf Fortress Wiki · Anticipating attacks"
+        }
       ]
     },
     {

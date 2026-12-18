@@ -350,7 +350,7 @@
       "title": "Character Creation",
       "sub": "Adventure Mode",
       "href": "/adventure-mode/character-creation",
-      "tags": "Adventure mode starts with a person, a goal and many ways to become history. Skills Attributes Starting gear Civilization Roleplay"
+      "tags": "For a first adventure, choose Hero for directions and Normal for the starting budget. Match one weapon to a skill, then check how your character will handle a fall into water. Destiny Difficulty Archetypes Swimmer Observer"
     },
     {
       "title": "Adventure Mode Combat",
