@@ -521,22 +521,22 @@
       "tags": "Most Dwarf Fortress disasters are slow chains of drink shortages, bad layouts, ignored moods, untrained soldiers, open caverns and overconfident expansion. Drink and food chains Stress and moods Military readiness Population control Cavern and siege safety"
     },
     {
-      "title": "About Dwarf Fortress Wiki",
+      "title": "About this fan guide",
       "sub": "Site Info",
       "href": "/about",
-      "tags": "  Dwarf Fortress Wiki  is an unofficial fan-made GameWikiHub archive for players who want practical guidance on fortress management, industry chains, military systems, world generation, adventure mode, mods and DFHack.  The site is designed as a fast static knowledge base with consistent article templates, internal links, SEO metadata and non-invasive ad placements.  Editorial approach  Articles are written like a dwarven engineering manual: practical, dense and focused on preventing fortress collapse. Exact mechanics can change between versions, so source notes are included where useful.  Unofficial notice  This site is not affiliated with, endorsed by, or sponsored by Bay 12 Games or Kitfox Games. "
+      "tags": "GameWikiHub publishes this independent Dwarf Fortress fan guide. We have no affiliation with Bay 12 Games or Kitfox Games.  Choose a starting point  For a new embark, follow the  first fortress tutorial . If you already have a working fort and need steel, open the  steel calculator .  How to check a worked example  In the steel planner, enter the total you want in stock. If you own four bars and want six more, set the target to ten and steel on hand to four. Match the smelter type before comparing fuel costs. Keep ore processing and forging separate from the smelting budget.  When your game differs  Check your game version and whether a mod changes the recipe. Compare the workshop job with the inputs listed in the guide. If they still disagree,  send the recipe and version  so we can reproduce the difference."
     },
     {
       "title": "Privacy Policy",
       "sub": "Site Info",
       "href": "/privacy-policy",
-      "tags": "Privacy policy cookies browser storage Google AdSense personalized ads opt out email hosting"
+      "tags": "Effective date:  December 18, 2026  Reading guides requires no account. If you email us, we receive your address and the information you include so we can respond. Please leave out sensitive details.  Automatically processed information  Hosting, analytics, security and advertising providers may process technical information such as IP address, browser type, device type, pages visited, referring pages, approximate location and timestamps.  Cookies and advertising  Pages on this network load Google AdSense code. Google and other vendors use advertising cookies where permitted. These let Google and its partners show ads based on previous visits to this site or other websites. They may also process IP addresses and device identifiers to measure ads and detect fraud.  You can turn off personalized ads in  Google Ads Settings . This does not turn off all ads. See  how Google uses site data  and  choices for participating third parties .  You can block cookies or clear site data in your browser. Clearing data may remove saved preferences and consent choices for that site.  Web fonts  These pages link to Google Fonts. When your browser requests a font stylesheet, it connects to Google.  Third-party links  External links to official resources, stores, community wikis, documentation or mod sites are governed by those sites' own policies.  Contact  Questions about this policy can be sent through the  contact page ."
     },
     {
-      "title": "Contact",
+      "title": "Report a correction or privacy issue",
       "sub": "Site Info",
       "href": "/contact",
-      "tags": " Use this page to report corrections, suggest guide topics, request removals or ask about the Dwarf Fortress Wiki project.  Email   contact@gamewikihub.com   What to include   The page URL or title.  What information is wrong, missing or outdated.  A source, screenshot, patch note or clear explanation when available.   Official support  For official support, purchases, bug reports or account issues, contact Bay 12 Games, Kitfox Games or the relevant platform support channel. "
+      "tags": "Email  contact@gamewikihub.com  about this fan guide.  Reporting a guide error  Include the page link, game version, active mods that affect the issue and the sentence you think needs changing. A patch note or the exact job text helps us check the claim.  Reporting a calculator issue  For the  steel planner , copy this example and replace the blanks with your values.  Target ___, steel on hand ___, iron ___, pig iron ___, flux ___, coke and charcoal ___, smelter type ___. The planner showed ___ for missing fuel. I expected ___ because ___.   Start a correction email   Privacy and removals  Read the  privacy policy  and email the affected URL and your request. Leave out passwords, save files and unrelated personal details."
     }
   ]
 });

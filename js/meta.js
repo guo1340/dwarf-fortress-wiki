@@ -51,7 +51,7 @@
       ogType = 'article';
     } else if (info.kind === 'info') {
       title = info.page.title + ' | ' + S.titleSuffix;
-      description = clip(info.page.body);
+      description = info.page.summary || clip(info.page.body);
     } else if (info.kind === 'unknown') {
       title = 'Archive Page Missing | ' + S.titleSuffix;
     }
