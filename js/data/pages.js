@@ -1970,6 +1970,10 @@
           "body": "<p>Suppose you want <strong>5 steel bars in total</strong>. You already have 1 steel bar, 3 iron bars, 1 pig iron bar, 3 flux stones and 5 bars of fuel. At a regular smelter, you are <strong>one fuel bar short</strong>.</p><ol><li>You need 5 − 1 = 4 more steel bars. Each steel job makes two, so you need two steel jobs.</li><li>Reserve two ordinary iron bars for those jobs. They also need two pig iron bars. You already have one, so make one more pig iron first.</li><li>That gives three smelter jobs in all. Each uses one ordinary iron bar, one flux stone and two fuel bars. You have enough iron and flux. The fuel cost is 3 × 2 = 6 bars, with 5 available.</li></ol><p>To check this against the stockpile, pause after the pig iron job. You should have two pig iron bars, two iron bars, two flux stones and three fuel bars if nothing else used them. One steel job can run now. Bring in another fuel bar before the last job, or supply all six before you start.</p>"
         },
         {
+          "h": "Need steel before the next fuel delivery?",
+          "body": "<p>With the same starting stock, you can finish <strong>two new steel bars immediately</strong>. Spend the pig iron already on hand on one steel job. You now have three steel bars in all, two ordinary iron, two flux stones and three fuel bars. The next pair needs both a pig iron job and a steel job. That costs four fuel bars, so wait for one more.</p><p>To find your own stopping point, count how many jobs your iron, flux and fuel each allow. Use the smallest count. Spend one job per pair while stored pig iron lasts, then two jobs per pair. Stop at your target. With one job left and no pig iron, you can prepare a bar but cannot finish another pair.</p>"
+        },
+        {
           "h": "Why magma still needs fuel",
           "body": "<p>For a regular smelter, one bar of charcoal or coke provides heat and another supplies carbon in each reaction. A magma smelter supplies its own heat. Both the pig iron job and the steel job still consume carbon.</p><p>Run the same example entirely with magma and the three jobs use three fuel bars, leaving two in storage. If you split the jobs across different smelter types, count two fuel bars for each regular job and one for each magma job by hand.</p>"
         },
@@ -1996,7 +2000,7 @@
         "communityWiki",
         "bay12"
       ],
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-18",
       "scope": "Dwarf Fortress v53 · Standard fortress recipes. This plan starts with metal bars and refined fuel and ends with steel bars.",
       "references": [
         {

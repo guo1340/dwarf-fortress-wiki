@@ -13,8 +13,14 @@
     const finalSteel = stock.steel + steelMade;
     const jobs = pigJobs + steelJobs;
     // Each job uses a carbon bar. Only a fuel-fired smelter also burns one for heat.
-    const fuelNeeded = jobs * (stock.smelter === 'normal' ? 2 : 1);
+    const fuelPerJob = stock.smelter === 'normal' ? 2 : 1;
+    const fuelNeeded = jobs * fuelPerJob;
+    // A stored pig iron bar buys a one-job finish. Each later pair needs two jobs.
+    const slots = Math.min(stock.iron, stock.flux, Math.floor(stock.fuel / fuelPerJob));
+    const direct = Math.min(slots, stock.pig);
+    const now = Math.min(steelJobs, direct + Math.floor((slots - direct) / 2));
     return {
+      now, prepNow: Math.max(0, now - stock.pig),
       steelJobs, pigJobs, steelMade, finalSteel, extra: finalSteel - stock.target,
       ironNeeded: jobs, fluxNeeded: jobs, fuelNeeded,
       ironShort: Math.max(0, jobs - stock.iron),
@@ -68,6 +74,10 @@
       p.pigJobs ? `Queue ${jobText(p.pigJobs, 'pig iron')} first, then ${jobText(p.steelJobs, 'steel')}.` :
         `Use stored pig iron. Queue ${jobText(p.steelJobs, 'steel')}.`;
     heat.textContent = `Fuel breakdown · ${jobs} for carbon + ${p.fuelNeeded - jobs} for heat.`;
+    const partial = document.getElementById('steel-partial');
+    partial.hidden = !short;
+    partial.textContent = !p.now ? 'Current stock cannot finish a pair of steel bars. Keep one ordinary iron bar for the final reaction.' :
+      `Smelt now instead: ${p.prepNow ? jobText(p.prepNow, 'pig iron') + ' then ' : ''}${jobText(p.now, 'steel')} brings your total to ${stock.steel + 2 * p.now} bars. Recount before ordering the rest.`;
   }
 
   form.addEventListener('input', update);
