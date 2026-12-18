@@ -116,19 +116,19 @@
       "title": "Tavern Systems",
       "sub": "Fortress",
       "href": "/fortress/tavern-systems",
-      "tags": "Taverns bring morale, stories, visitors and the occasional interesting security problem. Tavern keepers Visitors Bards Mercenaries Monster slayers"
+      "tags": "Decide who may enter before staffing a tavern. Dwarves gathering for a drink and a keeper serving guests use different arrangements. Patron access Meeting area Drink stockpile Mug chest Service"
     },
     {
       "title": "Temple Systems",
       "sub": "Fortress",
       "href": "/fortress/temple-systems",
-      "tags": "Temples keep faith from becoming stress, petitions and fortress-wide grumbling. Religions Multi-faith temples Priests Petitions Value"
+      "tags": "For a temple petition, dedicate the location to the exact religious organization that asked. A shrine to the same deity can still miss the agreement. Meeting area Organization Shrine value Priesthood Difficulty"
     },
     {
       "title": "Libraries",
       "sub": "Fortress",
       "href": "/fortress/libraries",
-      "tags": "Libraries turn a fortress into a scholarly engine with books, scribes and visitors. Scholars Books Scribes Knowledge spread Research"
+      "tags": "If your scribes make no copies, check the target first. A target of one includes the original. Set two to request one extra copy per work. Copy target Scribes Scholars Bookcases Blank quires"
     },
     {
       "title": "Hospitals",
@@ -170,13 +170,13 @@
       "title": "Smithing Guide",
       "sub": "Industry",
       "href": "/industry/smithing",
-      "tags": "Smithing turns ore, fuel and patience into military survival. Weaponsmithing Armorsmithing Metals Furnaces Fuel systems"
+      "tags": "To equip more miners, queue picks at a metalsmith’s forge. Each ordinary iron pick needs one iron bar, plus one unit of fuel at a conventional forge. Iron picks Weaponsmith Anvil Coke Charcoal"
     },
     {
       "title": "Mining Guide",
       "sub": "Industry",
       "href": "/industry/mining",
-      "tags": "Mining is progress, danger and structural responsibility in the same pick stroke. Ore layers Gems Mining safety Cavern breaches Channeling"
+      "tags": "Choose Dig for a corridor that keeps its floor. A channel opens the floor and can connect your tunnel to the level below. Pick access Mining detail Channels Damp stone Warm stone"
     },
     {
       "title": "Stoneworking",
@@ -458,7 +458,7 @@
       "title": "Ultimate Food Guide",
       "sub": "Guides",
       "href": "/guides/ultimate-food-guide",
-      "tags": "Food stability is farms, kitchens, stockpiles, seeds and drink working as one system. Crops Prepared meals Seeds Brewing Storage"
+      "tags": "Before cooking your last plump helmets, decide how you will replace the crop. Brewing returns spawn and makes wine. Cooking destroys the spawn. Plump helmets Spawn Brewing Meal stacks Solid food"
     },
     {
       "title": "Water Engineering Guide",

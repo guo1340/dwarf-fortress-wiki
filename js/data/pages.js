@@ -599,231 +599,159 @@
       "category": "fortress",
       "id": "tavern-systems",
       "title": "Tavern Systems",
-      "summary": "Taverns bring morale, stories, visitors and the occasional interesting security problem.",
+      "summary": "Decide who may enter before staffing a tavern. Dwarves gathering for a drink and a keeper serving guests use different arrangements.",
       "stats": [
-        "Tavern keepers",
-        "Visitors",
-        "Bards",
-        "Mercenaries",
-        "Monster slayers"
+        "Patron access",
+        "Meeting area",
+        "Drink stockpile",
+        "Mug chest",
+        "Service"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Taverns bring morale, stories, visitors and the occasional interesting security problem.</p>"
+          "h": "Choose a patron rule",
+          "body": "<p>Create an inn or tavern from a meeting area or dining room. Open its location settings. For a private hall, select citizens only. To include long-term residents while keeping short-term guests out, choose the intermediate restriction. Open it to everyone if you want visitors.</p><p>For example, a permanent resident in your story may still be a long-term resident in the game. If that patron disappears after you tighten access, inspect their status before rebuilding the room.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "A keeper has drink but no serving mugs",
+          "body": "<p>Imagine a stocked drinking hall with mugs in a bin beside the tables. Citizens use the mugs, but you want an assigned keeper to serve guests. Put a chest inside the tavern for its serving mugs. A bin of public mugs does not replace that chest.</p><ol><li>Check that the location has a keeper or performer assigned.</li><li>Inspect the chest for mugs set aside for service.</li><li>Confirm the drink stockpile contains alcohol. Follow an empty stockpile back to the <a href=\"/industry/brewing/\">still and its containers</a>.</li></ol>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Tavern keepers",
-            "Visitors",
-            "Bards",
-            "Mercenaries",
-            "Monster slayers"
-          ]
-        },
-        {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "When more service makes things worse",
+          "body": "<p>Keepers and performers can offer patrons more alcohol than they would choose on their own. If drunkenness is the problem, try removing serving assignments and observe the hall before adding a second keeper. Keep access and staffing changes separate so you can tell which change mattered.</p>"
         }
       ],
       "related": [
         {
-          "label": "Tavern keepers",
-          "href": "/fortress"
+          "label": "Brewing Guide",
+          "href": "/industry/brewing"
         },
         {
-          "label": "Visitors",
-          "href": "/fortress"
+          "label": "Bedrooms and Happiness",
+          "href": "/fortress/bedrooms-happiness"
         },
         {
-          "label": "Bards",
-          "href": "/fortress"
+          "label": "Temple Systems",
+          "href": "/fortress/temple-systems"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Fortress mode · Unmodded PC · Community wiki mechanics",
+      "references": [
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Tavern",
+          "label": "Tavern designations, patron access and drink service"
+        }
       ]
     },
     {
       "category": "fortress",
       "id": "temple-systems",
       "title": "Temple Systems",
-      "summary": "Temples keep faith from becoming stress, petitions and fortress-wide grumbling.",
+      "summary": "For a temple petition, dedicate the location to the exact religious organization that asked. A shrine to the same deity can still miss the agreement.",
       "stats": [
-        "Religions",
-        "Multi-faith temples",
-        "Priests",
-        "Petitions",
-        "Value"
+        "Meeting area",
+        "Organization",
+        "Shrine value",
+        "Priesthood",
+        "Difficulty"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Temples keep faith from becoming stress, petitions and fortress-wide grumbling.</p>"
+          "h": "A prayer space before the first petition",
+          "body": "<p>Use a meeting area to create a temple. A general space with no particular deity is a useful starting point for prayer. Instruments and chests support temple music, but you can start with a room for worship while you arrange those supplies.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Two rooms, one agreement",
+          "body": "<p>Suppose a sect asks for a temple. A room worth 2,300 is dedicated to the deity, while a smaller room worth 1,650 belongs to the petitioning sect. The second room is the one to inspect. With the default ordinary temple threshold of 2,000, it needs another 350 in location value.</p><p>Read the displayed value again after improving the room. Keep the larger worship space if other dwarves use it. Its value cannot be added to the smaller room’s score just because both groups honor the same deity.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Religions",
-            "Multi-faith temples",
-            "Priests",
-            "Petitions",
-            "Value"
-          ]
-        },
-        {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Check the promise before spending more",
+          "body": "<ol><li>Compare the named organization on the agreement with the location dedication.</li><li>Check the requested rank. A temple complex normally requires 10,000 value. Custom difficulty can change thresholds.</li><li>For the ordinary temple, check recognition of the priesthood as well as room value. Once the target is met, investigate the office before adding more decoration.</li></ol>"
         }
       ],
       "related": [
         {
-          "label": "Religions",
-          "href": "/fortress"
+          "label": "Tavern Systems",
+          "href": "/fortress/tavern-systems"
         },
         {
-          "label": "Multi-faith temples",
-          "href": "/fortress"
+          "label": "Libraries",
+          "href": "/fortress/libraries"
         },
         {
-          "label": "Priests",
-          "href": "/fortress"
+          "label": "Bedrooms and Happiness",
+          "href": "/fortress/bedrooms-happiness"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Fortress mode · Unmodded PC · Community wiki mechanics",
+      "references": [
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Temple",
+          "label": "Dedication, petition value and priesthood"
+        }
       ]
     },
     {
       "category": "fortress",
       "id": "libraries",
       "title": "Libraries",
-      "summary": "Libraries turn a fortress into a scholarly engine with books, scribes and visitors.",
+      "summary": "If your scribes make no copies, check the target first. A target of one includes the original. Set two to request one extra copy per work.",
       "stats": [
-        "Scholars",
-        "Books",
+        "Copy target",
         "Scribes",
-        "Knowledge spread",
-        "Research"
+        "Scholars",
+        "Bookcases",
+        "Blank quires"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Libraries turn a fortress into a scholarly engine with books, scribes and visitors.</p>"
+          "h": "Give each object a destination",
+          "body": "<p>Separate the reading collection from the writing supply. Place bookcases for finished works, tables and chairs for readers, and chests for blank scrolls and quires. If you want a reading room first, buy books from a caravan while you set up local production.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Plan the first copying run",
+          "body": "<p>Imagine three distinct works with one original each. A target of two asks for three additional copies, one per title. If the first work already has a duplicate, only the other two need copying. Count titles rather than raw volumes before ordering more writing material.</p><p>The target applies across the collection. Buying another original can create another copying job even if you did not change the setting.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Scholars",
-            "Books",
-            "Scribes",
-            "Knowledge spread",
-            "Research"
-          ]
-        },
-        {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Paper in storage, nothing to write on",
+          "body": "<ol><li>Inspect the chest. Sheets of paper still need to become writing material. Make blank quires at a craftsdwarf’s workshop or supply blank scrolls.</li><li>Open the location menu. Assign a scribe for copies or a scholar for original writing.</li><li>Check the copy target against the actual books on hand. A setting of zero or one leaves a scribe without duplication work.</li></ol>"
         }
       ],
       "related": [
         {
-          "label": "Scholars",
-          "href": "/fortress"
+          "label": "Temple Systems",
+          "href": "/fortress/temple-systems"
         },
         {
-          "label": "Books",
-          "href": "/fortress"
+          "label": "Trade Depot",
+          "href": "/industry/trade-depot"
         },
         {
-          "label": "Scribes",
-          "href": "/fortress"
+          "label": "Tavern Systems",
+          "href": "/fortress/tavern-systems"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Fortress mode · Unmodded PC · Community wiki mechanics",
+      "references": [
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Library",
+          "label": "Book storage, writing materials and copy targets"
+        }
       ]
     },
     {
@@ -1309,154 +1237,118 @@
       "category": "industry",
       "id": "smithing",
       "title": "Smithing Guide",
-      "summary": "Smithing turns ore, fuel and patience into military survival.",
+      "summary": "To equip more miners, queue picks at a metalsmith’s forge. Each ordinary iron pick needs one iron bar, plus one unit of fuel at a conventional forge.",
       "stats": [
-        "Weaponsmithing",
-        "Armorsmithing",
-        "Metals",
-        "Furnaces",
-        "Fuel systems"
+        "Iron picks",
+        "Weaponsmith",
+        "Anvil",
+        "Coke",
+        "Charcoal"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Smithing turns ore, fuel and patience into military survival.</p>"
+          "h": "Separate the workshop from the order",
+          "body": "<p>Start with a conventional metalsmith’s forge built with a fire-safe anvil and fire-safe building material. Put the pick order there and check the weaponsmithing labor. Count usable metal bars and coke or charcoal already available to the forge. Budget ore processing separately.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Why four bars produce only two picks",
+          "body": "<p>You want four miners equipped and already own one usable pick. Order three more. You have four iron bars and two charcoal. With no other jobs consuming them, you can finish two picks, leaving two bars and no fuel. One more charcoal or coke lets you finish the last pick. Sending another dwarf to mine iron would solve the wrong problem.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Weaponsmithing",
-            "Armorsmithing",
-            "Metals",
-            "Furnaces",
-            "Fuel systems"
-          ]
-        },
-        {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Check the material before changing labor",
+          "body": "<p>Iron and copper both work for picks. Silver is an easy trap because it works for some other weapons. A pile of silver bars cannot fill a pick order. If your iron is reserved for a <a href=\"/industry/steel-production/\">steel batch</a>, check the supply of copper before spending it.</p><p>After the order finishes, check that each <a href=\"/industry/mining/\">miner can reach a pick</a>. A finished tool and a dwarf assigned to use it are separate checks.</p>"
         }
       ],
       "related": [
         {
-          "label": "Weaponsmithing",
-          "href": "/industry"
+          "label": "Mining Guide",
+          "href": "/industry/mining"
         },
         {
-          "label": "Armorsmithing",
-          "href": "/industry"
+          "label": "Dwarf Fortress Steel Calculator",
+          "href": "/industry/steel-production"
         },
         {
-          "label": "Metals",
-          "href": "/industry"
+          "label": "Industry Chains",
+          "href": "/industry/industry-chains"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Fortress mode · Unmodded PC · Community wiki mechanics",
+      "references": [
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Pick",
+          "label": "Pick materials and bar cost"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Metalsmith%27s_forge",
+          "label": "Workshop requirements and fuel per forging job"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Weaponsmith",
+          "label": "Jobs assigned to weaponsmiths"
+        }
       ]
     },
     {
       "category": "industry",
       "id": "mining",
       "title": "Mining Guide",
-      "summary": "Mining is progress, danger and structural responsibility in the same pick stroke.",
+      "summary": "Choose Dig for a corridor that keeps its floor. A channel opens the floor and can connect your tunnel to the level below.",
       "stats": [
-        "Ore layers",
-        "Gems",
-        "Mining safety",
-        "Cavern breaches",
-        "Channeling"
+        "Pick access",
+        "Mining detail",
+        "Channels",
+        "Damp stone",
+        "Warm stone"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Mining is progress, danger and structural responsibility in the same pick stroke.</p>"
+          "h": "Mark the corridor on two levels",
+          "body": "<p>Imagine a stockpile directly above your proposed passage. Select the passage level and check both ends against the stockpile footprint above. An ordinary dig removes wall tiles and leaves the ceiling and floor intact. If you instead channel from the stockpile level, you cut through its floor and may leave a ramp below.</p><p>For a horizontal route, mark a short stretch with Dig first. Inspect the result from above before extending it. Leave any intended vertical connection for a separate job so you can check where it lands.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Three miners, two picks",
+          "body": "<p>Suppose three available dwarves have the Mining work detail, but only two picks are available to that group. At most two can dig at once. If both are working, adding a fourth name cannot help. <a href=\"/industry/smithing/\">Forge another pick</a> or let one miner finish.</p><p>If nobody starts, check the work detail, an accessible pick and a walkable approach to the first marked wall. Test a single reachable wall beside the stairway before marking a second tunnel.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Ore layers",
-            "Gems",
-            "Mining safety",
-            "Cavern breaches",
-            "Channeling"
-          ]
-        },
-        {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "When a tile flashes",
+          "body": "<p>Pause at a damp or warm warning. Check neighboring tiles for water or magma and examine the level underneath before channeling. Trace where liquid could run if the wall vanished. A miner with an escape route can still leave an open path to your main stair. If you cannot account for the liquid, cancel that stretch and route around it.</p>"
         }
       ],
       "related": [
         {
-          "label": "Ore layers",
-          "href": "/industry"
+          "label": "Smithing Guide",
+          "href": "/industry/smithing"
         },
         {
-          "label": "Gems",
-          "href": "/industry"
+          "label": "Water Engineering Guide",
+          "href": "/guides/water-engineering"
         },
         {
-          "label": "Mining safety",
-          "href": "/industry"
+          "label": "Fortress Design",
+          "href": "/fortress/fortress-design"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Fortress mode · Unmodded PC · Community wiki mechanics",
+      "references": [
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Mining",
+          "label": "Digging, channels, work details and liquid warnings"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Pick",
+          "label": "Pick materials and bar cost"
+        }
       ]
     },
     {
@@ -4975,77 +4867,65 @@
       "category": "guides",
       "id": "ultimate-food-guide",
       "title": "Ultimate Food Guide",
-      "summary": "Food stability is farms, kitchens, stockpiles, seeds and drink working as one system.",
+      "summary": "Before cooking your last plump helmets, decide how you will replace the crop. Brewing returns spawn and makes wine. Cooking destroys the spawn.",
       "stats": [
-        "Crops",
-        "Prepared meals",
-        "Seeds",
+        "Plump helmets",
+        "Spawn",
         "Brewing",
-        "Storage"
+        "Meal stacks",
+        "Solid food"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Food stability is farms, kitchens, stockpiles, seeds and drink working as one system.</p>"
+          "h": "Audit three different supplies",
+          "body": "<p>Check edible food, drink and planting stock separately. If a field stands empty and you have no spare spawn, protect the harvested plump helmets from cooking. Eating them raw or brewing them can return spawn for the <a href=\"/industry/farming/\">next planting</a>. Pick between those uses according to whether you need food or drink more urgently.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "The last stack before winter",
+          "body": "<p>Suppose your only available crop is a stack of two plump helmets. If the <a href=\"/industry/brewing/\">still</a> has an empty barrel or large pot and brewing is permitted, the stack yields ten drinks at five per plant. That uses both mushrooms, so count the food you will have left before committing the batch.</p><p>If you need an easy meal, those two plants in one stack do not meet the two-stack requirement on their own. Find another eligible ingredient stack or keep the mushrooms available for raw eating.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Crops",
-            "Prepared meals",
-            "Seeds",
-            "Brewing",
-            "Storage"
-          ]
-        },
-        {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "A full pantry can still cancel a meal",
+          "body": "<p>Easy meals take two ingredient stacks, fine meals three and lavish meals four. At least one must be solid. If the only eligible ingredients are milk and alcohol, dropping from lavish to easy still leaves the cook short of a solid ingredient.</p><p>Review <a href=\"/industry/cooking/\">kitchen permissions</a> before reopening the order. Check that the cook has an eligible solid ingredient and that cooking will leave the drink and spawn you need.</p>"
         }
       ],
       "related": [
         {
-          "label": "Crops",
-          "href": "/guides"
+          "label": "Farming Guide",
+          "href": "/industry/farming"
         },
         {
-          "label": "Prepared meals",
-          "href": "/guides"
+          "label": "Brewing Guide",
+          "href": "/industry/brewing"
         },
         {
-          "label": "Seeds",
-          "href": "/guides"
+          "label": "Cooking Guide",
+          "href": "/industry/cooking"
+        },
+        {
+          "label": "How to Survive First Winter",
+          "href": "/guides/survive-first-winter"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Fortress mode · Unmodded PC · Community wiki mechanics",
+      "references": [
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Kitchen",
+          "label": "Meal stacks and solid ingredient requirement"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Plump_helmet",
+          "label": "Spawn recovery and crop uses"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Still",
+          "label": "Brewing containers and stack yield"
+        }
       ]
     },
     {
