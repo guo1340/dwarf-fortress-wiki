@@ -165,6 +165,7 @@
   function renderRightNav() {
     const steelPage = ['/industry/steel-production', '/guides/make-steel'].includes(route());
     const guideNote = {
+      '/creatures/necromancers': 'Trace the walk between your work areas before sealing the gate.',
       '/beginner-guide/getting-started': 'Zoom out to the regional map if you cannot see Find embark location.',
       '/beginner-guide/first-fortress-tutorial': 'Place the finished bed before drawing the dormitory over it.',
       '/beginner-guide/common-beginner-mistakes': 'Check the order quantity as well as the condition that starts the next batch.',

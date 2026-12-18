@@ -296,7 +296,7 @@
       "title": "Necromancers",
       "sub": "Creatures",
       "href": "/creatures/necromancers",
-      "tags": "Necromancers turn battlefields into recurring problems. Towers Undead armies Corpse control Sieges Quarantine"
+      "tags": "If corpses keep getting up, check who can see the remains before sending more soldiers. Keep your corpse stockpile inside and inspect every route from the battlefield to the fort. Undead Reanimation Ambush Bridge Burrow"
     },
     {
       "title": "Werebeasts",

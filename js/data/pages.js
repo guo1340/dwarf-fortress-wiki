@@ -2936,77 +2936,61 @@
       "category": "creatures",
       "id": "necromancers",
       "title": "Necromancers",
-      "summary": "Necromancers turn battlefields into recurring problems.",
+      "summary": "If corpses keep getting up, check who can see the remains before sending more soldiers. Keep your corpse stockpile inside and inspect every route from the battlefield to the fort.",
       "stats": [
-        "Towers",
-        "Undead armies",
-        "Corpse control",
-        "Sieges",
-        "Quarantine"
+        "Check the combat log",
+        "Locate exposed remains",
+        "Check bridge direction",
+        "Inspect hauling routes",
+        "Review visitors and residents"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Necromancers turn battlefields into recurring problems.</p>"
+          "h": "Why a quiet battlefield can turn dangerous",
+          "body": "<p>Look in the combat log for a gesture followed by a corpse starting to move. A necromancer can animate visible organic remains. Even a detached head or hand can be a candidate. A count of intact bodies can understate the danger.</p><p>An ambusher can raise the dead while still hidden. If you see movement near an outdoor corpse pile, stop sending haulers to that pile while you investigate. A missing enemy marker gives you little assurance.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Check the gate before pulling the lever",
+          "body": "<p>Imagine a road to the gate and a second entrance through a side tunnel. A raising bridge guards the road. Your corpse stockpile sits just outside it.</p><ol><li>Check for dwarves still on the bridge or stranded beyond it. Raising the bridge can throw anyone on the deck into the air.</li><li>Once clear, activate the linked lever and confirm the bridge actually forms a wall across the road. A retracting bridge removes its floor instead. Check what lies beneath it.</li><li>Inspect the side tunnel. Closing one of two independent entrances still leaves one way inside. Keep the hauling crew back until you can account for both routes.</li></ol><p>If the stockpile stays outside, closing the gate still leaves the bodies exposed to a necromancer on the road. Move storage behind an interior wall when the route is safe.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Towers",
-            "Undead armies",
-            "Corpse control",
-            "Sieges",
-            "Quarantine"
-          ]
+          "h": "Why a burrow can still send a dwarf outside",
+          "body": "<p>Suppose you assign two indoor work areas to the same burrow but their only connecting corridor passes through the courtyard. A dwarf may leave the marked tiles to get between those areas. Trace the walk yourself. Use one connected interior workspace during the threat, and check actual dwarf positions before closing exits.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "If the next corpse rises indoors",
+          "body": "<p>Check for a necromancer among visitors and residents as well as outside attackers. A citizen can learn necromancy by reading a text containing the secrets of life and death. Review the books available in your library before assuming a gate failed.</p>"
         }
       ],
       "related": [
         {
-          "label": "Towers",
-          "href": "/creatures"
+          "href": "/military/defenses",
+          "label": "Fortress defenses"
         },
         {
-          "label": "Undead armies",
-          "href": "/creatures"
-        },
-        {
-          "label": "Corpse control",
-          "href": "/creatures"
+          "href": "/military/sieges",
+          "label": "Sieges"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Fortress mode, v53.17 community reference. The road and tunnel are a layout example. Check your own bridge and paths before sealing a gate.",
+      "references": [
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Necromancer",
+          "label": "Dwarf Fortress Wiki · Animation, ambushes and residents"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Bridge",
+          "label": "Dwarf Fortress Wiki · Raising and retracting bridges"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Burrow",
+          "label": "Dwarf Fortress Wiki · Travel outside assigned tiles"
+        }
       ]
     },
     {
