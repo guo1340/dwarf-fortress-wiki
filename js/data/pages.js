@@ -3053,48 +3053,28 @@
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>World generation decides the history your fortress inherits before the first pick strikes.</p>"
+          "h": "Open the world settings",
+          "body": "<p>From the main menu, choose Create new world. Select Detailed mode for the advanced screen, or return from there with Basic options.</p><p><a href=\"https://dwarffortresswiki.org/index.php/Advanced_world_generation\">Source</a></p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Choose map size with performance in mind",
+          "body": "<p>Larger maps take longer to generate. Even after you start a fortress, events elsewhere in the world may slow play slightly.</p><p><a href=\"https://dwarffortresswiki.org/index.php/World_generation\">Source</a></p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "History length",
-            "Erosion",
-            "Civilization count",
-            "Beast population",
-            "Minerals"
-          ]
+          "h": "Decide how much history to generate",
+          "body": "<p>The history setting is a ceiling. A longer run gives civilizations more time to expand, wage war or starve before you play. Megabeasts also have more time to hunt or be killed.</p><p><a href=\"https://dwarffortresswiki.org/index.php/World_generation\">Source</a></p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
+          "h": "Choose mineral frequency",
+          "body": "<p>For a new player, consider leaving mineral frequency at Everywhere. It affects how often ores and gems occur, including at the site you choose.</p><p><a href=\"https://dwarffortresswiki.org/index.php/World_generation\">Source</a></p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
+          "h": "Save early when generation slows",
+          "body": "<p>If history generation slows to a crawl, you can interrupt it and save the world before reaching the selected history length.</p><p><a href=\"https://dwarffortresswiki.org/index.php/World_generation\">Source</a></p>"
         },
         {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Inspect and save your map",
+          "body": "<p>If the generated map is hard to interpret, check the map legend. Choose Play now to start immediately, or return to the main menu. Either choice saves the world.</p><p><a href=\"https://dwarffortresswiki.org/index.php/World_generation\">Source</a></p>"
         }
       ],
       "related": [
