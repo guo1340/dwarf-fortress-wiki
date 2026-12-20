@@ -2674,7 +2674,7 @@
       "category": "creatures",
       "id": "forgotten-beasts",
       "title": "Forgotten Beasts",
-      "summary": "Forgotten beasts are procedural boss fights with physics, poison and bad timing.",
+      "summary": "Forgotten beasts are procedurally generated threats that can reach your fortress from the caverns.",
       "stats": [
         "Materials",
         "Syndromes",
@@ -2685,7 +2685,7 @@
       "sections": [
         {
           "h": "Quick Summary",
-          "body": "<p>Forgotten beasts are procedural boss fights with physics, poison and bad timing.</p>"
+          "body": "<p>Forgotten beasts are procedurally generated threats that can reach your fortress from the caverns.</p>"
         },
         {
           "h": "Why It Matters",

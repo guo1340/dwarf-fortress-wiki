@@ -284,7 +284,7 @@
       "title": "Forgotten Beasts",
       "sub": "Creatures",
       "href": "/creatures/forgotten-beasts",
-      "tags": "Forgotten beasts are procedural boss fights with physics, poison and bad timing. Materials Syndromes Webs Dusts Counter strategies"
+      "tags": "Forgotten beasts are procedurally generated threats that can reach your fortress from the caverns. Materials Syndromes Webs Dusts Counter strategies"
     },
     {
       "title": "Titans",
