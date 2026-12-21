@@ -314,7 +314,7 @@
       "title": "World Generation",
       "sub": "World",
       "href": "/world/world-generation",
-      "tags": "World generation decides the history your fortress inherits before the first pick strikes. History length Erosion Civilization count Beast population Minerals"
+      "tags": "For a first fortress, try a Small map with mineral occurrence set to Everywhere. If you want a busy past to explore, give history more time and watch how many sites survive. Choose the scale of the world Decide what you want to find Is it restarting or just taking a while? Keep a promising result Choose the scale of the world Decide what you want to find Is it restarting or just taking a while? Keep a promising result"
     },
     {
       "title": "Biomes",

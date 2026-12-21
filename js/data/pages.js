@@ -911,7 +911,7 @@
         },
         {
           "h": "When the monarch can arrive",
-          "body": "<p>An existing monarch can move to a qualifying fortress. Check for City rank, a duchy with a living duke or duchess, and sufficient overall happiness. A local succession can follow different rules. If the monarch settles here, expect the fortress to become the capital and lose the usual dwarven liaison visits. Finish any important trade negotiations while that option remains available.</p>"
+          "body": "<p>An existing monarch can move to a qualifying fortress. Check whether the fortress is a duchy with a living duke or duchess and whether overall happiness is high enough. A duchy title alone does not guarantee a visit. A local succession can follow different rules. If the monarch settles here, expect the fortress to become the capital and lose the usual dwarven liaison visits. Finish any important trade negotiations while that option remains available.</p>"
         }
       ],
       "related": [
@@ -2870,57 +2870,60 @@
       "category": "world",
       "id": "world-generation",
       "title": "World Generation",
-      "summary": "World generation decides the history your fortress inherits before the first pick strikes.",
+      "summary": "For a first fortress, try a Small map with mineral occurrence set to Everywhere. If you want a busy past to explore, give history more time and watch how many sites survive.",
       "stats": [
-        "History length",
-        "Erosion",
-        "Civilization count",
-        "Beast population",
-        "Minerals"
+        "Choose the scale of the world",
+        "Decide what you want to find",
+        "Is it restarting or just taking a while?",
+        "Keep a promising result"
       ],
       "sections": [
         {
-          "h": "Open the world settings",
-          "body": "<p>From the main menu, choose Create new world. Select Detailed mode for the advanced screen, or return from there with Basic options.</p><p><a href=\"https://dwarffortresswiki.org/index.php/Advanced_world_generation\">Source</a></p>"
+          "h": "Choose the scale of the world",
+          "body": "<p>Select <strong>Create new world</strong> from the main menu. A Small map spans 65 by 65 region tiles, or 4,225 in all. Medium spans 129 by 129, or 16,641. Those counts describe the whole world. They do not predict how fast your fortress will run. Larger worlds generally take longer to generate, and distant events can still cost simulation time during play.</p>"
         },
         {
-          "h": "Choose map size with performance in mind",
-          "body": "<p>Larger maps take longer to generate. Even after you start a fortress, events elsewhere in the world may slow play slightly.</p><p><a href=\"https://dwarffortresswiki.org/index.php/World_generation\">Source</a></p>"
+          "h": "Decide what you want to find",
+          "body": "<ul><li><strong>First metalworking project.</strong> Choose Everywhere to make ores and gems common. Mineral occurrence also affects which metals civilizations can use and which items you may see when preparing to embark.</li><li><strong>Ruins to explore.</strong> Allow a longer history so civilizations have time to settle, fight and abandon sites. Some megabeasts may die in those years. If a young world with more surviving monsters matters more to you, try a shorter history.</li></ul>"
         },
         {
-          "h": "Decide how much history to generate",
-          "body": "<p>The history setting is a ceiling. A longer run gives civilizations more time to expand, wage war or starve before you play. Megabeasts also have more time to hunt or be killed.</p><p><a href=\"https://dwarffortresswiki.org/index.php/World_generation\">Source</a></p>"
+          "h": "Is it restarting or just taking a while?",
+          "body": "<p>A rising rejection count means candidate worlds failed the generation criteria. If you changed the constraints under <strong>Detailed mode</strong>, try returning to <strong>Basic options</strong> and generating with a preset. If years are already advancing, the map passed that stage. The history setting is a maximum. You can interrupt history and save early if the world has developed enough for your plans.</p>"
         },
         {
-          "h": "Choose mineral frequency",
-          "body": "<p>For a new player, consider leaving mineral frequency at Everywhere. It affects how often ores and gems occur, including at the site you choose.</p><p><a href=\"https://dwarffortresswiki.org/index.php/World_generation\">Source</a></p>"
-        },
-        {
-          "h": "Save early when generation slows",
-          "body": "<p>If history generation slows to a crawl, you can interrupt it and save the world before reaching the selected history length.</p><p><a href=\"https://dwarffortresswiki.org/index.php/World_generation\">Source</a></p>"
-        },
-        {
-          "h": "Inspect and save your map",
-          "body": "<p>If the generated map is hard to interpret, check the map legend. Choose Play now to start immediately, or return to the main menu. Either choice saves the world.</p><p><a href=\"https://dwarffortresswiki.org/index.php/World_generation\">Source</a></p>"
+          "h": "Keep a promising result",
+          "body": "<p>Inspect the finished map using the legend. Select <strong>Play now</strong> to start there or exit to the main menu to use it later. Both choices save the world.</p>"
         }
       ],
       "related": [
         {
-          "label": "History length",
-          "href": "/world"
+          "label": "Compare embark biomes",
+          "href": "/world/biomes"
         },
         {
-          "label": "Erosion",
-          "href": "/world"
+          "label": "Check the water table",
+          "href": "/world/aquifers"
         },
         {
-          "label": "Civilization count",
-          "href": "/world"
+          "label": "Explore a generated world",
+          "href": "/adventure-mode/quests-exploration"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded PC world generation for Fortress and Adventure modes. Community documentation for 53.17. Examples are planning advice.",
+      "references": [
+        {
+          "label": "Map dimensions, mineral settings, history and saving",
+          "url": "https://dwarffortresswiki.org/index.php/World_generation"
+        },
+        {
+          "label": "Basic options and Detailed mode",
+          "url": "https://dwarffortresswiki.org/index.php/Advanced_world_generation"
+        }
       ]
     },
     {
