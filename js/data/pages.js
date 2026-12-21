@@ -2571,77 +2571,105 @@
       "category": "creatures",
       "id": "underground-creatures",
       "title": "Underground Creatures",
-      "summary": "Cavern life is resource, threat and warning system.",
+      "summary": "If a weaver heads into a newly opened cavern, check the loom’s web collection job. Identify what made the silk and trace the return path before sending anyone after it.",
       "stats": [
-        "Cave spiders",
-        "Troglodytes",
-        "Crundles",
-        "Cavern layers",
-        "Webs"
+        "Cave spider silk",
+        "Crundles and troglodytes",
+        "Animal people",
+        "Water and air routes",
+        "Magma sea wildlife"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Cavern life is resource, threat and warning system.</p>"
+          "h": "Why did a worker go downstairs?",
+          "body": "<p>With a loom and weaving labor enabled, available webs can trigger collection automatically. Open <strong>Labor → Standing Orders → Automated Workshops</strong> and turn off <strong>Automatically collect webs</strong> while you inspect the opening. Check each loom for an existing collection task and suspend it. Removing a cloth stockpile alone will leave the job possible.</p><p>Check the web’s label. Some webs can already be present at embark where web makers live, so a strand alone tells you little about when a spider passed through. A first breach reveals only part of a cavern.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "What did you find?",
+          "body": "<ul><li><strong>Cave spider.</strong> These tiny spiders leave silk and can bite. A giant cave spider is a separate predator that shoots webs to immobilize prey and has venomous fangs. Leave its silk alone until the approach is secure.</li><li><strong>Crundles.</strong> These small climbing creatures travel in packs. Even a group that backs away can interrupt workers, and an unarmed dwarf is vulnerable. Check the top of a low wall before relying on it.</li><li><strong>Troglodytes.</strong> Groups in the upper caverns can rush entrances. Pull unarmed workers away from the approach and check who is guarding it.</li><li><strong>Forgotten beast.</strong> These individually generated megabeasts need a separate assessment. Read the <a href=\"/creatures/forgotten-beasts/\">body and attack warnings</a> before committing a squad.</li></ul>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Cave spiders",
-            "Troglodytes",
-            "Crundles",
-            "Cavern layers",
-            "Webs"
-          ]
+          "h": "What if the first contact says Hostile?",
+          "body": "<p>The community wiki describes small tribes of underground animal people that can carry the Hostile label while ignoring unprovoked dwarves. Give them room and watch what they do. A breach can also be followed by a separate ambush from any cavern layer. Attackers such as olm men may stay hidden until close, so a quiet first encounter gives no assurance about the next trip. Avoid chasing a retreating group into the water.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
+          "h": "Where can the next group enter?",
+          "body": "<p>A default world has three cavern layers. World generation can change that count. The creature data list troglodytes at underground depths 1–2 in dry caverns and crundles at 2–3 in wet or dry caverns. These describe possible habitats. A layer number alone cannot predict what you will meet. Open map edges allow more creatures to enter. A native swimmer can appear in cavern water connected to a map edge. Bay 12 fixed a problem in 53.01 that sometimes kept cavern creatures from entering. If an older version seemed unusually quiet, scout the route again after updating.</p><p>Imagine a silk trail on a dry bank with a pool behind it. A low wall across the bank still leaves water, climbing routes and open air. Check the entire height to the ceiling for fliers and whether the pool connects around the wall. If you cannot control those approaches, close the branch back to the fort and leave collection suspended. Keep the main stairs separate so a creature below an open shaft cannot disrupt routine traffic there.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Check the magma works separately",
+          "body": "<p>The magma sea has its own residents, including fire imps and magma crabs. A rare magma man has a hard obsidian exterior and dangerous physical attacks. Inspect access from the magma side before reopening a work area, even if every route to the ordinary caverns is closed.</p>"
         }
       ],
       "related": [
         {
-          "label": "Cave spiders",
-          "href": "/creatures"
+          "label": "Plan a cavern entrance",
+          "href": "/world/caverns"
         },
         {
-          "label": "Troglodytes",
-          "href": "/creatures"
+          "label": "Magma access",
+          "href": "/world/magma"
         },
         {
-          "label": "Crundles",
-          "href": "/creatures"
+          "label": "Fortress defenses",
+          "href": "/military/defenses"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Fortress mode on PC, unmodded. Default world generation unless customized. Encounter behavior depends on the group. Mechanics follow the 53.17 community wiki. Examples are hypothetical.",
+      "references": [
+        {
+          "label": "Web labels, initial webs and automated collection",
+          "url": "https://dwarffortresswiki.org/index.php/Web"
+        },
+        {
+          "label": "Cave spider vermin and bites",
+          "url": "https://dwarffortresswiki.org/index.php/Cave_spider"
+        },
+        {
+          "label": "Giant cave spider web attacks",
+          "url": "https://dwarffortresswiki.org/index.php/Giant_cave_spider"
+        },
+        {
+          "label": "Crundle packs and climbing",
+          "url": "https://dwarffortresswiki.org/index.php/Crundle"
+        },
+        {
+          "label": "Troglodyte habitat and attacks",
+          "url": "https://dwarffortresswiki.org/index.php/Troglodyte"
+        },
+        {
+          "label": "Cavern layers, visibility, migration, entrances and stair safety",
+          "url": "https://dwarffortresswiki.org/index.php/Cavern"
+        },
+        {
+          "label": "Tribal encounters and the Hostile label",
+          "url": "https://dwarffortresswiki.org/index.php/Animal_person"
+        },
+        {
+          "label": "Cavern ambushes and retreat into water",
+          "url": "https://dwarffortresswiki.org/index.php/Ambush"
+        },
+        {
+          "label": "Generated forgotten beasts",
+          "url": "https://dwarffortresswiki.org/index.php/Forgotten_beast"
+        },
+        {
+          "label": "Magma sea residents",
+          "url": "https://dwarffortresswiki.org/index.php/Magma_sea"
+        },
+        {
+          "label": "Magma man composition and attacks",
+          "url": "https://dwarffortresswiki.org/index.php/Magma_man"
+        },
+        {
+          "label": "Bay 12 Games, November 3, 2025 entry fix in 53.01",
+          "url": "https://www.bay12games.com/dwarves/"
+        }
       ]
     },
     {

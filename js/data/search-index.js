@@ -278,7 +278,7 @@
       "title": "Underground Creatures",
       "sub": "Creatures",
       "href": "/creatures/underground-creatures",
-      "tags": "Cavern life is resource, threat and warning system. Cave spiders Troglodytes Crundles Cavern layers Webs"
+      "tags": "If a weaver heads into a newly opened cavern, check the loom’s web collection job. Identify what made the silk and trace the return path before sending anyone after it. Cave spider silk Crundles and troglodytes Animal people Water and air routes Magma sea wildlife Why did a worker go downstairs? What did you find? What if the first contact says Hostile? Where can the next group enter? Check the magma works separately"
     },
     {
       "title": "Forgotten Beasts",
