@@ -236,7 +236,7 @@
       "title": "Weapons",
       "sub": "Military",
       "href": "/military/weapons",
-      "tags": "Weapon choice should match material access, enemy type and training plan. Axes Spears Swords Crossbows Hammers"
+      "tags": "Give trained axedwarves axes for lightly protected foes. Against armor, compare your spear metal with the armor or field a hammerdwarf who can fight through it. Battle axes and spears Hammer weight Reanimated enemies Picks and crossbows Start with the target Spend the steel where it helps When severed limbs can come back Why is a weapon missing?"
     },
     {
       "title": "Armor",
@@ -254,7 +254,7 @@
       "title": "Sieges",
       "sub": "Military",
       "href": "/military/sieges",
-      "tags": "Sieges test logistics first and bravery second. Goblin invasions Titan attacks Forgotten beasts Burrows Lockdown"
+      "tags": "When the siege warning appears, find anyone still outside and check the route home. Watch the walls for miners and the ditch for builders. Goblin siege triggers Civilian burrows Invader construction Safe reopening Who can reach this fortress? Bring the work indoors Watch where the attack is going When can hauling resume?"
     },
     {
       "title": "War Animals",
@@ -284,7 +284,7 @@
       "title": "Forgotten Beasts",
       "sub": "Creatures",
       "href": "/creatures/forgotten-beasts",
-      "tags": "Forgotten beasts are procedurally generated threats that can reach your fortress from the caverns. Materials Syndromes Webs Dusts Counter strategies"
+      "tags": "Read the beast’s body material, movement and special attack separately. A fragile creature can still harm a squad before the first blow lands. Generated bodies Flight and webbing Dust and venom Trap exceptions Where can a forgotten beast appear? What can the body survive? How can the attack reach a dwarf? Will the trap corridor work?"
     },
     {
       "title": "Titans",

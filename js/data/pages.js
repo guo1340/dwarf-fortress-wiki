@@ -2078,77 +2078,60 @@
       "category": "military",
       "id": "weapons",
       "title": "Weapons",
-      "summary": "Weapon choice should match material access, enemy type and training plan.",
+      "summary": "Give trained axedwarves axes for lightly protected foes. Against armor, compare your spear metal with the armor or field a hammerdwarf who can fight through it.",
       "stats": [
-        "Axes",
-        "Spears",
-        "Swords",
-        "Crossbows",
-        "Hammers"
+        "Battle axes and spears",
+        "Hammer weight",
+        "Reanimated enemies",
+        "Picks and crossbows"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Weapon choice should match material access, enemy type and training plan.</p>"
+          "h": "Start with the target",
+          "body": "<p>Check the soldiers’ existing weapon skills before ordering replacements. A dwarf who lands good blows with an axe gives up that experience advantage when handed a spear.</p><ul><li><strong>Ordinary unarmored opponents.</strong> Battle axes cut broad wounds and can sever limbs. Short swords mix cuts, thrusts and pommel blows. Keep a practiced swordsdwarf in mind if you already have a good sword.</li><li><strong>A large living creature.</strong> A spear can reach organs deep inside the body. A lodged point can delay the next attack while its wielder pulls it free.</li><li><strong>Armored troops.</strong> Armor can turn a cut into a weak impact. A war hammer can break bones through protection. A good spear is another option if your metal can penetrate the armor.</li></ul>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Spend the steel where it helps",
+          "body": "<p>For cutting and piercing, steel has an advantage against iron armor. Bronze and iron perform roughly alike in many matchups. A copper spear struggles against either, though a hit can still hurt. Blunt weapons benefit from density. Silver makes a heavy hammer that can tire a recruit, so consider steel for a part-time militia.</p><p>Suppose the forge has <strong>two steel bars and one silver bar</strong>. Two experienced speardwarves need weapons and an experienced hammerdwarf needs a replacement. At one bar per ordinary metal weapon, order two steel spears and one silver war hammer. That uses all three bars. If the hammerdwarf is a novice and you want steel for everyone, you need one more steel bar. This count covers weapons alone.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Axes",
-            "Spears",
-            "Swords",
-            "Crossbows",
-            "Hammers"
-          ]
+          "h": "When severed limbs can come back",
+          "body": "<p>Near a necromancer, a severed body part can become another attacker. Consider a mace if keeping the battlefield clear matters most. The community’s reanimation comparisons found axes could finish fights quickly while leaving more pieces to deal with. Treat that as a tradeoff specific to those tests. A plan built around piercing vital organs is a poor fit for a reanimated corpse.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Why is a weapon missing?",
+          "body": "<p>Check civilian jobs before counting spares. A woodcutter needs a battle axe, a miner needs a pick and a hunter needs a crossbow. Cutting trees gives no axedwarf training. Mining skill does help a dwarf fight with a pick. Set aside separate equipment for uniforms and verify what each soldier is actually carrying.</p><p>For marksdwarves, inspect the bolts as well as the crossbow. Bolts make piercing attacks, so their material matters against armor. Give the squad room to keep shooting. In close combat a marksdwarf can end up bashing with the crossbow.</p>"
         }
       ],
       "related": [
         {
-          "label": "Axes",
-          "href": "/military"
+          "label": "Squad equipment",
+          "href": "/military/squad-setup"
         },
         {
-          "label": "Spears",
-          "href": "/military"
+          "label": "Armor coverage",
+          "href": "/military/armor"
         },
         {
-          "label": "Swords",
-          "href": "/military"
+          "label": "Steel production",
+          "href": "/industry/steel-production"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Fortress mode on PC, unmodded. Ordinary fortress weapons and a metal-only forge order. Mechanics follow the 53.17 community wiki. Examples are hypothetical.",
+      "references": [
+        {
+          "label": "Weapon attacks, materials, forge costs, civilian tools and combat comparisons",
+          "url": "https://dwarffortresswiki.org/index.php/Weapon"
+        },
+        {
+          "label": "Necromancer sieges and reanimated remains",
+          "url": "https://dwarffortresswiki.org/index.php/Siege"
+        }
       ]
     },
     {
@@ -2289,77 +2272,68 @@
       "category": "military",
       "id": "sieges",
       "title": "Sieges",
-      "summary": "Sieges test logistics first and bravery second.",
+      "summary": "When the siege warning appears, find anyone still outside and check the route home. Watch the walls for miners and the ditch for builders.",
       "stats": [
-        "Goblin invasions",
-        "Titan attacks",
-        "Forgotten beasts",
-        "Burrows",
-        "Lockdown"
+        "Goblin siege triggers",
+        "Civilian burrows",
+        "Invader construction",
+        "Safe reopening"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Sieges test logistics first and bravery second.</p>"
+          "h": "Who can reach this fortress?",
+          "body": "<p>Start with the neighbors shown at embark. An army has to reach your site on the world map. Even a large town can escape a particular enemy if terrain cuts off every approach. A moat on your local map is a separate problem for troops that have already arrived.</p><p>For goblins, the default population threshold is <strong>80 on Normal</strong> and <strong>40 on Hard</strong>. Both presets also require two earlier raids by that civilization before its first siege. Meeting those conditions still leaves a chance of an ambush. Check the save’s enemy settings for changes to population triggers, minimum raids and whether civilizations can attack. Undead can arrive before the usual population threshold.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Bring the work indoors",
+          "body": "<p>Pause and locate woodcutters, hunters and haulers on the exposed side. Give civilians an active burrow with food, drink and jobs inside. Check the positions of the workers themselves before shutting the entrance. Burrows limit job choices, and dwarves can still walk outside the painted tiles.</p><p>Suppose the dormitory and brewery both belong to the burrow, but the only path between them crosses the courtyard. A trip for a drink can take someone into the open. Keep the dormitory and an indoor supply of drinks together on the protected side, then check the route again. Keep reserves for a missed delivery, too. A caravan may skip the visit if the siege lasts through its arrival window.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Goblin invasions",
-            "Titan attacks",
-            "Forgotten beasts",
-            "Burrows",
-            "Lockdown"
-          ]
+          "h": "Watch where the attack is going",
+          "body": "<ul><li><strong>Blocks appear at the ditch.</strong> Engineers can lay floors over a gap or build stairs up a wall. Watch the landing on your side and move defenders to cover it.</li><li><strong>Miners leave the gate.</strong> Check the rock beside your tunnels. Invaders with digging enabled can cut through natural walls, opening a shortcut behind the entrance.</li><li><strong>A ram heads for a construction.</strong> Pick an inner fallback position before the breach. Keep a route from there to the occupied rooms clear of outside traffic.</li></ul><p>See the <a href=\"/military/defenses/\">entrance design guide</a> to plan a second barrier before the next attack.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "When can hauling resume?",
+          "body": "<p>The SIEGE tag can disappear once the remaining attackers have decided to retreat. They still have to walk off the map. Follow their exit and inspect new stairs, gaps and routes to the depot before releasing outside jobs. Repair the shortcut that actually got used first.</p>"
         }
       ],
       "related": [
         {
-          "label": "Goblin invasions",
-          "href": "/military"
+          "label": "Defensive entrances",
+          "href": "/military/defenses"
         },
         {
-          "label": "Titan attacks",
-          "href": "/military"
+          "label": "Squad orders",
+          "href": "/military/squad-setup"
         },
         {
-          "label": "Forgotten beasts",
-          "href": "/military"
+          "label": "Trade depot access",
+          "href": "/industry/trade-depot"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Fortress mode on PC, unmodded. Default Normal and Hard enemy settings for the goblin example. Mechanics follow the 53.17 community wiki. Examples are hypothetical.",
+      "references": [
+        {
+          "label": "Siege routes, exceptions, caravans and retreat",
+          "url": "https://dwarffortresswiki.org/index.php/Siege"
+        },
+        {
+          "label": "Difficulty presets, population triggers and raid minimums",
+          "url": "https://dwarffortresswiki.org/index.php/Difficulty"
+        },
+        {
+          "label": "Burrow assignments and travel between jobs",
+          "url": "https://dwarffortresswiki.org/index.php/Burrow"
+        },
+        {
+          "label": "Bay 12 Games, Siege Update of November 3, 2025",
+          "url": "https://www.bay12games.com/dwarves/"
+        }
       ]
     },
     {
@@ -2674,77 +2648,64 @@
       "category": "creatures",
       "id": "forgotten-beasts",
       "title": "Forgotten Beasts",
-      "summary": "Forgotten beasts are procedurally generated threats that can reach your fortress from the caverns.",
+      "summary": "Read the beast’s body material, movement and special attack separately. A fragile creature can still harm a squad before the first blow lands.",
       "stats": [
-        "Materials",
-        "Syndromes",
-        "Webs",
-        "Dusts",
-        "Counter strategies"
+        "Generated bodies",
+        "Flight and webbing",
+        "Dust and venom",
+        "Trap exceptions"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Forgotten beasts are procedurally generated threats that can reach your fortress from the caverns.</p>"
+          "h": "Where can a forgotten beast appear?",
+          "body": "<p>Forgotten beasts are individually generated underground megabeasts. They can appear in caverns or in the deeper region the community calls HFS. Reclaiming an old fortress also carries a chance of finding one on arrival. On a reclaim, check the existing tunnels before sending workers down, even if your new group has yet to open a cavern.</p><p>The game pauses with an announcement when a beast becomes visible. Check its location. Some stay underground without approaching your rooms. The <strong>Megabeasts can attack</strong> difficulty setting controls ordinary forgotten beast attacks separately from civilization invasions.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "What can the body survive?",
+          "body": "<p>Ash or steam can fall apart on the first hit. A rock or metal body can withstand much more punishment, and a shapeless mass can be hard to injure. Read the material even when the animal in the description sounds familiar.</p><p>Imagine a walking beast of stone in an isolated chamber and a flying beast of ash above an open stair. Check the stair first. The stone creature might survive a long fight, but the flier has a route into occupied space. Inspect the air above ledges and pits as well as the walking paths.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Materials",
-            "Syndromes",
-            "Webs",
-            "Dusts",
-            "Counter strategies"
-          ]
+          "h": "How can the attack reach a dwarf?",
+          "body": "<ul><li><strong>Webs.</strong> A web shooter can fire at a target it cannot walk to. Pull observers back from exposed ledges across a gap. The shooter resists webs itself.</li><li><strong>Deadly dust.</strong> A cloud can throw dwarves against walls. Keep the squad out of the cloud’s path and away from drops.</li><li><strong>Venom, blood or secretions.</strong> Check which hazard the description actually names. Symptoms vary by beast. Some contaminants can spread through contact with spatters, so inspect the return route before sending haulers through the fight site.</li><li><strong>Fire.</strong> A body made of fire can be fragile and still endanger nearby dwarves when it dies. Avoid a close finish if the creature is staying away.</li></ul>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Will the trap corridor work?",
+          "body": "<p>Expect a beast to avoid ordinary traps. A webbed trap can catch a beast that does not spin webs, an exception that makes the creature’s own abilities important. For an existing gate, check that the bridge raises into a wall. A retracting deck leaves open space. A beast standing on or under the bridge can prevent it from moving, so close it while the crossing is clear.</p><p>Use the <a href=\"/guides/forgotten-beasts/\">cavern defense walkthrough</a> for a check on civilian jobs and military orders and a worked example with two entrances.</p>"
         }
       ],
       "related": [
         {
-          "label": "Materials",
-          "href": "/creatures"
+          "label": "Cavern access",
+          "href": "/world/caverns"
         },
         {
-          "label": "Syndromes",
-          "href": "/creatures"
+          "label": "Forgotten beast containment",
+          "href": "/guides/forgotten-beasts"
         },
         {
-          "label": "Webs",
-          "href": "/creatures"
+          "label": "Defensive gates",
+          "href": "/military/defenses"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Fortress mode on PC, unmodded. Creature identification, including a reclaim and a gate already in place. Mechanics follow the 53.17 community wiki. Examples are hypothetical.",
+      "references": [
+        {
+          "label": "Forgotten beast appearance, body materials, attack types and trap avoidance",
+          "url": "https://dwarffortresswiki.org/index.php/Forgotten_beast"
+        },
+        {
+          "label": "Difficulty and megabeast attacks",
+          "url": "https://dwarffortresswiki.org/index.php/Difficulty"
+        },
+        {
+          "label": "Raising and retracting bridges",
+          "url": "https://dwarffortresswiki.org/index.php/Bridge"
+        }
       ]
     },
     {
