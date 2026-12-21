@@ -212,7 +212,7 @@
       "title": "Trade Depot",
       "sub": "Industry",
       "href": "/industry/trade-depot",
-      "tags": "The trade depot is where fortress surplus becomes steel, food, livestock and diplomatic leverage. Caravans Broker Export strategies Weight Profit"
+      "tags": "Reserve a five-by-five depot site and adjacent wagon space. Check the approach from the map edge before you line it with traps or minecart tracks. Draw the parking space first Why can pack animals get through? Move the shipment when merchants arrive Get someone to the bargaining table Draw the parking space first Why can pack animals get through? Move the shipment when merchants arrive Get someone to the bargaining table"
     },
     {
       "title": "Dwarf Fortress Steel Calculator",
@@ -260,7 +260,7 @@
       "title": "War Animals",
       "sub": "Military",
       "href": "/military/war-animals",
-      "tags": "Animals can scout, screen, bite and die usefully if trained and placed well. Dogs War bears Animal training Pastures Handlers"
+      "tags": "For a first escort, choose an uncaged adult dog with the war training option. Assign a trainer, check the training location, then assign the trained animal to a dwarf. Which animals qualify? Prepare the training job Choose an escort or a fixed post Why is nobody following the woodcutter? Which animals qualify? Prepare the training job Choose an escort or a fixed post Why is nobody following the woodcutter?"
     },
     {
       "title": "Megaproject Defenses",
@@ -272,7 +272,7 @@
       "title": "Civilized Races",
       "sub": "Creatures",
       "href": "/creatures/civilized-races",
-      "tags": "Civilized races shape trade, diplomacy, sieges and the stories your world generates. Dwarves Humans Elves Goblins Diplomacy"
+      "tags": "Choose a dwarven civilization for its embark supplies. Then check which neighbors can reach you before setting aside goods for trade. Choosing your home civilization Planning for friendly caravans Sorting a mixed shipment Reading the gaps on the map Choosing your home civilization Planning for friendly caravans Sorting a mixed shipment Reading the gaps on the map"
     },
     {
       "title": "Underground Creatures",
@@ -290,7 +290,7 @@
       "title": "Titans",
       "sub": "Creatures",
       "href": "/creatures/titans",
-      "tags": "Titans are world-scale threats that ask whether your defense plan was real. World threats Combat preparation Materials Siege response Burrows"
+      "tags": "When the titan announcement pauses the game, inspect the surface approach and the creature’s body. Close a clear raising bridge before the titan reaches it. Find the exposed route Which gate can still move? Read the material and the attack together If the trap hall fails Find the exposed route Which gate can still move? Read the material and the attack together If the trap hall fails"
     },
     {
       "title": "Necromancers",
@@ -302,7 +302,7 @@
       "title": "Werebeasts",
       "sub": "Creatures",
       "href": "/creatures/werebeasts",
-      "tags": "Werebeasts punish poor quarantine and unclear hospital security. Infection Moon cycles Isolation Diagnosis Containment"
+      "tags": "After a werebeast attack, check each bite for torn tissue. Separate exposed dwarves before the next full moon, even if their injuries have healed. When the warning arrives Which injuries transmit the curse? Keep the next full moon out of the ward When the patient looks healthy again When the warning arrives Which injuries transmit the curse? Keep the next full moon out of the ward When the patient looks healthy again"
     },
     {
       "title": "Dragons",
@@ -320,7 +320,7 @@
       "title": "Biomes",
       "sub": "World",
       "href": "/world/biomes",
-      "tags": "Biomes decide climate, plants, animals, evil weather and fortress difficulty. Mountains Deserts Jungles Glaciers Haunted biomes"
+      "tags": "Check each tile in your embark rectangle. A forest edge can supply timber beside a dry plain, while a mountain tile adds rock without providing soil. Read a boundary on the map Keep a usable starting tile Separate vegetation from temperature Compare the two sides of a forest Read a boundary on the map Keep a usable starting tile Separate vegetation from temperature Compare the two sides of a forest"
     },
     {
       "title": "Caverns",
@@ -338,13 +338,13 @@
       "title": "Aquifer Guide",
       "sub": "World",
       "href": "/world/aquifers",
-      "tags": "Aquifers are either a nuisance, a water source or a fortress-ending misunderstanding. Light aquifers Heavy aquifers Breaching Pumps Freezing"
+      "tags": "When a damp stair cancels, inspect the aquifer type before digging again. Seal a light layer one level at a time. Look for a dry route around heavy water first. Read the warning before resuming Seal a narrow light crossing Trace a leak that appears in the floor When water beats the builders Read the warning before resuming Seal a narrow light crossing Trace a leak that appears in the floor When water beats the builders"
     },
     {
       "title": "Weather and Climate",
       "sub": "World",
       "href": "/world/weather-climate",
-      "tags": "Weather ranges from scenery to evil rain that rewrites your survival plan. Evil rain Freezing climates Temperature Biome effects Surface risk"
+      "tags": "Check the climate before counting a river or pond as winter water. Then plan outdoor jobs around the weather your dwarves actually face. Will the pond last through summer? Will the river still flow in winter? When to bring work under cover If the rain looks strange Will the pond last through summer? Will the river still flow in winter? When to bring work under cover If the rain looks strange"
     },
     {
       "title": "Character Creation",
@@ -362,37 +362,37 @@
       "title": "Adventure Survival",
       "sub": "Adventure Mode",
       "href": "/adventure-mode/survival",
-      "tags": "Travel survival depends on food, rest, routes and not picking every fight. Food Travel Inns Water Companions"
+      "tags": "Before leaving a settlement, fill a waterskin, pack food and pick a place to sleep. Turn back while you can still reach shelter in daylight. Leave with a usable drink Pack food for the return Choose a crossing while rested Let the daylight decide Leave with a usable drink Pack food for the return Choose a crossing while rested Let the daylight decide"
     },
     {
       "title": "Quests and Exploration",
       "sub": "Adventure Mode",
       "href": "/adventure-mode/quests-exploration",
-      "tags": "Ruins, tombs and towers are story engines with teeth. Ruins Tombs Towers Rumors Maps"
+      "tags": "Ask about local troubles, then ask where the person or site is. A rumor gives you a lead. A commander’s assignment also gives you someone to report back to. Get a lead you can follow Narrow the search twice Choose help for the trip Close a service assignment Get a lead you can follow Narrow the search twice Choose help for the trip Close a service assignment"
     },
     {
       "title": "Companion Systems",
       "sub": "Adventure Mode",
       "href": "/adventure-mode/companions",
-      "tags": "Companions add force, chaos and more bodies to keep alive. Recruiting Party management Equipment Orders Risk"
+      "tags": "Ask for a guide if you need directions to a destination. Ask someone to join an adventure if you want company after you reach it. Who do you control? Match the invitation to the job Regroup at river crossings End a travel agreement Who do you control? Match the invitation to the job Regroup at river crossings End a travel agreement"
     },
     {
       "title": "Best Mods",
       "sub": "Mods & DFHack",
       "href": "/mods/best-mods",
-      "tags": "The best mods improve readability, add variety or smooth fortress management without hiding the simulation. Graphics packs QoL mods Overhauls Compatibility Workshop"
+      "tags": "For fortress construction, start with DFHack’s buildingplan when materials are missing, suspendmanager when jobs block each other, or Quickfort when you repeat a layout. Best for laying out rooms early Best for construction that blocks access Best for a repeated bedroom wing When to use the Workshop instead Best for laying out rooms early Best for construction that blocks access Best for a repeated bedroom wing When to use the Workshop instead"
     },
     {
       "title": "Steam Workshop Guide",
       "sub": "Mods & DFHack",
       "href": "/mods/steam-workshop-guide",
-      "tags": "Workshop modding is easiest when you treat load order and saves with respect. Installing mods Load order Compatibility Save safety Updates"
+      "tags": "Subscribe in Steam, wait for the download and select the mod when creating a new world. For an existing save, check which version that world already uses. Before you subscribe Set the order for a new world Prove that the feature works When a save stops loading Before you subscribe Set the order for a new world Prove that the feature works When a save stops loading"
     },
     {
       "title": "Graphics Packs",
       "sub": "Mods & DFHack",
       "href": "/mods/graphics-packs",
-      "tags": "Graphics packs change how you read the fortress, not just how it looks. Tilesets ASCII alternatives Readability Steam graphics Classic"
+      "tags": "Choose a pack by the detail you struggle to read. A creature reskin can help distinguish animals, while a character tileset changes the symbols used for text display. Pick one visual problem Try one pack in a new world Why are only some images different? If you maintain the pack Pick one visual problem Try one pack in a new world Why are only some images different? If you maintain the pack"
     },
     {
       "title": "DFHack Installation",
@@ -416,7 +416,7 @@
       "title": "How to Stop Tantrum Spirals",
       "sub": "Guides",
       "href": "/guides/stop-tantrum-spirals",
-      "tags": "Tantrum spirals are fortress-wide failures of stress, justice, death and bad timing. Stress sources Burials Mist generators Taverns Justice"
+      "tags": "Start with the dwarves hurt in the last fight and the makers of destroyed masterworks. Both can carry stress from one tantrum into the next incident. Find the second person at risk Reduce contact during the outburst Remove the repeated cause Judge recovery over time Find the second person at risk Reduce contact during the outburst Remove the repeated cause Judge recovery over time"
     },
     {
       "title": "Best Fortress Layouts",
@@ -482,25 +482,25 @@
       "title": "Starter Fortress Blueprint",
       "sub": "Blueprints",
       "href": "/blueprints/starter-fortress",
-      "tags": "A starter fortress should be compact, readable and easy to seal. Central staircase Dormitory Stockpiles Workshops Farm plot"
+      "tags": "Start with a central stair and two short branches. Put beds on the quiet side and a carpenter, still and supplies on the working side. Mark the junction before digging Furnish the first seven rooms Test the working side Extend the right branch Mark the junction before digging Furnish the first seven rooms Test the working side Extend the right branch"
     },
     {
       "title": "Industry Layouts",
       "sub": "Blueprints",
       "href": "/blueprints/industry-layouts",
-      "tags": "Industry layouts save hauling time by grouping inputs, workshops and outputs. Food wing Metal wing Textile wing Refuse Trade depot"
+      "tags": "Put a small receiving pile beside each busy workshop. Start with open access and link a workshop directly only when you can supply every ingredient it needs. Wood yard with two destinations A brewery beside the harvest route Why a stocked smelter still stops Trace one item before adding workshops Wood yard with two destinations A brewery beside the harvest route Why a stocked smelter still stops Trace one item before adding workshops"
     },
     {
       "title": "Defense Layouts",
       "sub": "Blueprints",
       "href": "/blueprints/defense-layouts",
-      "tags": "Defense layouts turn enemy movement into a solved problem. Drawbridge Trap corridor Fortifications Barracks Burrows"
+      "tags": "For a dry entrance, put a raising bridge across a roofed passage. Add a second independently controlled gate if workers need a place to retreat between closures. One gate across the passage Two gates with a waiting area Count the parts Test with both decks empty One gate across the passage Two gates with a waiting area Count the parts Test with both decks empty"
     },
     {
       "title": "Megaproject Examples",
       "sub": "Blueprints",
       "href": "/blueprints/megaproject-examples",
-      "tags": "Megaprojects are fortress identity rendered in engineering risk. Magma moat Grand hall Mist generator Minecart network Surface citadel"
+      "tags": "Pick a megaproject you can stop halfway and still use. Try a residential district for a growing population, a brewery for a production challenge or a gallery of bridges. A district of 96 bedrooms A brewery with four production halls A processional gallery of twelve spans Choose a stopping point A district of 96 bedrooms A brewery with four production halls A processional gallery of twelve spans Choose a stopping point"
     },
     {
       "title": "Patch Notes for Dwarf Fortress 53.15–53.17",

@@ -1767,77 +1767,60 @@
       "category": "industry",
       "id": "trade-depot",
       "title": "Trade Depot",
-      "summary": "The trade depot is where fortress surplus becomes steel, food, livestock and diplomatic leverage.",
+      "summary": "Reserve a five-by-five depot site and adjacent wagon space. Check the approach from the map edge before you line it with traps or minecart tracks.",
       "stats": [
-        "Caravans",
-        "Broker",
-        "Export strategies",
-        "Weight",
-        "Profit"
+        "Draw the parking space first",
+        "Why can pack animals get through?",
+        "Move the shipment when merchants arrive",
+        "Get someone to the bargaining table"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>The trade depot is where fortress surplus becomes steel, food, livestock and diplomatic leverage.</p>"
+          "h": "Draw the parking space first",
+          "body": "<p>A depot occupies 5 × 5 tiles. A wagon needs an adjacent 3 × 4 parking space. That is 25 depot tiles plus 12 parking tiles for one wagon, or 37 distinct tiles before adding its route. Keep the rectangles intact. A long strip of 37 open tiles will not fit the building.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Why can pack animals get through?",
+          "body": "<p>Walk the intended wagon route on the map, from the edge through the entrance to the parking area. Natural boulders, traps and tracks can block a wagon even if a pack animal gets through. Check that the depot and its construction materials are allowed. A wagon can bypass an inaccessible depot on arrival.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Caravans",
-            "Broker",
-            "Export strategies",
-            "Weight",
-            "Profit"
-          ]
+          "h": "Move the shipment when merchants arrive",
+          "body": "<p>Open the depot and choose <strong>Move goods to/from depot</strong>. If gems seem missing, check the bins containing them. Selecting goods queues hauling jobs. Check the Haulers work detail if the shipment sits in storage, then confirm the goods reached the depot.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Get someone to the bargaining table",
+          "body": "<p>Request your broker at the depot. If you have no broker, request anyone and allow for less reliable valuations. Once the representative and goods arrive, open Trade. Pick desired goods on the left and your offer on the right. Check caravan weight and leave the merchants a profit. Their mood and the trader’s skill affect which deal they accept.</p>"
         }
       ],
       "related": [
         {
-          "label": "Caravans",
-          "href": "/industry"
+          "label": "Caravan seasons",
+          "href": "/creatures/civilized-races"
         },
         {
-          "label": "Broker",
-          "href": "/industry"
+          "label": "Fortress entrances",
+          "href": "/blueprints/defense-layouts"
         },
         {
-          "label": "Export strategies",
-          "href": "/industry"
+          "label": "Siege interruptions",
+          "href": "/military/sieges"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Fortress mode on PC. Community documentation for 53.17. Examples are planning advice.",
+      "references": [
+        {
+          "label": "Building and parking footprints, obstructions, depot permissions, bins and trade hauling",
+          "url": "https://dwarffortresswiki.org/index.php/Trade_depot"
+        },
+        {
+          "label": "Broker and alternate trader, trade screen, caravan weight, mood and profit",
+          "url": "https://dwarffortresswiki.org/index.php/Trade"
+        }
       ]
     },
     {
@@ -2340,77 +2323,60 @@
       "category": "military",
       "id": "war-animals",
       "title": "War Animals",
-      "summary": "Animals can scout, screen, bite and die usefully if trained and placed well.",
+      "summary": "For a first escort, choose an uncaged adult dog with the war training option. Assign a trainer, check the training location, then assign the trained animal to a dwarf.",
       "stats": [
-        "Dogs",
-        "War bears",
-        "Animal training",
-        "Pastures",
-        "Handlers"
+        "Which animals qualify?",
+        "Prepare the training job",
+        "Choose an escort or a fixed post",
+        "Why is nobody following the woodcutter?"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Animals can scout, screen, bite and die usefully if trained and placed well.</p>"
+          "h": "Which animals qualify?",
+          "body": "<p>Open Pets/Livestock and inspect the available training icons. A tame animal still needs a species that supports war training. Hunting and war are separate choices. A puppy has to grow up first. A wild animal in a cage needs taming before you consider the extra training.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Prepare the training job",
+          "body": "<p>Enable animal training for an available dwarf. For an eligible uncaged animal, provide an animal training zone or use its existing pasture. A second zone over the pasture is unnecessary. Choose war training in the animal list. Pick a particular trainer if you need to control who takes the job.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Dogs",
-            "War bears",
-            "Animal training",
-            "Pastures",
-            "Handlers"
-          ]
+          "h": "Choose an escort or a fixed post",
+          "body": "<p>A trained war animal is more aggressive than an ordinary animal. For an escort, assign it through the dwarf’s Work Animals panel or the livestock list and check its actual location. Work animals can also visit meeting areas. For a fixed position, use a pasture and verify that the animal stays where the approach needs watching.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Why is nobody following the woodcutter?",
+          "body": "<p>Check for a finished training job, an individual assignment and a conflicting pasture. A trained dog without a work assignment may follow the trainer. If you intend to transfer it from a gate post, remove the pasture assignment and check it again on the next trip. An escort may buy time to escape, but a dangerous route can still cost you the animal.</p>"
         }
       ],
       "related": [
         {
-          "label": "Dogs",
-          "href": "/military"
+          "label": "Civilian protection",
+          "href": "/military/defenses"
         },
         {
-          "label": "War bears",
-          "href": "/military"
+          "label": "Squad routines",
+          "href": "/military/squad-setup"
         },
         {
-          "label": "Animal training",
-          "href": "/military"
+          "label": "Caravan animals",
+          "href": "/industry/trade-depot"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Fortress mode on PC. Community documentation for 53.17. Examples are planning advice.",
+      "references": [
+        {
+          "label": "Eligible species, age, training zones and pastures, owner assignments and movement",
+          "url": "https://dwarffortresswiki.org/index.php/Animal_trainer"
+        },
+        {
+          "label": "War training eligibility and increased aggression",
+          "url": "https://dwarffortresswiki.org/index.php/War_animal"
+        }
       ]
     },
     {
@@ -2494,77 +2460,64 @@
       "category": "creatures",
       "id": "civilized-races",
       "title": "Civilized Races",
-      "summary": "Civilized races shape trade, diplomacy, sieges and the stories your world generates.",
+      "summary": "Choose a dwarven civilization for its embark supplies. Then check which neighbors can reach you before setting aside goods for trade.",
       "stats": [
-        "Dwarves",
-        "Humans",
-        "Elves",
-        "Goblins",
-        "Diplomacy"
+        "Choosing your home civilization",
+        "Planning for friendly caravans",
+        "Sorting a mixed shipment",
+        "Reading the gaps on the map"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Civilized races shape trade, diplomacy, sieges and the stories your world generates.</p>"
+          "h": "Choosing your home civilization",
+          "body": "<p>In an unmodded fortress you start with a dwarven civilization. Compare the items offered by each available civilization on the site selection screen before settling on a loadout. Dwarves, elves, humans, goblins and kobolds found the main civilizations, and individuals can join a different group over time. A visitor’s species alone tells you little about political ties.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Planning for friendly caravans",
+          "body": "<p>Friendly elves normally trade in spring, humans in summer and dwarves in autumn. Access and progress matter for foreign caravans. If you settle in spring, plan to support the fort until autumn even when humans and elves appear nearby. An early foreign visit is a bonus.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Dwarves",
-            "Humans",
-            "Elves",
-            "Goblins",
-            "Diplomacy"
-          ]
+          "h": "Sorting a mixed shipment",
+          "body": "<p>Suppose your best stone crafts sit in a wooden bin. For an elven caravan, offer plain stone pieces individually. Check decorations for animal materials and leave the wooden bin off the offer. A container can travel to the depot without becoming part of the deal.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Reading the gaps on the map",
+          "body": "<p>Goblins may send child snatchers before you see a siege. Watch exposed paths while the fort is small. Kobolds steal goods and live in caves that can be missing from the embark neighbor list. If items disappear, check the route from the stockpile to the surface even when the neighbor list looks quiet.</p>"
         }
       ],
       "related": [
         {
-          "label": "Dwarves",
-          "href": "/creatures"
+          "label": "Trade depot",
+          "href": "/industry/trade-depot"
         },
         {
-          "label": "Humans",
-          "href": "/creatures"
+          "label": "Siege warning signs",
+          "href": "/military/sieges"
         },
         {
-          "label": "Elves",
-          "href": "/creatures"
+          "label": "Cavern communities",
+          "href": "/creatures/underground-creatures"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Fortress mode on PC. Community documentation for 53.17. Examples are planning advice.",
+      "references": [
+        {
+          "label": "Founding peoples, playable civilizations, supplies and kobold caves",
+          "url": "https://dwarffortresswiki.org/index.php/Civilization"
+        },
+        {
+          "label": "Caravan seasons, accessibility and elven restrictions on containers and decorations",
+          "url": "https://dwarffortresswiki.org/index.php/Trade"
+        },
+        {
+          "label": "Early child snatchers and later sieges",
+          "url": "https://dwarffortresswiki.org/index.php/Goblin"
+        }
       ]
     },
     {
@@ -2740,77 +2693,64 @@
       "category": "creatures",
       "id": "titans",
       "title": "Titans",
-      "summary": "Titans are world-scale threats that ask whether your defense plan was real.",
+      "summary": "When the titan announcement pauses the game, inspect the surface approach and the creature’s body. Close a clear raising bridge before the titan reaches it.",
       "stats": [
-        "World threats",
-        "Combat preparation",
-        "Materials",
-        "Siege response",
-        "Burrows"
+        "Find the exposed route",
+        "Which gate can still move?",
+        "Read the material and the attack together",
+        "If the trap hall fails"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Titans are world-scale threats that ask whether your defense plan was real.</p>"
+          "h": "Find the exposed route",
+          "body": "<p>Titans are generated surface megabeasts. Population and wealth attract them, and one can also appear during a reclaim. An announcement comes when the creature becomes visible. Locate anyone outside and check open courtyards, pasture routes and roof access before resuming. With a flier, trace the space above the walls too.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Which gate can still move?",
+          "body": "<p>Imagine a titan already standing on your outer drawbridge. A titan on or under the span can prevent it from moving. Check the inner crossing immediately. Once it is clear, raise it to make a wall. A retracting bridge leaves an opening that a flier could cross. Confirm the barrier actually formed.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "World threats",
-            "Combat preparation",
-            "Materials",
-            "Siege response",
-            "Burrows"
-          ]
+          "h": "Read the material and the attack together",
+          "body": "<p>A creature made of powder may break apart quickly. A hard metal body can survive repeated hits. Against a web shooter, pull melee soldiers out of reach even if the body looks fragile. If the creature has a venomous attack, look for spatters before reopening the approach. Some generated effects can spread by contact.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "If the trap hall fails",
+          "body": "<p>Titans can destroy buildings and generally avoid traps. Webbed traps can trigger on a titan that cannot spin webs. Unless you already have that combination, keep workers behind walls and assess containment before offering battle. To change future attacks, the megabeast setting also affects forgotten beasts. Advanced world generation lets you set the titan count for a new world.</p>"
         }
       ],
       "related": [
         {
-          "label": "World threats",
-          "href": "/creatures"
+          "label": "Entrance defenses",
+          "href": "/military/defenses"
         },
         {
-          "label": "Combat preparation",
-          "href": "/creatures"
+          "label": "Squad setup",
+          "href": "/military/squad-setup"
         },
         {
-          "label": "Materials",
-          "href": "/creatures"
+          "label": "Underground counterpart",
+          "href": "/creatures/forgotten-beasts"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Fortress mode on PC. Community documentation for 53.17. Examples are planning advice.",
+      "references": [
+        {
+          "label": "Surface arrival, reclaim, generated threats, flight, webbing, venom, traps and bridge limits",
+          "url": "https://dwarffortresswiki.org/index.php/Titan"
+        },
+        {
+          "label": "Raised wall versus retracted floor",
+          "url": "https://dwarffortresswiki.org/index.php/Bridge"
+        },
+        {
+          "label": "Shared megabeast attack setting",
+          "url": "https://dwarffortresswiki.org/index.php/Difficulty"
+        }
       ]
     },
     {
@@ -2878,77 +2818,56 @@
       "category": "creatures",
       "id": "werebeasts",
       "title": "Werebeasts",
-      "summary": "Werebeasts punish poor quarantine and unclear hospital security.",
+      "summary": "After a werebeast attack, check each bite for torn tissue. Separate exposed dwarves before the next full moon, even if their injuries have healed.",
       "stats": [
-        "Infection",
-        "Moon cycles",
-        "Isolation",
-        "Diagnosis",
-        "Containment"
+        "When the warning arrives",
+        "Which injuries transmit the curse?",
+        "Keep the next full moon out of the ward",
+        "When the patient looks healthy again"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Werebeasts punish poor quarantine and unclear hospital security.</p>"
+          "h": "When the warning arrives",
+          "body": "<p>A werebeast can ambush from the surface and stay hidden until spotted. A carrier can even arrive with a caravan and transform inside. Check where the attacker actually is before closing the perimeter. Move civilians away from the fight and inspect internal routes to crowded rooms.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Which injuries transmit the curse?",
+          "body": "<p>The curse can originate with a deity or pass from a transformed creature through a bite. Check the combat record for the bite itself.</p><ul><li><strong>Torn skin, fat or muscle from a bite.</strong> Treat the bitten dwarf as infected. Expect a transformation at the next full moon.</li><li><strong>A bruise or dent alone.</strong> That bite does not transmit the curse. Read on for other attacks on the same dwarf.</li><li><strong>Scratches or shaking.</strong> These can cause injuries without transmitting the curse. Check for a separate tearing bite before clearing the patient.</li></ul>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Infection",
-            "Moon cycles",
-            "Isolation",
-            "Diagnosis",
-            "Containment"
-          ]
+          "h": "Keep the next full moon out of the ward",
+          "body": "<p>If one patient has a scratched arm and another has a bite that tore skin, separate the second patient from the shared recovery area. If the account is incomplete, keep that patient apart too. Provide supplies for ordinary days and avoid relying on furniture as the only barrier. A transformed werebeast can destroy buildings.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "When the patient looks healthy again",
+          "body": "<p>Transformations restore the body, and the beast changes back when the full moon ends. The underlying curse persists. Keep a record of confirmed cases before returning anyone to shared quarters or squad practice. There is no ordinary cure.</p>"
         }
       ],
       "related": [
         {
-          "label": "Infection",
-          "href": "/creatures"
+          "label": "Treatment rooms",
+          "href": "/fortress/hospitals"
         },
         {
-          "label": "Moon cycles",
-          "href": "/creatures"
+          "label": "Defensive gates",
+          "href": "/military/defenses"
         },
         {
-          "label": "Isolation",
-          "href": "/creatures"
+          "label": "Squad routines",
+          "href": "/military/squad-setup"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Fortress mode on PC. Community documentation for 53.17. Examples are planning advice.",
+      "references": [
+        {
+          "label": "Origins, surface and caravan encounters, bites and tissue damage, lunar transformations, building destruction and isolation",
+          "url": "https://dwarffortresswiki.org/index.php/Werebeast"
+        }
       ]
     },
     {
@@ -3089,77 +3008,64 @@
       "category": "world",
       "id": "biomes",
       "title": "Biomes",
-      "summary": "Biomes decide climate, plants, animals, evil weather and fortress difficulty.",
+      "summary": "Check each tile in your embark rectangle. A forest edge can supply timber beside a dry plain, while a mountain tile adds rock without providing soil.",
       "stats": [
-        "Mountains",
-        "Deserts",
-        "Jungles",
-        "Glaciers",
-        "Haunted biomes"
+        "Read a boundary on the map",
+        "Keep a usable starting tile",
+        "Separate vegetation from temperature",
+        "Compare the two sides of a forest"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Biomes decide climate, plants, animals, evil weather and fortress difficulty.</p>"
+          "h": "Read a boundary on the map",
+          "body": "<p>A biome groups terrain with particular plants and animals. Move the pointer across the proposed site and compare vegetation, water, soil and the stone layers. A biome boundary can add a resource, but the same stone layers can extend across it. If you want flux, check for flux on the site instead of counting biome names.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Keep a usable starting tile",
+          "body": "<p>A rectangle made entirely of mountain, ocean or lake terrain cannot take a normal embark. Mountains have abundant ore but lack soil. If your plan needs early crops and wood, shift toward accessible land with soil and include part of a broadleaf or conifer forest. Check the resulting rectangle again before accepting.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Mountains",
-            "Deserts",
-            "Jungles",
-            "Glaciers",
-            "Haunted biomes"
-          ]
+          "h": "Separate vegetation from temperature",
+          "body": "<p>A desert indicates low rainfall and sparse plant growth. It can still be cold. Check the climate before relying on surface water. A temperate river may freeze part of the year, while murky pools in a hot dry region can disappear in summer.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Compare the two sides of a forest",
+          "body": "<p>Suppose both sides offer wood, but one is more savage and the other has evil surroundings. Savagery and alignment both contribute to the surroundings label. Evil regions can add hazardous weather. For a first farm, look for a quieter, non-evil side with soil and verify the water supply there too.</p>"
         }
       ],
       "related": [
         {
-          "label": "Mountains",
-          "href": "/world"
+          "label": "Seasonal water",
+          "href": "/world/weather-climate"
         },
         {
-          "label": "Deserts",
-          "href": "/world"
+          "label": "Check for aquifers",
+          "href": "/world/aquifers"
         },
         {
-          "label": "Jungles",
-          "href": "/world"
+          "label": "Starting sites",
+          "href": "/guides/best-embark-locations"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Fortress mode on PC. Community documentation for 53.17. Examples are planning advice.",
+      "references": [
+        {
+          "label": "Embark tiles, vegetation, ore and soil, terrain exclusions, drainage, surroundings and stone continuity",
+          "url": "https://dwarffortresswiki.org/index.php/Biome"
+        },
+        {
+          "label": "Temperature effects on pools and rivers",
+          "url": "https://dwarffortresswiki.org/index.php/Climate"
+        },
+        {
+          "label": "Regional hazards in evil surroundings",
+          "url": "https://dwarffortresswiki.org/index.php/Weather"
+        }
       ]
     },
     {
@@ -3280,154 +3186,116 @@
       "category": "world",
       "id": "aquifers",
       "title": "Aquifer Guide",
-      "summary": "Aquifers are either a nuisance, a water source or a fortress-ending misunderstanding.",
+      "summary": "When a damp stair cancels, inspect the aquifer type before digging again. Seal a light layer one level at a time. Look for a dry route around heavy water first.",
       "stats": [
-        "Light aquifers",
-        "Heavy aquifers",
-        "Breaching",
-        "Pumps",
-        "Freezing"
+        "Read the warning before resuming",
+        "Seal a narrow light crossing",
+        "Trace a leak that appears in the floor",
+        "When water beats the builders"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Aquifers are either a nuisance, a water source or a fortress-ending misunderstanding.</p>"
+          "h": "Read the warning before resuming",
+          "body": "<p>An aquifer is a layer of water-bearing soil or stone. At embark, examine the tiles within the rectangle. A varied aquifer designation means both light and heavy types occur in the area. Damp stone can cancel a stair designation. Keep that interruption available while scouting so you can inspect each new exposure.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Seal a narrow light crossing",
+          "body": "<ol><li>Keep the first shaft small. A rough light aquifer wall can supply water to its north, south, east and west neighbors and directly below. A diagonal alone does not feed the tile.</li><li>Work one level at a time. Replace exposed leaking sides with constructed walls or smooth suitable stone. Check the same footprint at every damp level before widening anything below.</li><li>Watch for returning water. Keep the first level immediately beneath an unsealed layer narrow. Leave space below that before opening a broad workshop floor.</li></ol>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Light aquifers",
-            "Heavy aquifers",
-            "Breaching",
-            "Pumps",
-            "Freezing"
-          ]
+          "h": "Trace a leak that appears in the floor",
+          "body": "<p>Imagine a dry-looking stair with a new storeroom one level beneath the aquifer. The room extends east beyond the sealed shaft. Look directly above the wet tiles on that eastern side. A rough aquifer wall there can drip into the room. Seal the source above before spending labor replacing the floor.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "When water beats the builders",
+          "body": "<p>Heavy aquifers can flood a cut almost immediately. Stop widening the hole if construction keeps stalling. Probe a different part of the embark for a dry crossing, especially across a biome boundary. If none exists, a pump method needs to keep the work area dry long enough to seal the sides. Prepare that system separately before exposing more wall.</p>"
         }
       ],
       "related": [
         {
-          "label": "Light aquifers",
-          "href": "/world"
+          "label": "Site boundaries",
+          "href": "/world/biomes"
         },
         {
-          "label": "Heavy aquifers",
-          "href": "/world"
+          "label": "Dig a pilot shaft",
+          "href": "/industry/mining"
         },
         {
-          "label": "Breaching",
-          "href": "/world"
+          "label": "Fortress access",
+          "href": "/fortress/fortress-design"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Fortress mode on PC. Community documentation for 53.17. Examples are planning advice.",
+      "references": [
+        {
+          "label": "Embark labels, damp cancellations, light flow directions, sealing, heavy bypass and pumping methods",
+          "url": "https://dwarffortresswiki.org/index.php/Aquifer"
+        }
       ]
     },
     {
       "category": "world",
       "id": "weather-climate",
       "title": "Weather and Climate",
-      "summary": "Weather ranges from scenery to evil rain that rewrites your survival plan.",
+      "summary": "Check the climate before counting a river or pond as winter water. Then plan outdoor jobs around the weather your dwarves actually face.",
       "stats": [
-        "Evil rain",
-        "Freezing climates",
-        "Temperature",
-        "Biome effects",
-        "Surface risk"
+        "Will the pond last through summer?",
+        "Will the river still flow in winter?",
+        "When to bring work under cover",
+        "If the rain looks strange"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Weather ranges from scenery to evil rain that rewrites your survival plan.</p>"
+          "h": "Will the pond last through summer?",
+          "body": "<p>With temperature simulation enabled, murky pools in a scorching climate dry up immediately. A river behaves differently and can still supply water. In a hot, dry biome a pool can shrink during the dry season and refill with ordinary rain. If that pool is your only supply, store water before summer and look for a second source.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Will the river still flow in winter?",
+          "body": "<p>Temperate rivers and pools may freeze for part of the year. In cold regions the thaw can be short. In freezing climates, investigate underground sources or a way to melt ice. Do this while the original supply is still usable. A dwarf caught in freezing water can die, so check outdoor water jobs before the freeze.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Evil rain",
-            "Freezing climates",
-            "Temperature",
-            "Biome effects",
-            "Surface risk"
-          ]
+          "h": "When to bring work under cover",
+          "body": "<p>Ordinary rain can clean exposed tiles and upset dwarves caught outside. Snowstorms add a danger of freezing. If your starting supplies are scattered over a snowy embark, make shelter and a short covered route the priority before scheduling distant hauling.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "If the rain looks strange",
+          "body": "<p>Evil surroundings can generate unusual rain and clouds whose effects vary by world. A cloud and a shower can have different effects in the same region. Suspend exposed work and keep a protected water reserve. A normal rain plan that relies on ponds refilling can fail here.</p>"
         }
       ],
       "related": [
         {
-          "label": "Evil rain",
-          "href": "/world"
+          "label": "Choose a biome",
+          "href": "/world/biomes"
         },
         {
-          "label": "Freezing climates",
-          "href": "/world"
+          "label": "Winter supplies",
+          "href": "/guides/survive-first-winter"
         },
         {
-          "label": "Temperature",
-          "href": "/world"
+          "label": "Water engineering",
+          "href": "/guides/water-engineering"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Fortress mode on PC. Community documentation for 53.17. Examples are planning advice.",
+      "references": [
+        {
+          "label": "Temperature setting, seasonal effects and differences among scorching, hot, temperate, cold and freezing regions",
+          "url": "https://dwarffortresswiki.org/index.php/Climate"
+        },
+        {
+          "label": "Rain, snow exposure, ice danger and generated evil weather",
+          "url": "https://dwarffortresswiki.org/index.php/Weather"
+        }
       ]
     },
     {
@@ -3539,462 +3407,412 @@
       "category": "adventure-mode",
       "id": "survival",
       "title": "Adventure Survival",
-      "summary": "Travel survival depends on food, rest, routes and not picking every fight.",
+      "summary": "Before leaving a settlement, fill a waterskin, pack food and pick a place to sleep. Turn back while you can still reach shelter in daylight.",
       "stats": [
-        "Food",
-        "Travel",
-        "Inns",
-        "Water",
-        "Companions"
+        "Leave with a usable drink",
+        "Pack food for the return",
+        "Choose a crossing while rested",
+        "Let the daylight decide"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Travel survival depends on food, rest, routes and not picking every fight.</p>"
+          "h": "Leave with a usable drink",
+          "body": "<p>A human traveler can drink from a stream or a town well. At a well, interact with the bucket to lower and raise it, then use the filled bucket to refill the waterskin. Check the contents before moving on. In freezing country, a campfire can melt snow or frozen supplies.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Pack food for the return",
+          "body": "<p>Use the eating and drinking menu to see which supplies are usable. Set aside a return meal before committing to a detour. Butchering can supply meat from a suitable carcass, but relying on a hunt adds another task before dark. Goblins have different requirements and can go without food and drink.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Food",
-            "Travel",
-            "Inns",
-            "Water",
-            "Companions"
-          ]
+          "h": "Choose a crossing while rested",
+          "body": "<p>A novice swimmer can lose the ability to swim when stunned. If a route ends at a drop into water, look for a bridge or check upstream for a crossing. Regroup on the far bank before continuing.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Let the daylight decide",
+          "body": "<p>Suppose you reach a village late and the next lead is beyond a river. Reduced night vision makes an ambush harder to see. Ask a resident for permission to stay overnight and use the sleep option indoors. Drowsiness gets worse without sleep. Resume the search after resting rather than spending the night exposed to wildlife.</p>"
         }
       ],
       "related": [
         {
-          "label": "Food",
-          "href": "/adventure-mode"
+          "label": "Travel companions",
+          "href": "/adventure-mode/companions"
         },
         {
-          "label": "Travel",
-          "href": "/adventure-mode"
+          "label": "Finding your target",
+          "href": "/adventure-mode/quests-exploration"
         },
         {
-          "label": "Inns",
-          "href": "/adventure-mode"
+          "label": "Character skills",
+          "href": "/adventure-mode/character-creation"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Adventurer mode on PC, community references for 53.17. Menu names can vary by build. Human traveler unless specified. Examples are planning advice.",
+      "references": [
+        {
+          "label": "Drowsiness, night visibility, wildlife, drinking and goblin needs",
+          "url": "https://dwarffortresswiki.org/index.php/Adventure_mode"
+        },
+        {
+          "label": "Well bucket, campfire thawing and bridge crossings",
+          "url": "https://dwarffortresswiki.org/index.php/Adventurer_mode_gameplay"
+        },
+        {
+          "label": "Butchering and novice swimming limitations",
+          "url": "https://dwarffortresswiki.org/index.php/Adventurer_mode_character_creation"
+        },
+        {
+          "label": "Permission to sleep in a building",
+          "url": "https://dwarffortresswiki.org/index.php/Talking"
+        }
       ]
     },
     {
       "category": "adventure-mode",
       "id": "quests-exploration",
       "title": "Quests and Exploration",
-      "summary": "Ruins, tombs and towers are story engines with teeth.",
+      "summary": "Ask about local troubles, then ask where the person or site is. A rumor gives you a lead. A commander’s assignment also gives you someone to report back to.",
       "stats": [
-        "Ruins",
-        "Tombs",
-        "Towers",
-        "Rumors",
-        "Maps"
+        "Get a lead you can follow",
+        "Narrow the search twice",
+        "Choose help for the trip",
+        "Close a service assignment"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Ruins, tombs and towers are story engines with teeth.</p>"
+          "h": "Get a lead you can follow",
+          "body": "<p>In conversation, choose <strong>Inquire about any troubles</strong>. A local might mention an abduction or a nearby conflict. Bring up that incident and ask for directions. If the speaker refers you to someone else, follow the referral before leaving the settlement. Check what your character actually knows in the quest log. An outsider starts without the usual local information.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Narrow the search twice",
+          "body": "<p>Suppose you are looking for a named creature. Ask for its whereabouts to find the site and region. On arrival, ask a local the same question. They may point to a particular building. If the answer says the target is moving, checking every house in the last town may waste the remaining daylight. Get a more recent report before choosing your next stop.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Ruins",
-            "Tombs",
-            "Towers",
-            "Rumors",
-            "Maps"
-          ]
+          "h": "Choose help for the trip",
+          "body": "<p>If the lead involves a prisoner, mention the abduction to a warrior and ask for help with the rescue. After freeing the prisoner, bring up the journey together to ask about living family members. Reaching the prison and getting the rescued person home are separate milestones.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Close a service assignment",
+          "body": "<p>For a quest from your squad commander, return after completing the objective and give a report about your service. Check that the agreement disappears before asking for another. A commander can run out of assignments. Ask residents about fresh troubles if that happens.</p>"
         }
       ],
       "related": [
         {
-          "label": "Ruins",
-          "href": "/adventure-mode"
+          "label": "Travel supplies",
+          "href": "/adventure-mode/survival"
         },
         {
-          "label": "Tombs",
-          "href": "/adventure-mode"
-        },
-        {
-          "label": "Towers",
-          "href": "/adventure-mode"
+          "label": "Recruit a guide",
+          "href": "/adventure-mode/companions"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Adventurer mode on PC, community references for 53.17. Menu names can vary by build. Examples are planning advice.",
+      "references": [
+        {
+          "label": "Troubles, incident discussion and referrals",
+          "url": "https://dwarffortresswiki.org/index.php/Talking"
+        },
+        {
+          "label": "Quest log, whereabouts, moving targets, prisoner rescue and reporting to commanders",
+          "url": "https://dwarffortresswiki.org/index.php/Quest"
+        },
+        {
+          "label": "Outsider knowledge and daylight limitations",
+          "url": "https://dwarffortresswiki.org/index.php/Adventure_mode"
+        }
       ]
     },
     {
       "category": "adventure-mode",
       "id": "companions",
       "title": "Companion Systems",
-      "summary": "Companions add force, chaos and more bodies to keep alive.",
+      "summary": "Ask for a guide if you need directions to a destination. Ask someone to join an adventure if you want company after you reach it.",
       "stats": [
-        "Recruiting",
-        "Party management",
-        "Equipment",
-        "Orders",
-        "Risk"
+        "Who do you control?",
+        "Match the invitation to the job",
+        "Regroup at river crossings",
+        "End a travel agreement"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Companions add force, chaos and more bodies to keep alive.</p>"
+          "h": "Who do you control?",
+          "body": "<p>You can add another character during party creation and choose whose home the group starts from. A recruited traveler follows an agreement, while a hearthperson has sworn allegiance. Choose a starting party member when you want direct control over another character.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Match the invitation to the job",
+          "body": "<p>Use <strong>Ask listener to join you</strong> and choose a destination or an adventure. A guide’s job ends at the destination. If you are looking for help with an abduction, discuss the incident with a warrior instead. A rescue agreement ends once the prisoner has a home.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Recruiting",
-            "Party management",
-            "Equipment",
-            "Orders",
-            "Risk"
-          ]
+          "h": "Regroup at river crossings",
+          "body": "<p>Imagine you cross a bridge and a companion is missing on the far bank. Check the companion list for their direction and whether they are above or below you. Distant companions can drop off the list. Return to the crossing and wait in a sheltered spot before traveling on. If the party keeps separating, try the next bridge upstream and gather everyone before fast travel.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "End a travel agreement",
+          "body": "<p>Speak directly to a companion and bring up the journey together. Use the option to cancel the agreement when you want to part ways. If a guide already left on arrival, choose the adventure invitation when recruiting your next traveling partner.</p>"
         }
       ],
       "related": [
         {
-          "label": "Recruiting",
-          "href": "/adventure-mode"
+          "label": "Explore a rumor",
+          "href": "/adventure-mode/quests-exploration"
         },
         {
-          "label": "Party management",
-          "href": "/adventure-mode"
+          "label": "Form a starting party",
+          "href": "/adventure-mode/character-creation"
         },
         {
-          "label": "Equipment",
-          "href": "/adventure-mode"
+          "label": "River crossings",
+          "href": "/adventure-mode/survival"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Adventurer mode on PC, community references for 53.17. Menu names can vary by build. The gameplay reference retains older interface details. No key bindings assumed. Examples are planning advice.",
+      "references": [
+        {
+          "label": "Invitations and ending the journey",
+          "url": "https://dwarffortresswiki.org/index.php/Talking"
+        },
+        {
+          "label": "Adding party members and choosing a starting home",
+          "url": "https://dwarffortresswiki.org/index.php/Adventurer_mode_character_creation"
+        },
+        {
+          "label": "Controlled party, hearthpeople, guide agreements, distance and river crossings",
+          "url": "https://dwarffortresswiki.org/index.php/Adventurer_mode_gameplay"
+        },
+        {
+          "label": "Warrior assistance for a rescue",
+          "url": "https://dwarffortresswiki.org/index.php/Quest"
+        }
       ]
     },
     {
       "category": "mods",
       "id": "best-mods",
       "title": "Best Mods",
-      "summary": "The best mods improve readability, add variety or smooth fortress management without hiding the simulation.",
+      "summary": "For fortress construction, start with DFHack’s buildingplan when materials are missing, suspendmanager when jobs block each other, or Quickfort when you repeat a layout.",
       "stats": [
-        "Graphics packs",
-        "QoL mods",
-        "Overhauls",
-        "Compatibility",
-        "Workshop"
+        "Best for laying out rooms early",
+        "Best for construction that blocks access",
+        "Best for a repeated bedroom wing",
+        "When to use the Workshop instead"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>The best mods improve readability, add variety or smooth fortress management without hiding the simulation.</p>"
+          "h": "Best for laying out rooms early",
+          "body": "<p>Choose <strong>buildingplan</strong> if you want to place a row of beds before the carpenter finishes them. The plan waits for suitable items and assigns them as they become available. If a bed stays suspended, inspect its material and quality filters before ordering more furniture.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Best for construction that blocks access",
+          "body": "<p>Choose <strong>suspendmanager</strong> for a wall whose corner may become unreachable. When enabled, it can delay jobs that would block access to another construction and resume jobs after temporary problems clear. If buildingplan also runs, a plan can still wait after all its materials arrive. Check the construction sequence before forcing it to resume.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Graphics packs",
-            "QoL mods",
-            "Overhauls",
-            "Compatibility",
-            "Workshop"
-          ]
+          "h": "Best for a repeated bedroom wing",
+          "body": "<p>Use <strong>gui/blueprint</strong> to record an existing section and <strong>gui/quickfort</strong> to preview the result elsewhere. Check the highlighted area against the stairs before applying it. The blueprint can inherit buildingplan material filters. If the new wing stalls, inspect those filters before assuming the layout is faulty.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "When to use the Workshop instead",
+          "body": "<p>These are tools in the same DFHack release. If your goal is different artwork or a new creature, start with the corresponding Steam Workshop category. Check requirements and use a trial world before committing a save. For a management problem, try one tool against one stalled job first so you can tell what changed.</p>"
         }
       ],
       "related": [
         {
-          "label": "Graphics packs",
-          "href": "/mods"
+          "label": "Install DFHack",
+          "href": "/mods/dfhack-installation"
         },
         {
-          "label": "QoL mods",
-          "href": "/mods"
+          "label": "Workshop world mods",
+          "href": "/mods/steam-workshop-guide"
         },
         {
-          "label": "Overhauls",
-          "href": "/mods"
+          "label": "Compare graphics packs",
+          "href": "/mods/graphics-packs"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "PC Fortress mode. Recommendations based on the DFHack 53.18-r1 documentation for Dwarf Fortress 53.18. No performance testing or Workshop popularity ranking. Examples are planning advice.",
+      "references": [
+        {
+          "label": "DFHack 53.18-r1 compatibility and backup guidance",
+          "url": "https://github.com/DFHack/dfhack/releases/tag/53.18-r1"
+        },
+        {
+          "label": "Planned buildings, item filters and interaction with suspendmanager",
+          "url": "https://docs.dfhack.org/en/stable/docs/tools/buildingplan.html"
+        },
+        {
+          "label": "Construction access and temporary job interruptions",
+          "url": "https://docs.dfhack.org/en/stable/docs/tools/suspendmanager.html"
+        },
+        {
+          "label": "Recording a fortress section",
+          "url": "https://docs.dfhack.org/en/stable/docs/tools/gui/blueprint.html"
+        },
+        {
+          "label": "Blueprint preview, placement and material filter inheritance",
+          "url": "https://docs.dfhack.org/en/stable/docs/tools/gui/quickfort.html"
+        },
+        {
+          "label": "Steam graphics and creature categories",
+          "url": "https://steamcommunity.com/app/975370/workshop/"
+        },
+        {
+          "label": "World-specific mod selection",
+          "url": "https://dwarffortresswiki.org/index.php/Mod"
+        }
       ]
     },
     {
       "category": "mods",
       "id": "steam-workshop-guide",
       "title": "Steam Workshop Guide",
-      "summary": "Workshop modding is easiest when you treat load order and saves with respect.",
+      "summary": "Subscribe in Steam, wait for the download and select the mod when creating a new world. For an existing save, check which version that world already uses.",
       "stats": [
-        "Installing mods",
-        "Load order",
-        "Compatibility",
-        "Save safety",
-        "Updates"
+        "Before you subscribe",
+        "Set the order for a new world",
+        "Prove that the feature works",
+        "When a save stops loading"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Workshop modding is easiest when you treat load order and saves with respect.</p>"
+          "h": "Before you subscribe",
+          "body": "<p>Open the Dwarf Fortress Workshop and read the item description. Check the supported game version, required items, conflicts and any extra software. If the description calls for DFHack, check its release against your copy of the game. Record the item name and version alongside the world you intend to use.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Set the order for a new world",
+          "body": "<p>Open the Mods list on the world creation screen after the downloads finish. Select the items you need. Leave vanilla definitions first unless the author specifies otherwise. Suppose a furniture pack needs a library loaded first. Put the library ahead of the furniture pack. A declared conflict with another pack means the two cannot be used together even if you reverse their order.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Installing mods",
-            "Load order",
-            "Compatibility",
-            "Save safety",
-            "Updates"
-          ]
+          "h": "Prove that the feature works",
+          "body": "<p>Generate a small test world and check one promised feature, such as a changed creature graphic. Save and reload before starting a longer fort. Ordinary world mods become part of that world’s configuration. Unsubscribing in Steam is a poor way to try to remove a dependency from an existing world.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "When a save stops loading",
+          "body": "<p>If the game reports a missing mod, verify the subscription and download on this computer. Moving a save alone does not bring its mods. If the game offers a newer version, back up the save and check the author’s compatibility notes. Where the load prompt allows it, keep the previous version until you have tested the update. A displayed version name alone cannot establish compatibility.</p>"
         }
       ],
       "related": [
         {
-          "label": "Installing mods",
-          "href": "/mods"
+          "label": "Graphics troubleshooting",
+          "href": "/mods/graphics-packs"
         },
         {
-          "label": "Load order",
-          "href": "/mods"
+          "label": "Choose tools by task",
+          "href": "/mods/best-mods"
         },
         {
-          "label": "Compatibility",
-          "href": "/mods"
+          "label": "DFHack installation",
+          "href": "/mods/dfhack-installation"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Steam edition on PC. Standard world mods under the 53.17 community documentation. Additional tools may have their own instructions. Examples are planning advice.",
+      "references": [
+        {
+          "label": "Official Steam Workshop for Dwarf Fortress",
+          "url": "https://steamcommunity.com/app/975370/workshop/"
+        },
+        {
+          "label": "Downloads, world generation, installed copies, missing mods and load prompts",
+          "url": "https://dwarffortresswiki.org/index.php/Mod"
+        },
+        {
+          "label": "Required item IDs, relative order, conflicts and numeric compatibility",
+          "url": "https://dwarffortresswiki.org/index.php/Mod_info_token"
+        },
+        {
+          "label": "Bay 12 on world-specific mods and saves",
+          "url": "https://www.bay12games.com/dwarves/"
+        },
+        {
+          "label": "DFHack project release and matching game version",
+          "url": "https://github.com/DFHack/dfhack/releases/tag/53.18-r1"
+        }
       ]
     },
     {
       "category": "mods",
       "id": "graphics-packs",
       "title": "Graphics Packs",
-      "summary": "Graphics packs change how you read the fortress, not just how it looks.",
+      "summary": "Choose a pack by the detail you struggle to read. A creature reskin can help distinguish animals, while a character tileset changes the symbols used for text display.",
       "stats": [
-        "Tilesets",
-        "ASCII alternatives",
-        "Readability",
-        "Steam graphics",
-        "Classic"
+        "Pick one visual problem",
+        "Try one pack in a new world",
+        "Why are only some images different?",
+        "If you maintain the pack"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Graphics packs change how you read the fortress, not just how it looks.</p>"
+          "h": "Pick one visual problem",
+          "body": "<p>For the Steam edition, browse the graphics category and inspect images at the zoom you use. If livestock blend together, look for creature graphics. If letters or symbols are hard to read, check whether the package targets the character set. A character tileset maps 256 symbols. A premium creature graphic can show different images for an adult, a young animal and a corpse.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Try one pack in a new world",
+          "body": "<p>Check which edition the author supports. For a world mod, subscribe and let the download finish, then enable it during world creation. Load required art libraries before a pack that references them. Use a disposable world and inspect the same creature in several states before combining packs. Keep any required mods installed on each computer where you load the world.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Tilesets",
-            "ASCII alternatives",
-            "Readability",
-            "Steam graphics",
-            "Classic"
-          ]
+          "h": "Why are only some images different?",
+          "body": "<p>If adults changed but young animals did not, check whether the pack defines a separate child image. A more specific condition can override the default graphic. Check for another mod targeting the same creature by creating a comparison world with just the chosen pack and its requirements.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "If you maintain the pack",
+          "body": "<p>A tile page connects an image to the identifier used in a graphics file. For a sheet measuring 128 by 64 pixels with 32-pixel square tiles, expect four columns and two rows, or eight tile positions. Check the image path, dimensions and referenced tile page before redrawing a sprite. A pack using a previously loaded sheet may reuse its identifier.</p>"
         }
       ],
       "related": [
         {
-          "label": "Tilesets",
-          "href": "/mods"
+          "label": "Install a Workshop mod",
+          "href": "/mods/steam-workshop-guide"
         },
         {
-          "label": "ASCII alternatives",
-          "href": "/mods"
-        },
-        {
-          "label": "Readability",
-          "href": "/mods"
+          "label": "Choose a mod",
+          "href": "/mods/best-mods"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "PC, Steam graphics mods and character sets. Community documentation for 53.17. Examples are planning advice.",
+      "references": [
+        {
+          "label": "Premium tile pages, image sizes, load dependencies and creature conditions",
+          "url": "https://dwarffortresswiki.org/index.php/Graphics"
+        },
+        {
+          "label": "Character tileset format and symbol count",
+          "url": "https://dwarffortresswiki.org/index.php/Tileset"
+        },
+        {
+          "label": "Steam Workshop graphics category",
+          "url": "https://steamcommunity.com/app/975370/workshop/"
+        },
+        {
+          "label": "Subscription, world activation and per-computer installation",
+          "url": "https://dwarffortresswiki.org/index.php/Mod"
+        }
       ]
     },
     {
@@ -4264,77 +4082,60 @@
       "category": "guides",
       "id": "stop-tantrum-spirals",
       "title": "How to Stop Tantrum Spirals",
-      "summary": "Tantrum spirals are fortress-wide failures of stress, justice, death and bad timing.",
+      "summary": "Start with the dwarves hurt in the last fight and the makers of destroyed masterworks. Both can carry stress from one tantrum into the next incident.",
       "stats": [
-        "Stress sources",
-        "Burials",
-        "Mist generators",
-        "Taverns",
-        "Justice"
+        "Find the second person at risk",
+        "Reduce contact during the outburst",
+        "Remove the repeated cause",
+        "Judge recovery over time"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Tantrum spirals are fortress-wide failures of stress, justice, death and bad timing.</p>"
+          "h": "Find the second person at risk",
+          "body": "<p>A tantrum interrupts work and can lead to fights, thrown objects and damaged buildings. A personal injury or the loss of a masterwork can distress another dwarf. Read recent thoughts and longer-term stress descriptions for the people affected. The first dwarf to calm down may be only the start of the problem.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Reduce contact during the outburst",
+          "body": "<p>Keep passersby away from the active fight. Suspend nonessential jobs around the damaged area and let injured dwarves get care. If a dwarf has repeated angry breakdowns, plan a quiet room away from the busiest paths, with a bed, table, chair and access to supplies. Check those routes before moving work there.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Stress sources",
-            "Burials",
-            "Mist generators",
-            "Taverns",
-            "Justice"
-          ]
+          "h": "Remove the repeated cause",
+          "body": "<p>Suppose the injured hauler is also making daily trips past bodies left by a siege. Reroute routine deliveries inside, arrange a separate cleanup and check the hauler’s next thoughts. If several workers instead report sleeping or dining problems, check personal bedrooms and actual seating before adding more decorations.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Judge recovery over time",
+          "body": "<p>A tantrum is a temporary breakdown. Long-term stress can persist after work resumes. Recheck the same dwarves after normal jobs restart and look for repeated complaints or worsening stress descriptions. No fixed recovery time or guaranteed cure follows from a room upgrade.</p>"
         }
       ],
       "related": [
         {
-          "label": "Stress sources",
-          "href": "/guides"
+          "label": "Treat injuries",
+          "href": "/fortress/hospitals"
         },
         {
-          "label": "Burials",
-          "href": "/guides"
+          "label": "Improve private rooms",
+          "href": "/fortress/bedrooms-happiness"
         },
         {
-          "label": "Mist generators",
-          "href": "/guides"
+          "label": "Cold and rain",
+          "href": "/world/weather-climate"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Fortress mode on PC. The 53.17 wiki flags gaps in tantrum mechanics and carries older stress notes. This is a triage plan. Examples are planning advice.",
+      "references": [
+        {
+          "label": "Mental breakdowns, fights, damaged masterworks, stress prevention and uncertainty about timing",
+          "url": "https://dwarffortresswiki.org/index.php/Tantrum_spiral"
+        },
+        {
+          "label": "Short-term mood and longer-term warning descriptions",
+          "url": "https://dwarffortresswiki.org/index.php/Stress"
+        }
       ]
     },
     {
@@ -5140,308 +4941,264 @@
       "category": "blueprints",
       "id": "starter-fortress",
       "title": "Starter Fortress Blueprint",
-      "summary": "A starter fortress should be compact, readable and easy to seal.",
+      "summary": "Start with a central stair and two short branches. Put beds on the quiet side and a carpenter, still and supplies on the working side.",
       "stats": [
-        "Central staircase",
-        "Dormitory",
-        "Stockpiles",
-        "Workshops",
-        "Farm plot"
+        "Mark the junction before digging",
+        "Furnish the first seven rooms",
+        "Test the working side",
+        "Extend the right branch"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>A starter fortress should be compact, readable and easy to seal.</p>"
+          "h": "Mark the junction before digging",
+          "body": "<p>Pick a dry level with an existing safe stair. This sketch uses compass directions, with room sizes chosen separately.</p><ul><li><strong>North.</strong> Leave room for the protected route to the entrance.</li><li><strong>West.</strong> Dig a corridor with individual bedroom alcoves on the sides.</li><li><strong>East.</strong> Put logs next to the carpenter and leave space nearby for the still, plants and empty barrels.</li><li><strong>South.</strong> Reserve a dining area and a route for later expansion.</li></ul>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Furnish the first seven rooms",
+          "body": "<p>For seven adults who each need a bedroom, seven three-tile interiors occupy 21 floor tiles before walls and halls. Make wooden beds at the carpenter, install one in each room and designate the bedroom zones. Leave the other tiles available for cabinets and chests. Place tables and chairs in the dining space.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Central staircase",
-            "Dormitory",
-            "Stockpiles",
-            "Workshops",
-            "Farm plot"
-          ]
+          "h": "Test the working side",
+          "body": "<p>Have the carpenter make a wooden barrel. Reserve an empty one for brewing and bring a stack of three brewable plants to the still. One successful job makes 15 drinks at five per plant. Check the barrel and the plant supply before adding a second still. This tests the production route without predicting how long the drinks will last.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Extend the right branch",
+          "body": "<p>If a new resident needs a private room, extend the west corridor by one alcove. Eight interiors use 24 tiles in this plan. If the carpenter keeps waiting for wood, inspect the east stockpile and deliveries instead. A bigger room on the west side cannot fix a missing input.</p>"
         }
       ],
       "related": [
         {
-          "label": "Central staircase",
-          "href": "/blueprints"
+          "label": "Private rooms",
+          "href": "/fortress/bedrooms-happiness"
         },
         {
-          "label": "Dormitory",
-          "href": "/blueprints"
+          "label": "Expand production",
+          "href": "/blueprints/industry-layouts"
         },
         {
-          "label": "Stockpiles",
-          "href": "/blueprints"
+          "label": "First winter",
+          "href": "/guides/survive-first-winter"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Fortress mode on PC. Community documentation for 53.17. Examples are planning advice.",
+      "references": [
+        {
+          "label": "Installed beds, ownership, bedroom zones and three-tile rooms",
+          "url": "https://dwarffortresswiki.org/index.php/Bedroom"
+        },
+        {
+          "label": "Wooden beds, tables, chairs and barrels",
+          "url": "https://dwarffortresswiki.org/index.php/Carpenter%27s_workshop"
+        },
+        {
+          "label": "Local workshop supplies and hauling",
+          "url": "https://dwarffortresswiki.org/index.php/Stockpile"
+        },
+        {
+          "label": "Barrel requirement, plant stack and brewing yield",
+          "url": "https://dwarffortresswiki.org/index.php/Still"
+        }
       ]
     },
     {
       "category": "blueprints",
       "id": "industry-layouts",
       "title": "Industry Layouts",
-      "summary": "Industry layouts save hauling time by grouping inputs, workshops and outputs.",
+      "summary": "Put a small receiving pile beside each busy workshop. Start with open access and link a workshop directly only when you can supply every ingredient it needs.",
       "stats": [
-        "Food wing",
-        "Metal wing",
-        "Textile wing",
-        "Refuse",
-        "Trade depot"
+        "Wood yard with two destinations",
+        "A brewery beside the harvest route",
+        "Why a stocked smelter still stops",
+        "Trace one item before adding workshops"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Industry layouts save hauling time by grouping inputs, workshops and outputs.</p>"
+          "h": "Wood yard with two destinations",
+          "body": "<p>Lay out a main wood pile beside the carpenter and a smaller one beside the wood furnace. Have the main pile take logs from collection points near the trees. Let the furnace pile take from the main one.</p><p>Suppose six logs arrive and you want four available for furniture. Two charcoal jobs consume two logs, leaving four if nothing else uses them. The pile links move wood. They cannot enforce that production budget, so check other queued orders.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "A brewery beside the harvest route",
+          "body": "<p>Put a small plant pile without barrels beside the plots. Place a larger plant pile beside the still and set that pile to take only from the field pile. This gives harvesters a nearby destination and leaves the longer transfer to haulers. Keep empty barrels or large pots available to the brewer. Try one stack of two brewable plants. Expect ten drinks from that job.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Food wing",
-            "Metal wing",
-            "Textile wing",
-            "Refuse",
-            "Trade depot"
-          ]
+          "h": "Why a stocked smelter still stops",
+          "body": "<p>A conventional smelter linked only to an ore pile cannot draw fuel from a general store. Add a stockpile that supplies fuel or remove the restriction. If ore smelting works but melting still fails, check whether the items designated for melting are also available through the allowed inputs.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Trace one item before adding workshops",
+          "body": "<p>Follow a log, plant or ore from the collection point to its destination. If it arrives but production stops, inspect the remaining inputs. If products accumulate inside the workshop, check the output links too. An output excluded by every linked receiving pile can remain in the workshop.</p>"
         }
       ],
       "related": [
         {
-          "label": "Food wing",
-          "href": "/blueprints"
+          "label": "First fort floor plan",
+          "href": "/blueprints/starter-fortress"
         },
         {
-          "label": "Metal wing",
-          "href": "/blueprints"
+          "label": "Brew a test batch",
+          "href": "/industry/brewing"
         },
         {
-          "label": "Textile wing",
-          "href": "/blueprints"
+          "label": "Steel inputs",
+          "href": "/industry/steel-production"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Fortress mode on PC. Community documentation for 53.17. Examples are planning advice.",
+      "references": [
+        {
+          "label": "Workshop input limits, output filters, field and wood transfers, smelter fuel and melting",
+          "url": "https://dwarffortresswiki.org/index.php/Stockpile"
+        },
+        {
+          "label": "One log per charcoal job",
+          "url": "https://dwarffortresswiki.org/index.php/Wood_furnace"
+        },
+        {
+          "label": "Plant stacks, empty containers and five drinks per plant",
+          "url": "https://dwarffortresswiki.org/index.php/Still"
+        }
       ]
     },
     {
       "category": "blueprints",
       "id": "defense-layouts",
       "title": "Defense Layouts",
-      "summary": "Defense layouts turn enemy movement into a solved problem.",
+      "summary": "For a dry entrance, put a raising bridge across a roofed passage. Add a second independently controlled gate if workers need a place to retreat between closures.",
       "stats": [
-        "Drawbridge",
-        "Trap corridor",
-        "Fortifications",
-        "Barracks",
-        "Burrows"
+        "One gate across the passage",
+        "Two gates with a waiting area",
+        "Count the parts",
+        "Test with both decks empty"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Defense layouts turn enemy movement into a solved problem.</p>"
+          "h": "One gate across the passage",
+          "body": "<p>Imagine a straight, three-tile-wide passage running south from the surface. Reserve a deck three tiles across and two deep, with a solid anchor on the south edge. Choose that edge as the raising side so the wall closes the whole passage. Retraction would leave the underlying floor exposed. Keep a ceiling directly above the passage because the raised wall is only one level high.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "Two gates with a waiting area",
+          "body": "<p>From north to south, place the outer bridge, a clear waiting bay, the inner bridge and the occupied hall. Keep both controls in the hall. Place the waiting bay entirely outside both deck footprints. After the last worker enters the bay and clears the outer deck, close the outer gate. Check its position before opening the inner one.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Drawbridge",
-            "Trap corridor",
-            "Fortifications",
-            "Barracks",
-            "Burrows"
-          ]
+          "h": "Count the parts",
+          "body": "<p>Each six-tile bridge takes two building materials under the bridge formula. Divide six by four, round down to one and add one. Two decks take four materials. For independent controls, each lever takes one mechanism and each connection takes two more. Set aside six mechanisms for both controls. Walls, ceiling and approach are extra.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Test with both decks empty",
+          "body": "<p>Have a mechanic link each lever to its own bridge. Test the outer lever alone, then the inner one. Check both opening and closing before allowing traffic. Moving bridges can throw or crush occupants. A sufficiently large creature can prevent movement. During a siege, check the flanks as well, since invaders can dig or build around an entrance.</p>"
         }
       ],
       "related": [
         {
-          "label": "Drawbridge",
-          "href": "/blueprints"
+          "label": "Test your siege response",
+          "href": "/military/sieges"
         },
         {
-          "label": "Trap corridor",
-          "href": "/blueprints"
+          "label": "Trade wagon space",
+          "href": "/industry/trade-depot"
         },
         {
-          "label": "Fortifications",
-          "href": "/blueprints"
+          "label": "Creature exceptions",
+          "href": "/creatures/titans"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Fortress mode on PC. Community documentation for 53.17. Examples are planning advice.",
+      "references": [
+        {
+          "label": "Anchor edge, wall height, material formula, occupancy and movement hazards",
+          "url": "https://dwarffortresswiki.org/index.php/Bridge"
+        },
+        {
+          "label": "One mechanism per lever, two per link and mechanic labor",
+          "url": "https://dwarffortresswiki.org/index.php/Lever"
+        },
+        {
+          "label": "Bay 12 Siege Update, November 3, 2025",
+          "url": "https://www.bay12games.com/dwarves/"
+        }
       ]
     },
     {
       "category": "blueprints",
       "id": "megaproject-examples",
       "title": "Megaproject Examples",
-      "summary": "Megaprojects are fortress identity rendered in engineering risk.",
+      "summary": "Pick a megaproject you can stop halfway and still use. Try a residential district for a growing population, a brewery for a production challenge or a gallery of bridges.",
       "stats": [
-        "Magma moat",
-        "Grand hall",
-        "Mist generator",
-        "Minecart network",
-        "Surface citadel"
+        "A district of 96 bedrooms",
+        "A brewery with four production halls",
+        "A processional gallery of twelve spans",
+        "Choose a stopping point"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Megaprojects are fortress identity rendered in engineering risk.</p>"
+          "h": "A district of 96 bedrooms",
+          "body": "<p>Build one wing of twelve private bedrooms. Give each a three-tile interior with a bed, cabinet and chest. Designate a separate bedroom zone for each. Check ownership and the walk to the main stair before repeating the wing. Eight wings give 96 rooms and 288 interior tiles, excluding walls and corridors. Married couples can share a room, so count actual households before building the last wing.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Dwarf Fortress turns small logistical decisions into large fortress outcomes. This topic matters because it affects survival, hauling, morale, defense or long-term production stability.</p>"
+          "h": "A brewery with four production halls",
+          "body": "<p>Reserve one still per hall and stage brewable plants and empty containers beside each. Try one job in the first hall with a stack of three plants and a suitable empty barrel. At five drinks per plant that makes 15 drinks. Four identical successful jobs give 60 drinks. That figure measures one batch across the halls. Watch whether haulers can replenish all four before expanding further.</p>"
         },
         {
-          "h": "Requirements",
-          "list": [
-            "Magma moat",
-            "Grand hall",
-            "Mist generator",
-            "Minecart network",
-            "Surface citadel"
-          ]
+          "h": "A processional gallery of twelve spans",
+          "body": "<p>Plan twelve separate three-by-eight bridges on solid landings, with walkable approaches. Leave the decks static if you only need a walkway. Each deck covers 24 tiles and takes seven building materials under the bridge formula. Twelve decks total 288 deck tiles and 84 materials. This excludes the landings. Finish and walk the first span before laying out the rest.</p>"
         },
         {
-          "h": "Step-by-Step Guide",
-          "body": "<p>Start with the smallest working version, confirm dwarves can reach every required input, then expand with work orders and stockpiles. Keep dangerous systems isolated until you understand how they fail.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building too far from inputs",
-            "Ignoring hauling time",
-            "Forgetting stockpile permissions",
-            "Expanding before the basic loop works",
-            "Leaving danger paths unsealed"
-          ]
-        },
-        {
-          "h": "Optimization Tips",
-          "body": "<p>Use compact workshop clusters, clear stair access, manager work orders and dedicated stockpiles. The goal is not elegance for its own sake; it is fewer dwarves hauling the wrong stone across half the mountain.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you build the simplest version first.",
-            "Does it work in Steam and Classic? The system usually does, though interface steps can differ.",
-            "What should I read next? Follow the related guide links below."
-          ]
+          "h": "Choose a stopping point",
+          "body": "<p>A bedroom wing is useful once occupied, a brewing hall once its inputs circulate and a bridge once the far landing connects. If the next section would consume materials needed by the occupied fort, leave that section on the drawing board.</p>"
         }
       ],
       "related": [
         {
-          "label": "Magma moat",
-          "href": "/blueprints"
+          "label": "Bedroom furnishing",
+          "href": "/fortress/bedrooms-happiness"
         },
         {
-          "label": "Grand hall",
-          "href": "/blueprints"
+          "label": "Workshop routing",
+          "href": "/blueprints/industry-layouts"
         },
         {
-          "label": "Mist generator",
-          "href": "/blueprints"
+          "label": "Gate controls",
+          "href": "/blueprints/defense-layouts"
         }
       ],
       "sources": [
         "communityWiki",
         "bay12"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Fortress mode on PC. Community documentation for 53.17. Examples are planning advice.",
+      "references": [
+        {
+          "label": "Bedroom zones, shared rooms and three-tile furnishings",
+          "url": "https://dwarffortresswiki.org/index.php/Bedroom"
+        },
+        {
+          "label": "One plant stack, empty container and five drinks per unit",
+          "url": "https://dwarffortresswiki.org/index.php/Still"
+        },
+        {
+          "label": "Staging supplies at a workshop",
+          "url": "https://dwarffortresswiki.org/index.php/Stockpile"
+        },
+        {
+          "label": "Static decks, supports and material formula",
+          "url": "https://dwarffortresswiki.org/index.php/Bridge"
+        }
       ]
     },
     {
