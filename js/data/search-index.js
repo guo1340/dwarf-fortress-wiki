@@ -92,13 +92,13 @@
       "title": "Beginner Fortress Layouts",
       "sub": "Beginner Guide",
       "href": "/beginner-guide/beginner-layouts",
-      "tags": "A clear starter layout prevents hauling chaos and makes later expansion less painful. Compact layout Mountain fortress Surface fortress Stockpile flow Starter blueprints"
+      "tags": "Start with a clear route between the entrance, food and beds. Use a straight hall in a narrow hillside or a central junction where you have room to expand in several directions. A straight hillside hall A junction below a surface stair Size the first dining room Walk the plan before copying it A straight hillside hall A junction below a surface stair Size the first dining room Walk the plan before copying it"
     },
     {
       "title": "Steam vs Classic Version",
       "sub": "Beginner Guide",
       "href": "/beginner-guide/steam-vs-classic",
-      "tags": "Steam and Classic share the simulation, but interface and setup expectations differ. Premium graphics Classic ASCII Controls Mod support Learning curve"
+      "tags": "Choose Classic for a free start with text symbols. Choose Steam if pixel art, music and Workshop subscriptions make the game easier for you to read and manage. What changes on the map? Try one room in Classic When Steam saves setup time Which instructions should you follow? What changes on the map? Try one room in Classic When Steam saves setup time Which instructions should you follow?"
     },
     {
       "title": "Fortress Design",
@@ -140,13 +140,13 @@
       "title": "Justice System",
       "sub": "Fortress",
       "href": "/fortress/justice-system",
-      "tags": "Justice can stabilize a fortress or turn mandates into an internal disaster. Sheriff Captain of the guard Prisons Hammerer Crime mechanics"
+      "tags": "Read the witnesses in Open cases before choosing a suspect. Then check dungeon capacity, because an available guard and an available cell are separate requirements. Find the responsible officer Follow a witness report Check the sentence and the dungeon A restraint exists but the count is low Find the responsible officer Follow a witness report Check the sentence and the dungeon A restraint exists but the count is low"
     },
     {
       "title": "Nobility",
       "sub": "Fortress",
       "href": "/fortress/nobility",
-      "tags": "Nobles bring value, mandates and increasingly specific architectural headaches. Baron Count Duke Monarch Demands"
+      "tags": "Open Nobles and administrators before building a suite. Check the officeholder’s required rooms and furniture, then read any active mandates separately. Who needs a room? Plan for the next title Can you buy what the noble wants? When the monarch can arrive Who needs a room? Plan for the next title Can you buy what the noble wants? When the monarch can arrive"
     },
     {
       "title": "Farming Guide",
@@ -182,7 +182,7 @@
       "title": "Stoneworking",
       "sub": "Industry",
       "href": "/industry/stoneworking",
-      "tags": "Stone is furniture, blocks, mechanisms, traps and fortress identity. Blocks Furniture Mechanisms Work orders Stockpiles"
+      "tags": "Set aside whole boulders for furniture before cutting blocks. A stoneworker can turn one rock into four blocks, but those blocks cannot become your next table. Choose the workshop by the order Split a pile of five rocks Budget for the gate controls When a carver walks across the map Choose the workshop by the order Split a pile of five rocks Budget for the gate controls When a carver walks across the map"
     },
     {
       "title": "Cloth Industry from Pig Tails",
@@ -194,7 +194,7 @@
       "title": "Leather Industry",
       "sub": "Industry",
       "href": "/industry/leather-industry",
-      "tags": "Leather is armor, bags, waterskins and the useful end of animal processing. Tanneries Hunting Butchering Leather armor Bags"
+      "tags": "Get fresh skin to a tanner first. Once it becomes leather, choose a leather works for gear or a craftsdwarf’s workshop for small trade goods. Find a usable hide If the hide is still waiting Reserve leather for the right jobs Decide whether armor is worth it Find a usable hide If the hide is still waiting Reserve leather for the right jobs Decide whether armor is worth it"
     },
     {
       "title": "Glass Industry and Sand Collection",
@@ -206,7 +206,7 @@
       "title": "Soap Industry",
       "sub": "Industry",
       "href": "/industry/soap-industry",
-      "tags": "Soap is the small industry that makes healthcare much less tragic. Lye Ashery Fat rendering Soap maker Hospital use"
+      "tags": "Soap needs lye and either tallow or plant oil. If your hospital is short, count the liquid in storage and check whether the kitchen is using the tallow for meals. Build the lye side first Choose a fat source Work out what is missing Count soap instead of every bar Build the lye side first Choose a fat source Work out what is missing Count soap instead of every bar"
     },
     {
       "title": "Trade Depot",
@@ -266,7 +266,7 @@
       "title": "Megaproject Defenses",
       "sub": "Military",
       "href": "/military/megaproject-defenses",
-      "tags": "Lava moats and atom smashers are engineering answers to military questions. Lava moats Atom smashers Minecart weapons Floodgates Failure modes"
+      "tags": "Plan the retreat before choosing a moat, crushing bridge or minecart lane. Walk through what your squad will do if the main defense fails with enemies already inside it. What if nobody enters the moat? Can you shut off the flow? When an atom smasher loses A cart lane needs a recovery plan What if nobody enters the moat? Can you shut off the flow? When an atom smasher loses A cart lane needs a recovery plan"
     },
     {
       "title": "Civilized Races",
@@ -308,7 +308,7 @@
       "title": "Dragons",
       "sub": "Creatures",
       "href": "/creatures/dragons",
-      "tags": "Dragons are rare, legendary and very capable of turning plans into smoke. Fire mechanics Defense Military prep Cages Risk"
+      "tags": "Move dwarves and livestock off the dragon’s approach. A dragon walks on the ground, but its fire can reach a ledge above the target and set nearby grass alight. Look beyond the target tile Choose where to meet it Keep the trap corridor empty Should you train a captured dragon? Look beyond the target tile Choose where to meet it Keep the trap corridor empty Should you train a captured dragon?"
     },
     {
       "title": "World Generation",
@@ -452,7 +452,7 @@
       "title": "FPS Optimization Guide",
       "sub": "Guides",
       "href": "/guides/fps-optimization",
-      "tags": "Performance collapses when pathing, creatures, items and temperature get out of hand. Population Pathfinding Items Temperature Caverns"
+      "tags": "Turn on the FPS display before changing the fortress. The first number measures simulation speed. The number in parentheses measures how often the screen redraws. Read the two counters Test one change on a copy Trace recurring slowdowns For the next embark Read the two counters Test one change on a copy Trace recurring slowdowns For the next embark"
     },
     {
       "title": "Ultimate Food Guide",
@@ -464,13 +464,13 @@
       "title": "Water Engineering Guide",
       "sub": "Guides",
       "href": "/guides/water-engineering",
-      "tags": "Water is life, drowning, wells, power and disaster with one tile of difference. Channels Floodgates Pressure Wells Drainage"
+      "tags": "For an indoor well, trace the bucket’s path down and the highest possible water path back up. Then give the reservoir separate controls for filling and draining. Start at the bucket Trace the return path Budget seven mechanisms If the water keeps rising Start at the bucket Trace the return path Budget seven mechanisms If the water keeps rising"
     },
     {
       "title": "Lava Engineering Guide",
       "sub": "Guides",
       "href": "/guides/lava-engineering",
-      "tags": "Lava solves fuel and creates new ways to regret geometry. Magma forges Pumps Channels Safety Moats"
+      "tags": "Choose the magma forge site before ordering a pump stack. A workshop over a steady pool can save you an entire lift, provided the smith has a floor to stand on. Built but unable to take orders? If jobs disappear during a refill Can a channel reach the site? Price a four-level lift Built but unable to take orders? If jobs disappear during a refill Can a channel reach the site? Price a four-level lift"
     },
     {
       "title": "Forgotten Beasts and Cavern Defense",
