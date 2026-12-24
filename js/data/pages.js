@@ -4149,78 +4149,51 @@
       "category": "guides",
       "id": "survive-first-winter",
       "title": "How to Survive First Winter",
-      "summary": "First winter is a logistics test: enough alcohol, preserved food, warm clothing plans, fuel decisions, secure storage and a fortress that can keep working while the map gets less forgiving.",
+      "summary": "Before the first freeze, test a brewing job, protect food from spoilage and check where carers can fetch water if the surface pools turn to ice.",
       "stats": [
-        "Food reserve",
-        "Alcohol reserve",
-        "Seeds and farming",
-        "Fuel and wood",
-        "Winter checklist"
+        "Accessible food stockpile",
+        "Still and brewable plants",
+        "Empty barrels or watertight pots",
+        "Water for patients"
       ],
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>The first winter exposes every lazy assumption from spring and summer. If food comes from outdoor gathering, the still depends on one forgotten plant stockpile, or dwarves are sleeping in a hallway, winter makes the weakness visible.</p>"
+          "h": "What happens if the pond freezes tonight?",
+          "body": "<p>On a cold embark, trace the walk from the beds of injured dwarves to a water source. If the only stop is a surface pond, prepare a sheltered underground water supply before the freeze. Healthy dwarves can drink alcohol, but patients who need someone to bring them water still need water.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Surviving winter proves the fortress can run on stored resources. That same skill matters later during sieges, cavern lockdowns and unlucky production gaps.</p>"
+          "h": "Run a brewing test in autumn",
+          "body": "<p>At the still, choose Brew Drink from Plant. Check that a brewer can reach both the plants and an empty barrel or watertight pot. Brewing plump helmets produces wine and returns spawn for planting. Set aside a stack to brew before committing the rest of the harvest to meals.</p>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>Before autumn ends, check drink, meals, brewable plants, seeds, barrels or pots, fuel, wood, beds and entrance security. If any are weak, stop decorative work and fix the survival loop.</p>"
+          "h": "How many vessels will you need?",
+          "body": "<p>Suppose you have two separate stacks of plump helmets, one of four and one of two. At five drinks per mushroom, the batches yield 20 and 10 drinks. Both jobs together produce 30 drinks, but the first batch occupies its container. Set aside a second empty vessel for the other stack. This example counts output only. It gives no guarantee of a winter’s supply.</p>"
         },
         {
-          "h": "Strengths",
-          "body": "<p>A winter checklist makes the season predictable. It forces good stockpile habits and prepares the same reserves needed for later emergencies.</p>"
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>Warm biomes may barely punish you, while cold or low-resource embarks need stricter planning. Exact reserves depend on population and migration waves.</p>"
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>Experienced players usually treat alcohol as the real winter resource. Food matters, but a dry fortress becomes slow and unhappy. The common advice is to overproduce drink, protect seeds and make brewing boring.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Cooking away seed stock.",
-            "Forgetting empty barrels or pots for brewing.",
-            "Relying on outdoor gathering after weather changes.",
-            "Taking a huge migrant wave without scaling bedrooms and drink.",
-            "Starting steel or magma projects before food and drink are stable."
-          ]
-        },
-        {
-          "h": "Recommendations",
-          "body": "<p>Aim for a buffer, not an exact minimum: plenty of drinks, prepared meals, spare seeds and an active still. Use manager work orders when available and forbid kitchens from consuming plants you need for seeds or brewing.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "body": "<p>Useful next reads: <a href=\"/industry/brewing\">Brewing</a>, <a href=\"/industry/farming\">Farming</a>, <a href=\"/industry/cooking\">Cooking</a>, <a href=\"/guides/why-fortresses-fail\">Why Fortresses Fail</a> and <a href=\"/beginner-guide/first-fortress-tutorial\">First Fortress Tutorial</a>.</p>"
+          "h": "Check the store and the route home",
+          "body": "<p>Look for prepared meals waiting at the kitchen. Move them into a food stockpile before they spoil. At the first thaw, check whether a route between the fort and a gathering area crosses a frozen pool. Mark the ice as restricted traffic and favour a path around the bank. A dwarf on the ice can fall in when it melts.</p>"
         }
       ],
       "related": [
         {
-          "label": "Brewing",
-          "href": "/industry/brewing"
+          "href": "/industry/brewing",
+          "label": "Troubleshoot the still"
         },
         {
-          "label": "Farming",
-          "href": "/industry/farming"
+          "href": "/industry/farming",
+          "label": "Plan the next planting"
         },
         {
-          "label": "Cooking",
-          "href": "/industry/cooking"
+          "href": "/industry/cooking",
+          "label": "Manage kitchen inputs"
         },
         {
-          "label": "Why Fortresses Fail",
-          "href": "/guides/why-fortresses-fail"
+          "href": "/guides/why-fortresses-fail",
+          "label": "Trace a stalled supply chain"
         },
         {
-          "label": "First Fortress Tutorial",
-          "href": "/beginner-guide/first-fortress-tutorial"
+          "href": "/beginner-guide/first-fortress-tutorial",
+          "label": "Set up the first fortress"
         }
       ],
       "sources": [
@@ -4228,6 +4201,26 @@
         "bay12",
         "reddit",
         "steamDiscussions"
+      ],
+      "lastUpdated": "2026-12-24",
+      "scope": "Unmodded Fortress mode on PC. For sites where surface water can freeze. The two stacks are an example.",
+      "references": [
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Ice",
+          "label": "Ice and the risks of a freezing or thawing pool"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Brewing",
+          "label": "Brewer, plant yield, seeds, containers and workshop links"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/Losing",
+          "label": "Losing a fortress through thirst, starvation or cavern breaches"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Miasma",
+          "label": "Miasma, spoiled food and reasons a workshop cannot use an item"
+        }
       ]
     },
     {
@@ -5213,79 +5206,55 @@
       "category": "guides",
       "id": "why-fortresses-fail",
       "title": "Why Fortresses Fail",
-      "summary": "Most Dwarf Fortress disasters are slow chains of drink shortages, bad layouts, ignored moods, untrained soldiers, open caverns and overconfident expansion.",
+      "summary": "Pause at a repeated cancellation or a breach. Follow a single job or entry route to find what failed, then test one change before resuming expansion.",
       "stats": [
-        "Drink and food chains",
-        "Stress and moods",
-        "Military readiness",
-        "Population control",
-        "Cavern and siege safety"
+        "Recent cancellations",
+        "Workshop inputs",
+        "Storage and refuse routes",
+        "Cavern access"
       ],
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>A fortress usually fails before the final disaster looks dramatic. The visible cause might be a goblin siege, a forgotten beast, a winter food crash, a vampire mayor, or a tantrum spiral. The deeper cause is usually that the fort had no margin. Dwarf Fortress punishes systems that only work while everything is calm.</p><p>The veteran habit is to read every loss as a chain. A brewer stops because empty barrels are missing. Dwarves drink water, work slows down, bad thoughts stack, hauling falls behind, a migrant wave doubles the mouths to feed, and the first siege arrives while the militia is still imaginary. That looks like a military failure, but it began as logistics.</p>"
+          "h": "“Needs unrotten” keeps appearing",
+          "body": "<p>Pick the workshop named in the cancellation. An ingredient can be fresh and still unavailable because it is forbidden, marked for dumping, in use on another job or beyond reach. Follow one candidate item to the workshop. Correct the first restriction you find, then queue a single job and check for finished output.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Understanding collapse chains is the fastest way to improve. New players often ask, “What killed my fortress?” Experienced overseers ask, “Which backup system did I forget?” That question changes how you build. You stop chasing one perfect layout and start making boring systems that keep working under stress.</p><p>Use this guide with <a href=\"/beginner-guide/first-fortress-tutorial\">First Fortress Tutorial</a>, <a href=\"/guides/survive-first-winter\">Survive First Winter</a>, and <a href=\"/guides/stop-tantrum-spirals\">Stop Tantrum Spirals</a>.</p>"
+          "h": "The still has plants but makes no drinks",
+          "body": "<p>Imagine linking the still to a pile of plump helmets while all the empty barrels sit in a separate store. If the still takes inputs only from the plant pile, brewing can stall. Link the barrel supply too, or remove the input restriction. Watch for a completed batch before ordering more crops.</p>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>Do a seasonal failure audit. Check drink, prepared meals, brewable plants, seeds, corpse handling, refuse routes, hospital soap, squad training, entrance security and cavern seals. If two of those are weak at once, stop expanding and stabilize.</p><p>After a disaster, identify the first weak link rather than the last event. If goblins killed civilians, ask why civilians could path there. If dwarves tantrumed, ask which bad thoughts became routine. If industry stopped, ask where hauling distance or stockpile rules broke the loop.</p>"
+          "h": "A purple cloud keeps returning",
+          "body": "<p>Inspect the underground work area for spoiled meals, corpses and body parts. A barrel of meat left in a corridor can still rot. Check for an available food stockpile and follow the route from the kitchen. If fresh meals reach storage but the smell returns, check for remains nearby. A dwarf’s stress can persist as memories resurface. Look for recurring causes in their <a href=\"/fortress/bedrooms-happiness\">thoughts</a>.</p>"
         },
         {
-          "h": "Strengths",
-          "body": "<p>This approach teaches diagnosis instead of rote build orders. It works across Steam and Classic because the exact interface changes more often than the failure patterns. It also turns losing into useful information instead of pure frustration.</p>"
+          "h": "A cavern attack reached the workshops",
+          "body": "<p>Trace the creature’s path back to the opening. Which work areas are on that route? Choose a point you can close while leaving an internal path between the food stores and living quarters. Cage traps can catch ordinary wildlife, but they offer little protection against a Forgotten Beast. Before reopening the passage, decide where the squad can intercept an intruder.</p>"
         },
         {
-          "h": "Weaknesses",
-          "body": "<p>This advice is intentionally conservative. Challenge forts, evil biomes, high population caps and open cavern play can be fun, but they are poor teaching tools. Some disasters are also part of the charm; preventing every strange story would make the game less memorable.</p>"
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>Community advice is consistent on the fundamentals: keep alcohol flowing, keep the fort compact, train soldiers early, and never open caverns without a plan to close them again. Players debate exact layouts and weapon preferences, but few veterans recommend a dry, sprawling, undefended fort with open underground access.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Treating bedrooms, temples and taverns as decoration instead of stress control.",
-            "Accepting migration waves without scaling drink, beds and hauling.",
-            "Opening caverns without a sealable choke point.",
-            "Building a military only after enemies arrive.",
-            "Letting corpses, refuse and miasma sit on common traffic paths.",
-            "Assuming a correct workshop chain works if inputs are half a map away."
-          ]
-        },
-        {
-          "h": "Recommendations",
-          "body": "<p>For a stable learning fort, stay boring: short hallways, one main stair, compact workshops, a protected farm and still, a refuse path away from dining areas, and a bridge-controlled entrance. Keep population around a level you can actually house and feed, then raise it only when the fort is stable.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "body": "<p>Next reads: <a href=\"/beginner-guide/common-beginner-mistakes\">Common Beginner Mistakes</a>, <a href=\"/fortress/bedrooms-happiness\">Bedrooms and Happiness</a>, <a href=\"/military/squad-setup\">Squad Setup</a>, <a href=\"/world/caverns\">Caverns</a>, and <a href=\"/guides/fps-optimization\">FPS Optimization</a>.</p>"
+          "h": "Replay the failure",
+          "body": "<p>Sketch the route on your <a href=\"/beginner-guide/first-fortress-tutorial\">starting layout</a>. Write down the first warning you observed, the change you made and the result. A finished brewing job tests input access. It tells you nothing about whether the resulting drinks will be reachable with the entrance sealed. If the entire simulation is slow, investigate <a href=\"/guides/fps-optimization\">fortress performance</a> separately.</p>"
         }
       ],
       "related": [
         {
-          "label": "Common Beginner Mistakes",
-          "href": "/beginner-guide/common-beginner-mistakes"
+          "href": "/beginner-guide/common-beginner-mistakes",
+          "label": "Review early mistakes"
         },
         {
-          "label": "Survive First Winter",
-          "href": "/guides/survive-first-winter"
+          "href": "/guides/survive-first-winter",
+          "label": "Prepare winter supplies"
         },
         {
-          "label": "Stop Tantrum Spirals",
-          "href": "/guides/stop-tantrum-spirals"
+          "href": "/guides/stop-tantrum-spirals",
+          "label": "Respond to escalating distress"
         },
         {
-          "label": "Squad Setup",
-          "href": "/military/squad-setup"
+          "href": "/military/squad-setup",
+          "label": "Organise a squad"
         },
         {
-          "label": "Caverns",
-          "href": "/world/caverns"
+          "href": "/world/caverns",
+          "label": "Check cavern hazards"
         }
       ],
       "sources": [
@@ -5293,6 +5262,26 @@
         "bay12",
         "reddit",
         "steamDiscussions"
+      ],
+      "lastUpdated": "2026-12-24",
+      "scope": "Unmodded Fortress mode on PC. Selected failure scenarios and suggested tests. The examples do not rank causes of fortress loss.",
+      "references": [
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Miasma",
+          "label": "Miasma, spoiled food and reasons a workshop cannot use an item"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/index.php/Brewing",
+          "label": "Brewer, plant yield, seeds, containers and workshop links"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/Stress",
+          "label": "Stress from events and recurring memories"
+        },
+        {
+          "url": "https://dwarffortresswiki.org/Losing",
+          "label": "Losing a fortress through thirst, starvation or cavern breaches"
+        }
       ]
     }
   ]

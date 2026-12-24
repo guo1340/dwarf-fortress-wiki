@@ -187,6 +187,8 @@
       '/industry/cloth-industry': 'Keep thread for sutures before weaving the rest into cloth.',
       '/industry/glass-industry': 'Order a window directly. Raw glass goes to the gem cutter.',
       '/industry/brewing': 'Count empty barrels or watertight pots before queuing more brewing jobs.',
+      '/guides/survive-first-winter': 'Check where a carer can fetch water once the pond freezes.',
+      '/guides/why-fortresses-fail': 'When a job fails, trace a single item from its stockpile to the workshop.',
       '/industry/cooking': 'Reserve your planting stock before giving the kitchen a repeat order.'
     }[route()];
     const tip = steelPage ? 'Each steel job needs one ordinary iron bar alongside the pig iron.'

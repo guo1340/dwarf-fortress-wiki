@@ -428,7 +428,7 @@
       "title": "How to Survive First Winter",
       "sub": "Guides",
       "href": "/guides/survive-first-winter",
-      "tags": "First winter is a logistics test: enough alcohol, preserved food, warm clothing plans, fuel decisions, secure storage and a fortress that can keep working while the map gets less forgiving. Food reserve Alcohol reserve Seeds and farming Fuel and wood Winter checklist"
+      "tags": "Before the first freeze, test a brewing job, protect food from spoilage and check where carers can fetch water if the surface pools turn to ice. Accessible food stockpile Still and brewable plants Empty barrels or watertight pots Water for patients What happens if the pond freezes tonight? Run a brewing test in autumn How many vessels will you need? Check the store and the route home"
     },
     {
       "title": "Best Embark Locations",
@@ -518,7 +518,7 @@
       "title": "Why Fortresses Fail",
       "sub": "Guides",
       "href": "/guides/why-fortresses-fail",
-      "tags": "Most Dwarf Fortress disasters are slow chains of drink shortages, bad layouts, ignored moods, untrained soldiers, open caverns and overconfident expansion. Drink and food chains Stress and moods Military readiness Population control Cavern and siege safety"
+      "tags": "Pause at a repeated cancellation or a breach. Follow a single job or entry route to find what failed, then test one change before resuming expansion. Recent cancellations Workshop inputs Storage and refuse routes Cavern access “Needs unrotten” keeps appearing The still has plants but makes no drinks A purple cloud keeps returning A cavern attack reached the workshops Replay the failure"
     },
     {
       "title": "About this fan guide",
