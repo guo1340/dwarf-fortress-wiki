@@ -5106,15 +5106,15 @@
       "sections": [
         {
           "h": "June 25, 2026 · 53.15 and new worlds",
-          "body": "<p><strong>Generate a new world if you want the added extinct animals.</strong> Bay 12 introduced 100 species and their animal people. The game places these populations during world creation. Starting a different fortress in an old world will not repopulate it.</p><p>Choose your setting to match the story you want. For a rare encounter, restrict them to isolated areas. To see them around settlements, try the option that lets most civilizations domesticate them. The option that leaves them extinct is useful if you want familiar wildlife.</p><p>If you only want the revised graphics for existing animal people, keep your world. Bay 12 says the equipment and clothing changes should appear in older saves.</p>"
+          "body": "<p><strong>Generate a new world for the 100 added extinct animals and their animal people.</strong> Starting another fortress in a world you made before 53.15 leaves you with the old wildlife. For a graphics change alone, keep your save. Bay 12 expected existing animal people to show held equipment and some clothing in older worlds.</p><p>During generation, decide what kind of encounter you want. The five settings let you keep the animals extinct, restrict them to isolated areas, put them in untamed wilds, spread them throughout the wilderness or allow most civilizations to domesticate them.</p><p>Suppose you generated a world after the update but chose to keep the animals extinct. Check that choice before you spend another evening searching new embark sites. To change the wildlife for your next game, generate a separate world with the setting you want.</p>"
         },
         {
           "h": "August 5, 2026 · 53.16 and tavern deaths",
-          "body": "<p>The patch fixed a problem where a patron could order from every keeper and consume the whole round. Personality still affects whether a drinker exercises restraint and whether a keeper refuses service.</p><p>If deaths continue, check the build first. Watch one busy evening and identify which customers receive drinks and how often. If you change staffing, leave the room layout alone for that test. Changing both makes the result hard to interpret.</p>"
+          "body": "<p>This patch addressed a patron ordering from every keeper in the tavern and drinking the entire round. A drunk patron can also decide to stop ordering, and a keeper can refuse service. Both decisions depend on personality.</p><p>If trouble continues, check the build and follow a single patron through a busy visit. Record which keepers serve that patron. A death on its own tells you little about whether the old ordering bug has returned. If you try fewer keepers, leave the room layout alone so you can compare the two visits.</p>"
         },
         {
           "h": "November 9, 2026 · 53.17 and mining sounds",
-          "body": "<p>Fortress mode now places mining sounds near the active dig site. Rock muffles the work, and a breakthrough into water can sound different from one into a cavern. Use a sudden change as a reason to pause and inspect the exposed tile before extending the designation.</p><p>If button sounds drown out the excavation, lower the separate interface volume. Compare a working mine with the surface at the same overall volume to hear how the ambience shifts with depth.</p>"
+          "body": "<p>Fortress mode places mining sounds near the active dig site. Rock muffles the work, and a breakthrough into water can sound different from one into a cavern. Pause when the sound changes and inspect the exposed tile before extending the dig.</p><p>If the buttons are louder than the pickaxes, lower the interface volume separately in the options menu. Then move the view from the surface down to the active mine. Keep the other volume settings fixed so you can hear the surface ambience fade as you descend.</p>"
         }
       ],
       "related": [
@@ -5131,7 +5131,7 @@
           "href": "/world/world-generation/"
         }
       ],
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-28",
       "releaseSources": [
         {
           "label": "Bay 12 Games · Development log and dated change lists",
@@ -5164,20 +5164,29 @@
         "53.13",
         "53.14",
         "53.15",
-        "53.17"
+        "53.17",
+        "53.18"
       ],
       "sections": [
         {
-          "h": "May 13–20, 2026 · Diplomacy",
-          "body": "<p>Bay 12 expanded the messenger role in 53.13. If your fortress has a poor trade relationship, appoint a messenger from the same positions screen as your manager and broker. Open the world screen and look for a mission to improve relations or begin trade. Messengers can also negotiate peace.</p><p>A week later, 53.14 addressed an announcement crash. If a report mentions a crash following the diplomacy release, ask for the exact build before attempting to reproduce it.</p>"
+          "h": "May 13, 2026 · What became playable?",
+          "body": "<p>Bay 12 listed diplomacy among its plans in December 2025. The May release of 53.13 spells out which actions a messenger can actually take. If a trading partner has stopped visiting, appoint a messenger where you assign the manager and broker. Open the world screen and look for a mission to improve trade. For a new partner, try making contact or opening trade.</p><p>Messengers can negotiate peace too. If you want an alliance, check whether the monarch is in your fortress first. The release lists that as a requirement. An absent monarch is a reason to reconsider the goal before replacing a messenger.</p>"
         },
         {
-          "h": "June 25 · Which animals are new?",
-          "body": "<p>The addition of extinct animals in 53.15 changed world generation. Updated artwork for existing animal people can appear in an old world, so seeing a weapon in a portrait does not prove dinosaurs live there. Check when your world was generated.</p>"
+          "h": "May 20 · Is a crash report still relevant?",
+          "body": "<p>Version 53.14 fixed a crash connected to the previous announcement changes. For a report from that week, record the build that crashed and what appeared on screen. A report about diplomacy on 53.13 and one about a crash on 53.14 need separate checks.</p>"
+        },
+        {
+          "h": "June 25 · Can an old world show new artwork?",
+          "body": "<p>Yes. The 53.15 notes distinguish visible equipment on existing animal people from the populations added during world generation. If an animal person suddenly appears to carry a weapon, check when the world was made before you go looking for dinosaurs.</p>"
         },
         {
           "h": "November 9 · What audio shipped?",
-          "body": "<p>The 53.17 log describes a new audio system in fortress mode. While mining, listen for how the effects change as the camera moves between the surface and the work face. The developer also described plans to add more variety later. Treat that as ongoing development.</p>"
+          "body": "<p>The 53.17 release brings spatial mining sounds and biome ambience to fortress mode. Bay 12 also described the new system as a way to add more variety in the future. If a particular sound matters to you, look for it in the list of released effects before troubleshooting your speakers.</p>"
+        },
+        {
+          "h": "December 17 · Why do my announcements look reversed?",
+          "body": "<p>Version 53.18 puts recent announcements first and offers an option to restore the old order. If you are following a report written for an earlier version, check the sorting direction before you decide which event triggered the next one.</p><p>For example, suppose you see a cancellation above a supply warning. With newest first, the warning came earlier. With oldest first, the cancellation came earlier. The order tells you which event to investigate first. It cannot prove that one caused the other.</p>"
         }
       ],
       "related": [
@@ -5186,7 +5195,7 @@
           "href": "/industry/trade-depot/"
         }
       ],
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-28",
       "releaseSources": [
         {
           "label": "Bay 12 Games · Development log and dated change lists",
@@ -5199,6 +5208,10 @@
         {
           "label": "Dwarf Fortress · 53.13 diplomacy update",
           "url": "https://steamcommunity.com/games/975370/announcements/detail/693135146596958389"
+        },
+        {
+          "label": "Bay 12 Games · Development plans as of December 18, 2025",
+          "url": "https://www.bay12games.com/dwarves/dev.html"
         }
       ]
     },

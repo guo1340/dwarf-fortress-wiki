@@ -512,7 +512,7 @@
       "title": "Dev Diary Summaries for Returning Overseers",
       "sub": "Updates",
       "href": "/updates/dev-diary-summaries",
-      "tags": "A timeline for returning players who want to know which diplomacy, animal and audio changes are already playable. 53.13 53.14 53.15 53.17"
+      "tags": "A timeline for returning players who want to know which diplomacy, animal and audio changes are already playable. 53.13 53.14 53.15 53.17 53.18"
     },
     {
       "title": "Why Fortresses Fail",
