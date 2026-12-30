@@ -280,7 +280,7 @@ ${other.length ? `        <h2>More in this section</h2><ul>${other.map(p => `<li
   function renderInfo(slug) {
     const p = D.infoPages[slug];
     if (!p) return render404(slug);
-    main.innerHTML = `${adSlot('banner')}<section class="page legal-page"><h1>${esc(p.title)}</h1><div class="breadcrumb">Home / ${esc(p.title)}</div>${p.body}${sourceNotes(null)}</section>${adSlot('in-article')}`;
+    main.innerHTML = `${adSlot('banner')}<section class="page legal-page"><h1>${esc(p.title)}</h1><div class="breadcrumb">Home / ${esc(p.title)}</div>${p.body}${slug === 'privacy-policy' ? '' : sourceNotes(null)}</section>${adSlot('in-article')}`;
   }
   function render404(slug) {
     main.innerHTML = `<section class="page"><h1>Archive Page Missing</h1><p>No engraved record found for <code>${esc(slug)}</code>.</p><p><a href="/">Return to the mountainhome</a></p></section>`;
