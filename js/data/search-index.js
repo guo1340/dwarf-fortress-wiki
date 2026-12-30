@@ -446,7 +446,7 @@
       "title": "Best Military Setup for Beginners",
       "sub": "Guides",
       "href": "/guides/best-military-setup",
-      "tags": "The best beginner military is small, trained early, equipped consistently and used behind controlled entrances instead of thrown into open chaos. First squad Training schedule Uniforms Entrance defense Advanced upgrades"
+      "tags": "Set up a first melee squad in Dwarf Fortress and rehearse a gate defense. Learn why a Station order can send soldiers outside the wall. Militia commander Melee equipment Barracks for training Indoor assembly point Start with the jobs you can spare Give the squad a home Separate training from a call to arms Try the gate while the map is quiet Count back from the doorway Bring them back"
     },
     {
       "title": "FPS Optimization Guide",

@@ -4389,57 +4389,37 @@
       "category": "guides",
       "id": "best-military-setup",
       "title": "Best Military Setup for Beginners",
-      "summary": "The best beginner military is small, trained early, equipped consistently and used behind controlled entrances instead of thrown into open chaos.",
+      "summary": "Set up a first melee squad in Dwarf Fortress and rehearse a gate defense. Learn why a Station order can send soldiers outside the wall.",
       "stats": [
-        "First squad",
-        "Training schedule",
-        "Uniforms",
-        "Entrance defense",
-        "Advanced upgrades"
+        "Militia commander",
+        "Melee equipment",
+        "Barracks for training",
+        "Indoor assembly point"
       ],
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>A good military is less about heroic dwarves and more about preparation. You want a squad that already exists, already trains, already has assigned gear and fights in a place you designed.</p>"
+          "h": "Start with the jobs you can spare",
+          "body": "<p>For a first defense, I would train one melee squad and give it a place to gather inside the entrance. Suppose you have five candidates, but one of them is your only brewer. Leave the brewer at work. Pick a commander and three recruits from the four who remain.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Military setup is one of the biggest beginner walls because the interface asks for squads, uniforms, schedules, barracks and equipment while danger is already moving. A modest early squad turns panic into routine.</p>"
+          "h": "Give the squad a home",
+          "body": "<p>Appoint the militia commander in Nobles. In Squads, choose Create new squad and select a uniform that matches the gear you have. The commander already counts toward your four. Fill the next three positions, select the squad and open Equip to check the assignments.</p>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>Start with one squad of five to ten dwarves. Give them a barracks, a simple training schedule and consistent equipment. You do not need perfect steel immediately; you need trained dwarves, assigned armor and a controlled entrance.</p>"
+          "h": "Separate training from a call to arms",
+          "body": "<p>Paint a Barracks zone inside the fort. Add the squad and enable Training for it. Assigning beds alone leaves that step undone. Pick Staggered Training under Schedule if the recruits still have civilian jobs. It alternates three months of training with three months off. Ready keeps soldiers in military gear without ordering drills, which makes it useful for the exercise below.</p>"
         },
         {
-          "h": "Strengths",
-          "body": "<p>Small squads are easy to equip and monitor. Early training prevents emergency panic, and a choke point multiplies the value of mediocre soldiers.</p>"
+          "h": "Try the gate while the map is quiet",
+          "body": "<p>Switch to Ready, select the squad and click the green Station arrow. Before choosing a tile, check the whole area where the soldiers could gather. The Dwarf Fortress Wiki describes a square reaching three tiles in each direction. That gives seven tiles across, including the center. A soldier can pick a reachable tile on the far side of a wall.</p>"
         },
         {
-          "h": "Weaknesses",
-          "body": "<p>Training removes labor from the economy, uniform assignment can be fiddly, and a small squad cannot solve every titan, forgotten beast or siege. Bad pathing can still ruin a good plan.</p>"
+          "h": "Count back from the doorway",
+          "body": "<p>Imagine a straight entrance hall. Call the threshold row zero and count toward the dining hall. A station on row two reaches from row −1 outside to row five inside. Move the center to row four and the square spans rows one through seven. That keeps the threshold out of the square. Check the side passages too, especially if a wall turns a corner nearby.</p>"
         },
         {
-          "h": "Community Opinions",
-          "body": "<p>Veterans debate trap-heavy versus soldier-heavy defenses. Both work. Most agree that relying on absolutely no trained dwarves is fragile. A small militia plus bridges, traps or chokepoints is the beginner-friendly compromise.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Creating squads only after the siege alert.",
-            "Mixing weapons so equipment becomes inconsistent.",
-            "Training without a proper barracks.",
-            "Letting civilians path through the battle area.",
-            "Sending soldiers into open ground instead of using a choke point.",
-            "Ignoring armor because weapons feel more exciting."
-          ]
-        },
-        {
-          "h": "Recommendations",
-          "body": "<p>Use a simple plan: one squad, one weapon family, one barracks, one controlled entrance. Upgrade armor and weapons as industry improves, then add specialized squads for marksdwarves, cavern patrols or siege response.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "body": "<p>Build this alongside <a href=\"/military/squad-setup\">Squad Setup</a>, <a href=\"/military/defenses\">Defenses</a>, <a href=\"/military/weapons\">Weapons</a>, <a href=\"/industry/steel-production\">Steel Production</a> and <a href=\"/guides/why-fortresses-fail\">Why Fortresses Fail</a>.</p>"
+          "h": "Bring them back",
+          "body": "<p>Watch where the soldiers stop. If anyone takes the outside route, move the station deeper inside and repeat. Soldiers can pursue an enemy they spot, so even a good assembly point cannot hold them in place during a fight. Once everyone is safely inside, cancel the direct order with the crossed circle and switch back to the training schedule.</p>"
         }
       ],
       "related": [
@@ -4469,6 +4449,26 @@
         "bay12",
         "reddit",
         "steamDiscussions"
+      ],
+      "lastUpdated": "2026-12-30",
+      "scope": "Fortress mode on PC, version 53.18. The entrance and roster are examples for a practice drill.",
+      "references": [
+        {
+          "label": "Military quickstart · appointing the commander and choosing a uniform",
+          "url": "https://dwarffortresswiki.org/index.php/Military_quickstart"
+        },
+        {
+          "label": "Squad · equipment, Station area, pursuit and cancelling orders",
+          "url": "https://dwarffortresswiki.org/index.php/Squad"
+        },
+        {
+          "label": "Barracks · training and sleeping assignments",
+          "url": "https://dwarffortresswiki.org/index.php/Barracks"
+        },
+        {
+          "label": "Scheduling · Ready and Staggered Training",
+          "url": "https://dwarffortresswiki.org/index.php/Scheduling"
+        }
       ]
     },
     {

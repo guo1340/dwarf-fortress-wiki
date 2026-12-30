@@ -189,6 +189,7 @@
       '/industry/brewing': 'Count empty barrels or watertight pots before queuing more brewing jobs.',
       '/updates/patch-notes': 'Check the extinct animal setting before picking a new embark site.',
       '/updates/dev-diary-summaries': 'Check which end of the announcement list shows the newest events.',
+      '/guides/best-military-setup': 'Check whether the station square reaches an exterior tile before calling the squad.',
       '/guides/survive-first-winter': 'Check where a carer can fetch water once the pond freezes.',
       '/guides/why-fortresses-fail': 'When a job fails, trace a single item from its stockpile to the workshop.',
       '/industry/cooking': 'Reserve your planting stock before giving the kitchen a repeat order.'
