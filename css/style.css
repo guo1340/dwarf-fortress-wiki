@@ -390,6 +390,8 @@ aside li a:hover, aside li a.active { background: rgba(213,179,111,.09); border-
 code { background: #080807; border: 1px solid var(--line); color: var(--gold); padding: 1px 5px; }
 
 .ad-slot {
+  width: 100%;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -400,11 +402,13 @@ code { background: #080807; border: 1px solid var(--line); color: var(--gold); p
   border: 1px dashed rgba(213,179,111,.28);
   background: rgba(8,8,7,.72);
 }
+/* Give each unit a measurable width and room to grow after the initial request. */
+.ad-slot > ins.adsbygoogle { width: 100%; flex: none; }
 .ad-label { color: var(--muted); font: 10px var(--font); text-transform: uppercase; letter-spacing: 1.8px; }
-.ad-banner { min-height: 90px; max-height: 90px; overflow: hidden; }
-.ad-rectangle { min-height: 250px; max-height: 250px; overflow: hidden; }
-.ad-half-page { min-height: 600px; max-height: 600px; overflow: hidden; }
-.ad-in-article { min-height: 280px; max-height: 280px; overflow: hidden; }
+.ad-banner { min-height: 90px; }
+.ad-rectangle { min-height: 250px; }
+.ad-half-page { min-height: 600px; }
+.ad-in-article { min-height: 280px; }
 
 footer.site {
   border-top: 2px solid var(--bronze);
