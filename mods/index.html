@@ -28,7 +28,7 @@
     <link rel="stylesheet" href="/css/style.css" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23090909'/%3E%3Crect x='15' y='15' width='70' height='70' fill='%231f1e1a' stroke='%23d5b36f' stroke-width='6'/%3E%3Cpath d='M30 70V42h40v28M24 42 50 22l26 20M32 54h36' fill='none' stroke='%23b58a4d' stroke-width='6' stroke-linecap='square'/%3E%3Cpath d='M26 78h48' stroke='%23b7c0c4' stroke-width='6'/%3E%3C/svg%3E" />
     <noscript><style>body.is-loading > :not(.loading-screen){visibility:visible}.loading-screen{display:none}</style></noscript>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1319817671788428" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="/css/directory-case.css" />
   </head>
   <body class="is-loading">
     <div class="loading-screen" role="status" aria-live="polite">
@@ -47,14 +47,20 @@
 
     <div class="layout">
       <aside class="left" id="leftNav" data-partial="/partials/sidebar-left.html"></aside>
-      <main id="main"><div class="ad-slot ad-banner" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;width:100%;height:90px;" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453"  data-full-width-responsive="true"></ins></div><section class="page">
+      <main id="main"><section class="page">
         <h1>Mods &amp; DFHack</h1><div class="breadcrumb">Home / Mods &amp; DFHack</div>
         <p class="lead">Check a DFHack version, choose a route diagnostic or compare performance on the same save.</p>
-        <h2>Can a dwarf reach the depot but a wagon cannot?</h2><p>In DFHack 53.17-r2, open gui/pathable and choose the mode that matches the problem. Follow mouse checks which tiles are reachable from the tile under the cursor. Depot checks wagon access to the trade depot. If you checked the walking route first, switch to Depot before widening any tunnels.</p>
+        <h2>Can a dwarf reach the depot but a wagon cannot?</h2><p>In DFHack 53.17-r2, open gui/pathable and choose the mode that matches the problem. Follow mouse checks which tiles are reachable from the tile under the cursor. Depot checks wagon access to the trade depot. If you checked the walking route first, switch to Depot before widening any tunnels. The overlay can miss routes that require climbing or flight.</p><section class="directory-case case-mods" aria-labelledby="case-heading">
+          <h2 id="case-heading">A game update landed. Should you keep the old DFHack?</h2>
+          <p>The dates below mark two game releases. Suppose you saved the DFHack 53.17-r2 installer for a Windows copy of Dwarf Fortress 53.17. When you return, the game title screen shows 53.18.</p>
+          <ul class="case-trail"><li>9 November 2026 · DF 53.17</li><li>Saved installer · DFHack 53.17-r2</li><li>17 December 2026 · DF 53.18</li></ul>
+          <details><summary>Which number decides compatibility?</summary><p>Compare the game build with the version at the start of the DFHack label. The r2 revision still targets 53.17. It cannot add support for a later game release. Find a DFHack package listing 53.18 and check the platform before testing the tool. On Steam, look in the library for the separate DFHack application.</p></details>
+          <div class="case-sources"><strong>References</strong> · <a href="https://docs.dfhack.org/en/53.17-r2/docs/Installing.html">DFHack version and platform rules</a> · <a href="https://github.com/DFHack/dfhack/releases/tag/53.17-r2">DFHack 53.17-r2 release</a> · <a href="https://docs.dfhack.org/en/53.17-r2/docs/tools/gui/pathable.html">Pathable modes and limitations</a> · <a href="https://www.bay12games.com/dwarves/">Bay 12 release history</a></div>
+        </section>
         <div class="cards"><a class="card" href="/mods/dfhack-installation/"><h4>DFHack Installation</h4><p>Check the Windows setup for Dwarf Fortress 53.17 and test the launcher.</p></a><a class="card" href="/mods/dfhack-commands/"><h4>Best DFHack Commands</h4><p>Look up the route overlay and its map colors before changing your entrance.</p></a><a class="card" href="/mods/performance-optimization/"><h4>Performance Optimization</h4><p>If the problem is speed, compare the two FPS readings under controlled conditions.</p></a></div>
         <h2>More in this section</h2><ul><li><a href="/mods/best-mods/">Best Mods</a></li><li><a href="/mods/steam-workshop-guide/">Steam Workshop Guide</a></li><li><a href="/mods/graphics-packs/">Graphics Packs</a></li></ul>
         <p>Check the version and sources in each featured guide before applying it to your save. <a href="/contact/">Report a correction</a>.</p>
-      </section><div class="ad-slot ad-in-article" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" data-ad-format="auto" data-full-width-responsive="true"></ins></div></main>
+      </section></main>
       <aside class="right" id="rightNav" data-partial="/partials/sidebar-right.html"></aside>
     </div>
 

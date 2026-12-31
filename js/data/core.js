@@ -98,13 +98,42 @@
         "lead": "Trace a stalled job, an unclaimed room or a delay in hospital care before you dig more space.",
         "heading": "A bed is empty. What did you expect to happen?",
         "tip": "A spare bed tells you little about who owns the bedroom.",
-        "body": "For a resident who needs a private room, inspect the bedroom assignment. For an injured dwarf waiting outside, check the route to the hospital and look for a rescue job. If the patient is already inside, check for a diagnosis. Each problem calls for a different check before you order another bed.",
+        "body": "For a resident who needs a private room, inspect the bedroom assignment. For an injured dwarf waiting outside, check the route to the hospital and look for a Recover Wounded job. If the patient is already inside, check for a diagnosis. Each problem calls for a different check before you order another bed.",
         "cards": {
           "bedrooms-happiness": "Check ownership and household assignments before adding another row of bedrooms.",
           "hospitals": "Follow an injured dwarf from rescue to diagnosis. Check the hospital area, beds and access to water.",
           "fortress-design": "Still standing idle? Trace the route from the plant and barrel stockpiles and inspect the workshop links."
         },
-        "updated": "2026-12-18"
+        "updated": "2026-12-31",
+        "caseStudy": {
+          "question": "Which link is stopping the still?",
+          "setup": "You have three brewable plump helmets and one empty barrel. The plant stockpile supplies the still. The barrel sits in an unlinked furniture pile. Both are in reach. Before adding another still, check whether this job can get both inputs.",
+          "trail": [
+            "Plant pile gives to still",
+            "Barrel pile has no link",
+            "One brewing job waits"
+          ],
+          "prompt": "Change the route or make another barrel?",
+          "answer": "Connect the barrel pile as a second supplier. An input link limits the workshop to its linked sources. A new barrel in the same unlinked pile leaves the original problem in place. For this test, keep the three plants in one stack and available for brewing. A successful job gives 15 drinks in that barrel. If supplies are eligible but no one starts work, check the brewer before changing the room.",
+          "sources": [
+            {
+              "label": "Workshop input restrictions",
+              "url": "https://dwarffortresswiki.org/index.php/Stockpile"
+            },
+            {
+              "label": "Brewing containers and yield",
+              "url": "https://dwarffortresswiki.org/index.php/Still"
+            },
+            {
+              "label": "Moving a patient to hospital",
+              "url": "https://dwarffortresswiki.org/index.php/Health_care"
+            },
+            {
+              "label": "Bedroom ownership",
+              "url": "https://dwarffortresswiki.org/index.php/Bedroom"
+            }
+          ]
+        }
       },
       "summary": "Bedrooms, taverns, temples, libraries, hospitals, justice, nobility and fortress design."
     },
@@ -125,7 +154,36 @@
           "brewing": "Match the stacks of plants to the empty containers available at the still.",
           "cooking": "Review the kitchen settings before committing planting stock to meals."
         },
-        "updated": "2026-12-18"
+        "updated": "2026-12-31",
+        "caseStudy": {
+          "question": "Starting with ore instead of bars?",
+          "setup": "Try one piece of hematite in an ordinary smelter. Set aside two flux stones and five fuel units. Here is how far those supplies go if the first target is two steel bars.",
+          "trail": [
+            "Smelt hematite · 4 iron bars",
+            "Use 1 iron · 1 pig iron bar",
+            "Use the pig iron and 1 more iron · 2 steel bars"
+          ],
+          "prompt": "Why can the second steel batch stall with iron left?",
+          "answer": "Smelting the ore took one fuel. Making pig iron used one flux and two fuel. Making steel used another flux and two fuel. You still have two iron bars, but both flux stones and all five fuel units are gone. For the next pair of steel bars in the same smelter, replenish two flux stones and four fuel units. You can skip the ore job.",
+          "sources": [
+            {
+              "label": "Iron ore yield and fuel",
+              "url": "https://dwarffortresswiki.org/index.php/Iron"
+            },
+            {
+              "label": "Pig iron ingredients",
+              "url": "https://dwarffortresswiki.org/index.php/Pig_iron"
+            },
+            {
+              "label": "Steel and magma fuel budgets",
+              "url": "https://dwarffortresswiki.org/index.php/Steel"
+            },
+            {
+              "label": "Brewing batches",
+              "url": "https://dwarffortresswiki.org/index.php/Still"
+            }
+          ]
+        }
       }
     },
     {
@@ -143,7 +201,40 @@
           "squad-setup": "If a melee squad stands idle, check its training assignment in the barracks and its orders.",
           "armor": "Open the Equip screen to compare the uniform with what each soldier is actually wearing."
         },
-        "updated": "2026-12-18"
+        "updated": "2026-12-31",
+        "caseStudy": {
+          "question": "Why is a fully equipped squad idle?",
+          "setup": "Your melee squad owns uniforms and has a training barracks. No direct order is active. The current routine reads Off Duty. Before forging more equipment, check which of the following actually tells the squad to practise.",
+          "trail": [
+            "Schedule · when to train",
+            "Barracks · where to train",
+            "Equip · what to wear"
+          ],
+          "prompt": "What would you change first?",
+          "answer": "Check the current month in the schedule. The default Off Duty routine gives no orders. If this is meant to be a practice month, set a Train order for it. Confirm the same squad has training enabled at the intended barracks. If the squad trains but a soldier lacks a weapon, switch to Equip and inspect that soldier’s assigned uniform. Those are separate failures.",
+          "sources": [
+            {
+              "label": "Default routines and monthly orders",
+              "url": "https://dwarffortresswiki.org/index.php/Scheduling"
+            },
+            {
+              "label": "Barracks training assignments",
+              "url": "https://dwarffortresswiki.org/index.php/Barracks"
+            },
+            {
+              "label": "Squad equipment",
+              "url": "https://dwarffortresswiki.org/index.php/Squad"
+            },
+            {
+              "label": "Lever links",
+              "url": "https://dwarffortresswiki.org/index.php/Lever"
+            },
+            {
+              "label": "Bridge movement",
+              "url": "https://dwarffortresswiki.org/index.php/Bridge"
+            }
+          ]
+        }
       }
     },
     {
@@ -159,7 +250,32 @@
         "cards": {
           "necromancers": "If the combat log shows the dead rising, check who can see the bodies before sending more soldiers into the same space."
         },
-        "updated": "2026-12-18"
+        "updated": "2026-12-31",
+        "caseStudy": {
+          "question": "What does the alert leave out?",
+          "setup": "A miner stands at the edge of an underground gap. The only walking route back to the fortress is the stair behind the miner. The creature across the gap cannot reach that stair on foot. Read the creature description before letting work continue.",
+          "trail": [
+            "Check the level · surface or cavern",
+            "Check movement · walking or flying",
+            "Check attacks · can anything cross the gap?"
+          ],
+          "prompt": "Is a blocked walking route enough?",
+          "answer": "A flying beast may cross a break in the floor. A web shooter can attack even when it has no path to the target. If either description applies, look for cover and a withdrawal route for the miner. If the combat log instead reports a necromancer raising a corpse, check the line of sight to the remains. Studying the gap alone misses that hazard.",
+          "sources": [
+            {
+              "label": "Forgotten beast movement and webs",
+              "url": "https://dwarffortresswiki.org/index.php/Forgotten_beast"
+            },
+            {
+              "label": "Titans on the surface",
+              "url": "https://dwarffortresswiki.org/index.php/Titan"
+            },
+            {
+              "label": "Necromancer visibility and combat log",
+              "url": "https://dwarffortresswiki.org/index.php/Necromancer"
+            }
+          ]
+        }
       }
     },
     {
@@ -171,7 +287,7 @@
         "lead": "Compare aquifer labels before you embark. A site that looks ideal on the surface can put fast-flowing water in the path of your main stairs.",
         "heading": "Light or varied aquifer?",
         "tip": "When a miner strikes damp stone, check for water beside or above the tile before assuming you found an aquifer.",
-        "body": "Imagine two sites with the same timber and ores. One shows a light aquifer and the other says varied. Choose the light site if your priority is reaching dry stone quickly. A varied site includes both light and heavy aquifers. The default four-by-four selection covers 16 embark tiles, and the label does not tell you which kind lies under your planned staircase. Even at the light site, try a small shaft first. Work down one level at a time and wall off leaks before opening the next level. Waiting for an aquifer to run dry will leave the miners waiting forever.",
+        "body": "Imagine two sites with the same timber and ores. One shows a light aquifer and the other says varied. Choose the light site if your priority is reaching dry stone quickly. A varied site includes both light and heavy aquifers. The default four-by-four selection covers 16 embark tiles, and the label does not tell you which kind lies under your planned staircase. Even at the light site, try a small shaft first. Work down one level at a time and wall off leaks before opening the next level. A neighboring biome can overlap the site. Check any damp stone warning even when the selected tile looked clear.",
         "cards": {
           "aquifers": "Check what the damp stone warning means before you resume digging.",
           "world-generation": "Decide which settings to change before you generate another world.",
@@ -180,7 +296,39 @@
           "caverns": "Plan how to close the access route before you send workers below.",
           "magma": "Check the forge layout before opening a channel."
         },
-        "updated": "2026-12-18"
+        "updated": "2026-12-31",
+        "caseStudy": {
+          "question": "What can the same map label hide?",
+          "setup": "Take a hypothetical four-by-four embark area with an aquifer under every tile. Compare these two surveys before deciding where to dig. The counts below illustrate possible distributions rather than measurements of a particular world.",
+          "trail": [
+            "Survey A · 15 light and 1 heavy",
+            "Survey B · 1 light and 15 heavy"
+          ],
+          "prompt": "Can you tell which survey says Varied?",
+          "answer": "Both do. Each contains 16 tiles and both aquifer types. That label gives no location for the heavy tiles. If you can change the boundary before embarking, check the aquifer label again for the new selection. If you keep a varied site, test the proposed stair location before committing a whole floor to it.",
+          "sources": [
+            {
+              "label": "Aquifer types, warnings and excavation",
+              "url": "https://dwarffortresswiki.org/index.php/Aquifer"
+            },
+            {
+              "label": "Selecting embark tiles",
+              "url": "https://dwarffortresswiki.org/index.php/Embark"
+            },
+            {
+              "label": "World settings",
+              "url": "https://dwarffortresswiki.org/index.php/World_generation"
+            },
+            {
+              "label": "Cavern access",
+              "url": "https://dwarffortresswiki.org/index.php/Cavern"
+            },
+            {
+              "label": "Magma workshops",
+              "url": "https://dwarffortresswiki.org/index.php/Magma_forge"
+            }
+          ]
+        }
       }
     },
     {
@@ -196,7 +344,28 @@
           "character-creation": "Planning a river crossing? Check the swimming choice alongside your starting weapon and skill.",
           "combat-guide": "Already fighting? Check the ground around you before taking time to aim at a particular body part."
         },
-        "updated": "2026-12-18"
+        "updated": "2026-12-31",
+        "caseStudy": {
+          "question": "Read the landing tile before you dodge",
+          "setup": "Picture three adjacent tiles in a row. Your adventurer is a dwarf with no swimming skill on the middle tile. A strike is coming from the north. You are comparing just two directions, west and east.",
+          "trail": [
+            "West · empty dry bank",
+            "Center · your dwarf",
+            "East · 7/7 surface water"
+          ],
+          "prompt": "Which landing would you choose?",
+          "answer": "West leaves you on dry ground. East moves you straight into water deep enough for an untrained dwarf to start drowning. Now put a companion on the west tile. That landing is blocked too. Check the other adjacent tiles before committing. A clear destination still gives no guarantee that you will evade the attack.",
+          "sources": [
+            {
+              "label": "Manual dodge movement and blocked tiles",
+              "url": "https://dwarffortresswiki.org/index.php/Combat"
+            },
+            {
+              "label": "Swimming skill and water depth",
+              "url": "https://dwarffortresswiki.org/index.php/Swimmer"
+            }
+          ]
+        }
       },
       "summary": "Character creation, combat, survival, quests, exploration and companions."
     },
@@ -207,14 +376,43 @@
       "directory": {
         "lead": "Check a DFHack version, choose a route diagnostic or compare performance on the same save.",
         "heading": "Can a dwarf reach the depot but a wagon cannot?",
-        "body": "In DFHack 53.17-r2, open gui/pathable and choose the mode that matches the problem. Follow mouse checks which tiles are reachable from the tile under the cursor. Depot checks wagon access to the trade depot. If you checked the walking route first, switch to Depot before widening any tunnels.",
+        "body": "In DFHack 53.17-r2, open gui/pathable and choose the mode that matches the problem. Follow mouse checks which tiles are reachable from the tile under the cursor. Depot checks wagon access to the trade depot. If you checked the walking route first, switch to Depot before widening any tunnels. The overlay can miss routes that require climbing or flight.",
         "tip": "Check the Dwarf Fortress version before installing DFHack. A newer game build can require a newer release.",
         "cards": {
           "dfhack-installation": "Check the Windows setup for Dwarf Fortress 53.17 and test the launcher.",
           "dfhack-commands": "Look up the route overlay and its map colors before changing your entrance.",
           "performance-optimization": "If the problem is speed, compare the two FPS readings under controlled conditions."
         },
-        "updated": "2026-12-18"
+        "updated": "2026-12-31",
+        "caseStudy": {
+          "question": "A game update landed. Should you keep the old DFHack?",
+          "setup": "The dates below mark two game releases. Suppose you saved the DFHack 53.17-r2 installer for a Windows copy of Dwarf Fortress 53.17. When you return, the game title screen shows 53.18.",
+          "trail": [
+            "9 November 2026 · DF 53.17",
+            "Saved installer · DFHack 53.17-r2",
+            "17 December 2026 · DF 53.18"
+          ],
+          "prompt": "Which number decides compatibility?",
+          "answer": "Compare the game build with the version at the start of the DFHack label. The r2 revision still targets 53.17. It cannot add support for a later game release. Find a DFHack package listing 53.18 and check the platform before testing the tool. On Steam, look in the library for the separate DFHack application.",
+          "sources": [
+            {
+              "label": "DFHack version and platform rules",
+              "url": "https://docs.dfhack.org/en/53.17-r2/docs/Installing.html"
+            },
+            {
+              "label": "DFHack 53.17-r2 release",
+              "url": "https://github.com/DFHack/dfhack/releases/tag/53.17-r2"
+            },
+            {
+              "label": "Pathable modes and limitations",
+              "url": "https://docs.dfhack.org/en/53.17-r2/docs/tools/gui/pathable.html"
+            },
+            {
+              "label": "Bay 12 release history",
+              "url": "https://www.bay12games.com/dwarves/"
+            }
+          ]
+        }
       },
       "summary": "Best mods, Steam Workshop, graphics packs, DFHack installation and commands."
     },
@@ -233,7 +431,39 @@
           "best-fortress-layouts": "Before digging, compare a single bedroom hall with a plan split across floors. Check the walls and stairs.",
           "make-steel": "Have pig iron but no steel? Check for a separate iron bar, flux and fuel at the smelter."
         },
-        "updated": "2026-12-18"
+        "updated": "2026-12-31",
+        "caseStudy": {
+          "question": "Can you close the bridge without trapping the miners?",
+          "setup": "Pause at a cavern alert. In this example the creature is still in the cavern, the miners are at the lower landing and the workshop crew is upstairs. The two routes below meet in the dining hall.",
+          "trail": [
+            "Cavern → lower landing → bridge → hall",
+            "Cavern → mining stair → workshop → hall"
+          ],
+          "prompt": "Which route still reaches the hall after the bridge rises?",
+          "answer": "The mining stair bypasses the bridge. Trace where it enters the workshop, then check whether the miners can reach shelter without passing the creature. If the bridge is their only clear way out, watch for them to leave the deck before raising it. Account for the stair separately. With a web shooter, also check exposed workers on the far side of a gap.",
+          "sources": [
+            {
+              "label": "Cavern beasts and attacks",
+              "url": "https://dwarffortresswiki.org/index.php/Forgotten_beast"
+            },
+            {
+              "label": "Raising a bridge",
+              "url": "https://dwarffortresswiki.org/index.php/Bridge"
+            },
+            {
+              "label": "Choosing an embark site",
+              "url": "https://dwarffortresswiki.org/index.php/Embark"
+            },
+            {
+              "label": "Bedroom planning",
+              "url": "https://dwarffortresswiki.org/index.php/Bedroom"
+            },
+            {
+              "label": "Steel inputs",
+              "url": "https://dwarffortresswiki.org/index.php/Steel"
+            }
+          ]
+        }
       },
       "summary": "High-traffic strategy guides for fortress collapse, tantrums, winter survival, embark choices, food, military, FPS and engineering."
     },
@@ -250,7 +480,24 @@
           "starter-fortress": "Planning the first floor? Mark your entrance and the space you want to reserve for new workshops.",
           "industry-layouts": "Expanding an industry? Trace one material from its input stockpile through the workshop to storage."
         },
-        "updated": "2026-12-18"
+        "updated": "2026-12-31",
+        "caseStudy": {
+          "question": "Is the shorter haul worth moving a stockpile?",
+          "setup": "Sketch a straight, clear corridor on one floor. Mark the workshop pickup point as tile 0 and a matching stone supply at tile 8. You could move that supply to tile 3. Count movement between tile centers, excluding time spent on the job itself.",
+          "trail": [
+            "Current pile · 8 steps away",
+            "Proposed pile · 3 steps away",
+            "Difference · 5 steps one way"
+          ],
+          "prompt": "What do four return trips save?",
+          "answer": "From the workshop to the stone and back, the current route costs 16 steps per trip and the proposed route costs 6. Four identical trips take 64 versus 24 steps. That saves 40 walking steps for this worker. A hauler may now have farther to go to refill the nearer pile. Trace that trip too before moving the stockpile.",
+          "sources": [
+            {
+              "label": "Giving, taking and workshop links",
+              "url": "https://dwarffortresswiki.org/index.php/Stockpile"
+            }
+          ]
+        }
       },
       "summary": "Fortress layouts, industry layouts, defense patterns and megaproject inspiration."
     },
@@ -268,7 +515,24 @@
           "patch-notes": "Compare the 53.15 animal settings, the 53.16 tavern fix and the mining sounds in 53.17.",
           "dev-diary-summaries": "Match a development announcement to a release before expecting a feature in your fortress."
         },
-        "updated": "2026-12-18"
+        "updated": "2026-12-31",
+        "caseStudy": {
+          "question": "Would you need to start over?",
+          "setup": "Imagine a fortress created before 53.15 and now running on 53.18. You want to see extinct creatures and also find out where a newly issued work order went. Separate the two questions before creating a replacement world.",
+          "trail": [
+            "World creation · extinct animal settings",
+            "Current fortress · workshop queues",
+            "Current assignment panel · burrows and squads"
+          ],
+          "prompt": "Which check can you do in the existing fortress?",
+          "answer": "Open the eligible workshops and inspect their queues. If one has four tasks and another has one, check the shorter queue first. You can also inspect the work details and squads shown during burrow assignment. To try the extinct animal options, generate a separate world and choose a setting that permits them. Keep your existing fortress for the workshop test.",
+          "sources": [
+            {
+              "label": "Bay 12 changes for 53.15 through 53.18",
+              "url": "https://www.bay12games.com/dwarves/"
+            }
+          ]
+        }
       }
     }
   ],

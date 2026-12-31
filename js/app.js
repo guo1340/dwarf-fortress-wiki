@@ -29,12 +29,14 @@
   const icon = (name) => `<svg viewBox="0 0 100 100" aria-hidden="true"><path d="${icons[name] || icons.fortress}" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
   function adSlot(kind) {
-    if (route() === '/beginner-guide' || route() === '/industry/steel-production' || D.infoPages[route().split('/')[1]]) return '';
+    // Keep the home feature break and the separate end-of-article slot.
+    if (kind === 'banner' && route() !== '/') return '';
+    if (category(route().slice(1)) || route() === '/industry/steel-production' || D.infoPages[route().split('/')[1]]) return '';
     const banner = kind === 'banner';
     return `<div class="ad-slot ad-${esc(kind)}" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;${banner ? 'width:100%;height:90px;' : ''}" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" ${banner ? '' : 'data-ad-format="auto"'} data-full-width-responsive="true"></ins></div>`;
   }
   function loadAds() {
-    if (route() === '/beginner-guide' || !window.adsbygoogle) return;
+    if (category(route().slice(1)) || !window.adsbygoogle) return;
     document.querySelectorAll('.adsbygoogle:not([data-adsbygoogle-status])').forEach(() => {
       try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
     });
@@ -246,6 +248,23 @@
       ${adSlot('banner')}<h2 class="section-head">Browse by topic</h2>
       <div class="cards cat-cards">${D.categories.map(c => `<a class="card cat-card" href="/${esc(c.id)}/"><span class="ico">${icon(c.icon)}</span><h4>${esc(c.title)}</h4><p>${esc(topics[c.id] || c.summary)}</p></a>`).join('')}</div>${adSlot('in-article')}`;
   }
+  function renderCaseStudy(example, id) {
+    if (!example) return '';
+    const layouts = id === 'world' || id === 'adventure-mode';
+    const trail = example.trail.map((step, index) => {
+      const survey = id === 'world' ? `<span class="survey" aria-hidden="true">${Array.from({length:16}, (_, tile) =>
+        `<span>${(tile === 5) === (index === 0) ? 'H' : 'L'}</span>`).join('')}</span>` : '';
+      return `<li>${survey}${esc(step)}</li>`;
+    }).join('');
+    return `<section class="directory-case case-${esc(id)}" aria-labelledby="case-heading">
+          <h2 id="case-heading">${esc(example.question)}</h2>
+          <p>${esc(example.setup)}</p>
+          <ul class="case-trail${layouts ? ' case-map' : ''}">${trail}</ul>
+          <details><summary>${esc(example.prompt)}</summary><p>${esc(example.answer)}</p></details>
+          <div class="case-sources"><strong>References</strong> · ${example.sources.map(s => `<a href="${esc(s.url)}">${esc(s.label)}</a>`).join(' · ')}</div>
+        </section>`;
+  }
+
   function renderCategory(id) {
     const c = category(id);
     if (!c) return render404(id);
@@ -261,7 +280,7 @@
       main.innerHTML = `${adSlot('banner')}<section class="page">
         <h1>${esc(c.title)}</h1><div class="breadcrumb">Home / ${esc(c.title)}</div>
         <p class="lead">${esc(directory.lead)}</p>
-        <h2>${esc(directory.heading)}</h2><p>${esc(directory.body)}</p>
+        <h2>${esc(directory.heading)}</h2><p>${esc(directory.body)}</p>${renderCaseStudy(directory.caseStudy, id)}
         <div class="cards">${cards.join('')}</div>
 ${other.length ? `        <h2>More in this section</h2><ul>${other.map(p => `<li><a href="/${esc(id)}/${esc(p.id)}/">${esc(p.title)}</a></li>`).join('')}</ul>` : ''}
         <p>Check the version and sources in each featured guide before applying it to your save. <a href="/contact/">Report a correction</a>.</p>

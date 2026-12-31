@@ -98,7 +98,11 @@ function buildPage(template, route) {
   if (route === '/') {
     html = html.replace('</head>', '  <script defer src="/js/hub-news.js"></script>\n  </head>');
   }
-  if (M.routeInfo(route).kind === 'info' || route === '/industry/steel-production' || route === '/beginner-guide') {
+  const isDirectory = M.routeInfo(route).kind === 'category';
+  if (isDirectory && M.routeInfo(route).category.directory?.caseStudy) {
+    html = html.replace('</head>', '  <link rel="stylesheet" href="/css/directory-case.css" />\n  </head>');
+  }
+  if (isDirectory || M.routeInfo(route).kind === 'info' || route === '/industry/steel-production') {
     html = html.replace(/\s*<script\b[^>]*\bsrc="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/g, '');
   }
   html = html.replace(/<!-- dfw:head -->[\s\S]*?<!-- \/dfw:head -->/, '<!-- dfw:head -->\n' + headBlock(route) + '\n    <!-- /dfw:head -->');
