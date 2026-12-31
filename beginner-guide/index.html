@@ -6,21 +6,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- dfw:head -->
     <title>Beginner Guide | Dwarf Fortress Wiki</title>
-    <meta name="description" content="Choose your next step in Dwarf Fortress from the embark map, the starting wagon or a cancelled workshop job." />
+    <meta name="description" content="Fix a cancelled brewing job in Dwarf Fortress, then follow the beginner guides from embark to a sheltered workshop and a working dormitory." />
     <meta name="keywords" content="Dwarf Fortress beginner guide, Dwarf Fortress wiki, Dwarf Fortress guide" />
     <link rel="canonical" href="https://dwarf-fortress.gamewikihub.com/beginner-guide/" />
     <meta property="og:site_name" content="Dwarf Fortress Wiki" />
     <meta property="og:title" content="Beginner Guide | Dwarf Fortress Wiki" />
-    <meta property="og:description" content="Choose your next step in Dwarf Fortress from the embark map, the starting wagon or a cancelled workshop job." />
+    <meta property="og:description" content="Fix a cancelled brewing job in Dwarf Fortress, then follow the beginner guides from embark to a sheltered workshop and a working dormitory." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://dwarf-fortress.gamewikihub.com/beginner-guide/" />
     <meta property="og:image" content="https://dwarf-fortress.gamewikihub.com/assets/images/hero/homepage-hero.svg" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Beginner Guide | Dwarf Fortress Wiki" />
-    <meta name="twitter:description" content="Choose your next step in Dwarf Fortress from the embark map, the starting wagon or a cancelled workshop job." />
+    <meta name="twitter:description" content="Fix a cancelled brewing job in Dwarf Fortress, then follow the beginner guides from embark to a sheltered workshop and a working dormitory." />
     <meta name="twitter:image" content="https://dwarf-fortress.gamewikihub.com/assets/images/hero/homepage-hero.svg" />
     <!-- /dfw:head -->
-    <script type="application/ld+json" id="dfw-jsonld">{"@context":"https://schema.org","@type":"CollectionPage","name":"Beginner Guide | Dwarf Fortress Wiki","description":"Choose your next step in Dwarf Fortress from the embark map, the starting wagon or a cancelled workshop job.","url":"https://dwarf-fortress.gamewikihub.com/beginner-guide/","publisher":{"@type":"Organization","name":"Dwarf Fortress Wiki","url":"https://dwarf-fortress.gamewikihub.com"}}</script>
+    <script type="application/ld+json" id="dfw-jsonld">{"@context":"https://schema.org","@type":"CollectionPage","name":"Beginner Guide | Dwarf Fortress Wiki","description":"Fix a cancelled brewing job in Dwarf Fortress, then follow the beginner guides from embark to a sheltered workshop and a working dormitory.","url":"https://dwarf-fortress.gamewikihub.com/beginner-guide/","publisher":{"@type":"Organization","name":"Dwarf Fortress Wiki","url":"https://dwarf-fortress.gamewikihub.com"}}</script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -28,7 +28,7 @@
     <link rel="stylesheet" href="/css/style.css" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23090909'/%3E%3Crect x='15' y='15' width='70' height='70' fill='%231f1e1a' stroke='%23d5b36f' stroke-width='6'/%3E%3Cpath d='M30 70V42h40v28M24 42 50 22l26 20M32 54h36' fill='none' stroke='%23b58a4d' stroke-width='6' stroke-linecap='square'/%3E%3Cpath d='M26 78h48' stroke='%23b7c0c4' stroke-width='6'/%3E%3C/svg%3E" />
     <noscript><style>body.is-loading > :not(.loading-screen){visibility:visible}.loading-screen{display:none}</style></noscript>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1319817671788428" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="/css/first-brew.css" />
   </head>
   <body class="is-loading">
     <div class="loading-screen" role="status" aria-live="polite">
@@ -47,14 +47,43 @@
 
     <div class="layout">
       <aside class="left" id="leftNav" data-partial="/partials/sidebar-left.html"></aside>
-      <main id="main"><div class="ad-slot ad-banner" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;width:100%;height:90px;" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453"  data-full-width-responsive="true"></ins></div><section class="page">
+      <main id="main"><section class="page">
         <h1>Beginner Guide</h1><div class="breadcrumb">Home / Beginner Guide</div>
-        <p class="lead">Choose your next step in Dwarf Fortress from the embark map, the starting wagon or a cancelled workshop job.</p>
-        <h2>Where are you stuck?</h2><p>At the wagon, try one small project before planning a whole floor. Follow a bed from the workshop to its final position. If the bed never gets made, check the order. If you have a finished bed, go back to the tutorial for placement and the dormitory.</p>
+        <p class="lead">Fix a cancelled brewing job in Dwarf Fortress, then follow the beginner guides from embark to a sheltered workshop and a working dormitory.</p>
+        <section class="brew-check" aria-labelledby="brew-title">
+  <h2 id="brew-title">The still has mushrooms. Why won’t it brew?</h2>
+  <p>Check the <strong>brewing permission</strong> before planting more. Open <strong>Labor → Kitchen</strong>, find plump helmets and look at the brewing column. A positive inventory count tells you how many mushrooms you have. The separate permission tells you whether your brewer may use them.</p>
+  <figure>
+    <figcaption>One test batch at the still</figcaption>
+    <div class="brew-flow">
+      <div><b>3 plump helmets</b>One stack, brewing allowed</div>
+      <span aria-hidden="true">+</span>
+      <div><b>1 empty barrel</b>Available to the brewer</div>
+      <span aria-hidden="true">=</span>
+      <div><b>15 drinks</b>Dwarven wine in the barrel</div>
+    </div>
+  </figure>
+  <p>Suppose those three are the only brewable plants you have. If brewing is disabled for them, all three are unavailable. Enable brewing, leave cooking off if you want to save them for drinks, then add <strong>Brew drink from plant</strong> once at the still. A brewer uses one stack per job. Three mushrooms at five drinks each give 15 drinks.</p>
+  <h3>What happened to the test job?</h3>
+  <details>
+    <summary>The job needs a brewable plant</summary>
+    <p>Check that you selected the plant task. Fruit uses a different task. Check the plump helmet row again. Allowing cooking alone does not enable brewing.</p>
+  </details>
+  <details>
+    <summary>The job needs a container</summary>
+    <p>Check for an empty barrel or a watertight large pot. If all your barrels hold food, make one wooden barrel at a carpenter’s workshop using one log. Check that it remains available, then try one job again.</p>
+  </details>
+  <details>
+    <summary>I got only five drinks</summary>
+    <p>Check the size of the stack the brewer used. One mushroom produces five drinks. If the remaining two form a separate stack, they can produce ten more in another job. Have another empty container ready if the first still holds wine.</p>
+  </details>
+  <p class="brew-sources">Fortress mode · v53.18 · <a href="https://dwarffortresswiki.org/index.php/Labor">Kitchen permissions</a> · <a href="https://dwarffortresswiki.org/index.php/Still">Still tasks</a> · <a href="https://dwarffortresswiki.org/index.php/Brewer">Batch yield</a> · <a href="https://dwarffortresswiki.org/index.php/Barrel">Barrel materials</a></p>
+</section>
+<h2>Where are you stuck?</h2><p>At the wagon, try one small project before planning a whole floor. Follow a bed from the workshop to its final position. If the bed never gets made, check the order. If you have a finished bed, go back to the tutorial for placement and the dormitory.</p>
         <div class="cards"><a class="card" href="/beginner-guide/getting-started/"><h4>Getting Started</h4><p>Still looking at the map? Choose between the tutorial and your own site, then learn how to find the wagon.</p></a><a class="card" href="/beginner-guide/first-fortress-tutorial/"><h4>First Fortress Tutorial</h4><p>At the wagon? Dig a stair, shelter the supplies and set up a dormitory. Follow your first crop through to a drink.</p></a><a class="card" href="/beginner-guide/common-beginner-mistakes/"><h4>Common Beginner Mistakes</h4><p>Job cancelled? Check the brewing container, the workshop handling the order and the size of the batch.</p></a></div>
         <h2>More in this section</h2><ul><li><a href="/beginner-guide/beginner-layouts/">Beginner Fortress Layouts</a></li><li><a href="/beginner-guide/steam-vs-classic/">Steam vs Classic Version</a></li></ul>
         <p>Check the version and sources in each featured guide before applying it to your save. <a href="/contact/">Report a correction</a>.</p>
-      </section><div class="ad-slot ad-in-article" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" data-ad-format="auto" data-full-width-responsive="true"></ins></div></main>
+      </section></main>
       <aside class="right" id="rightNav" data-partial="/partials/sidebar-right.html"></aside>
     </div>
 

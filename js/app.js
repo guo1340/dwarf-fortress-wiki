@@ -29,12 +29,12 @@
   const icon = (name) => `<svg viewBox="0 0 100 100" aria-hidden="true"><path d="${icons[name] || icons.fortress}" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
   function adSlot(kind) {
-    if (route() === '/industry/steel-production' || D.infoPages[route().split('/')[1]]) return '';
+    if (route() === '/beginner-guide' || route() === '/industry/steel-production' || D.infoPages[route().split('/')[1]]) return '';
     const banner = kind === 'banner';
     return `<div class="ad-slot ad-${esc(kind)}" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;${banner ? 'width:100%;height:90px;' : ''}" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" ${banner ? '' : 'data-ad-format="auto"'} data-full-width-responsive="true"></ins></div>`;
   }
   function loadAds() {
-    if (!window.adsbygoogle) return;
+    if (route() === '/beginner-guide' || !window.adsbygoogle) return;
     document.querySelectorAll('.adsbygoogle:not([data-adsbygoogle-status])').forEach(() => {
       try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
     });

@@ -77,7 +77,7 @@
       "title": "Beginner Guide",
       "icon": "mug",
       "directory": {
-        "lead": "Choose your next step in Dwarf Fortress from the embark map, the starting wagon or a cancelled workshop job.",
+        "lead": "Fix a cancelled brewing job in Dwarf Fortress, then follow the beginner guides from embark to a sheltered workshop and a working dormitory.",
         "heading": "Where are you stuck?",
         "tip": "If you already see the wagon, start with the first stair.",
         "body": "At the wagon, try one small project before planning a whole floor. Follow a bed from the workshop to its final position. If the bed never gets made, check the order. If you have a finished bed, go back to the tutorial for placement and the dormitory.",
@@ -86,7 +86,7 @@
           "first-fortress-tutorial": "At the wagon? Dig a stair, shelter the supplies and set up a dormitory. Follow your first crop through to a drink.",
           "common-beginner-mistakes": "Job cancelled? Check the brewing container, the workshop handling the order and the size of the batch."
         },
-        "updated": "2026-12-18"
+        "updated": "2026-12-31"
       },
       "summary": "Steam setup, first fortress tutorials, starter layouts and beginner mistakes."
     },

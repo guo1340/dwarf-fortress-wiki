@@ -1,0 +1,24 @@
+.brew-check { margin-block: 20px 28px; }
+.brew-check ~ .cards .card h4 { padding-right: 24px; }
+.brew-check figure {
+  margin: 18px 0; padding: 14px;
+  background: var(--black); border: 1px solid var(--line-bright);
+}
+.brew-check figcaption { color: var(--gold); font-weight: 700; margin-bottom: 12px; }
+.brew-flow { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; gap: 9px; align-items: center; }
+.brew-flow div {
+  padding: 12px; background: var(--stone-2); border-top: 3px solid var(--bronze);
+  color: var(--muted); font-size: 14px; line-height: 1.6; align-self: stretch;
+}
+.brew-flow div:last-child { border-color: #99bc79; background: #232e21; }
+.brew-flow b { display: block; font-size: 16px; color: var(--text); }
+.brew-flow span { font-size: 18px; text-align: center; color: var(--gold); line-height: 1; }
+.brew-check details { margin: 8px 0; background: var(--panel-2); border: 1px solid var(--line); }
+.brew-check summary { cursor: pointer; min-height: 46px; padding: 12px; color: #f5cb80; font-weight: 700; }
+.brew-check summary:focus-visible { outline: 2px solid var(--gold); }
+.brew-check details p { margin: 0; padding: 0 12px 12px; }
+.brew-check .brew-sources { color: var(--muted); font-size: 14px; }
+.brew-check a { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 760px) {
+  .brew-flow { grid-template-columns: 1fr; gap: 6px; }
+}
