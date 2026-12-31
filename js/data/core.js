@@ -8,7 +8,7 @@
     "shortName": "Dwarf Fortress Wiki",
     "baseUrl": "https://dwarf-fortress.gamewikihub.com",
     "titleSuffix": "Dwarf Fortress Wiki",
-    "defaultDescription": "A practical Dwarf Fortress wiki for beginner guides, fortress design, industry chains, military systems, creatures, world generation, adventure mode, mods and DFHack.",
+    "defaultDescription": "Plan your first Dwarf Fortress dig, troubleshoot a stalled still and use the steel calculator to work out how much iron and fuel you need.",
     "defaultOgImage": "/assets/images/hero/homepage-hero.svg",
     "lastUpdated": "2026-06-02",
     "buildStatus": "Steam and Classic guidance; verify exact mechanics against your game version."
