@@ -142,3 +142,115 @@ function run() {
   console.log('Static prerender complete: ' + allRoutes.length + ' HTML files generated.');
 }
 run();
+
+// Include hand-picked next steps in the static article, even without JavaScript.
+function addFurtherReading() {
+  const links = {
+    "beginner-guide/first-fortress-tutorial/index.html": [
+      [
+        "https://dwarf-fortress.gamewikihub.com/beginner-guide/beginner-layouts/",
+        "Compare beginner fortress layouts"
+      ]
+    ],
+    "beginner-guide/getting-started/index.html": [
+      [
+        "https://dwarf-fortress.gamewikihub.com/",
+        "Browse all Dwarf Fortress guides"
+      ],
+      [
+        "https://dwarf-fortress.gamewikihub.com/beginner-guide/steam-vs-classic/",
+        "Choose between Steam and Classic"
+      ]
+    ],
+    "beginner-guide/steam-vs-classic/index.html": [
+      [
+        "https://dwarf-fortress.gamewikihub.com/updates/dev-diary-summaries/",
+        "See which Dwarf Fortress updates are playable"
+      ]
+    ],
+    "blueprints/megaproject-examples/index.html": [
+      [
+        "https://dwarf-fortress.gamewikihub.com/military/megaproject-defenses/",
+        "Plan defenses for a megaproject"
+      ]
+    ],
+    "creatures/titans/index.html": [
+      [
+        "https://dwarf-fortress.gamewikihub.com/creatures/dragons/",
+        "Prepare for a dragon attack"
+      ]
+    ],
+    "fortress/bedrooms-happiness/index.html": [
+      [
+        "https://dwarf-fortress.gamewikihub.com/fortress/nobility/",
+        "Review noble room requirements"
+      ]
+    ],
+    "fortress/hospitals/index.html": [
+      [
+        "https://dwarf-fortress.gamewikihub.com/creatures/werebeasts/",
+        "What to do after a werebeast bite"
+      ],
+      [
+        "https://dwarf-fortress.gamewikihub.com/industry/soap-industry/",
+        "Make soap for the hospital"
+      ]
+    ],
+    "guides/stop-tantrum-spirals/index.html": [
+      [
+        "https://dwarf-fortress.gamewikihub.com/fortress/justice-system/",
+        "Check the fortress justice system"
+      ]
+    ],
+    "industry/cloth-industry/index.html": [
+      [
+        "https://dwarf-fortress.gamewikihub.com/industry/leather-industry/",
+        "Set up leather production"
+      ]
+    ],
+    "industry/mining/index.html": [
+      [
+        "https://dwarf-fortress.gamewikihub.com/industry/stoneworking/",
+        "Turn mined stone into furniture"
+      ]
+    ],
+    "industry/steel-production/index.html": [
+      [
+        "https://dwarf-fortress.gamewikihub.com/about/",
+        "How the guide checks steel calculations"
+      ]
+    ],
+    "military/sieges/index.html": [
+      [
+        "https://dwarf-fortress.gamewikihub.com/creatures/necromancers/",
+        "Recognize a necromancer threat"
+      ]
+    ],
+    "military/squad-setup/index.html": [
+      [
+        "https://dwarf-fortress.gamewikihub.com/guides/best-military-setup/",
+        "Plan a beginner military squad"
+      ]
+    ],
+    "mods/performance-optimization/index.html": [
+      [
+        "https://dwarf-fortress.gamewikihub.com/guides/fps-optimization/",
+        "Diagnose a slow fortress"
+      ]
+    ]
+  };
+  const escapeText = text => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  for (const [name, items] of Object.entries(links)) {
+    const file = require('path').join(__dirname, name);
+    const doc = fs.readFileSync(file, 'utf8');
+    if (doc.split('</main>').length !== 2 || doc.includes('aria-label="Further reading"')) {
+      throw new Error('Unexpected article layout in ' + name);
+    }
+    const anchors = items.map(([url, label]) =>
+      '<a style="display:block;min-width:0;padding:.5rem 0;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.22em;color:inherit;font-size:1rem" href="' + url + '">' + escapeText(label) + '</a>'
+    ).join('');
+    const nav = '<nav aria-label="Further reading" style="display:flex;flex-wrap:wrap;align-items:center;gap:.55rem 1rem;margin:2.25rem 0 1.25rem;padding:1rem;border:1px solid currentColor;border-radius:.45rem;text-align:left;line-height:1.45"><strong style="font-size:.9rem">Further reading</strong>' + anchors + '</nav>';
+    fs.writeFileSync(file, doc.replace('</main>', () => nav + '\n</main>'));
+  }
+}
+addFurtherReading();
