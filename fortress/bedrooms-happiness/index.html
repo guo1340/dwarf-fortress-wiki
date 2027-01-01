@@ -42,11 +42,61 @@
         <div class="loading-bar" aria-hidden="true"><i></i></div>
       </div>
     </div>
-    <div data-partial="/partials/header.html"></div>
-    <div data-partial="/partials/engraving-bar.html"></div>
+    <div><!-- dfw:header -->
+<header class="site">
+  <a class="logo" href="/">
+    <span class="logo-mark">DF</span>
+    <span class="logo-text">DWARF FORTRESS<small>unofficial engineering archive</small></span>
+  </a>
+  <div class="search">
+    <input type="text" id="searchInput" placeholder="Search steel, taverns, sieges, aquifers..." autocomplete="off" aria-label="Search the wiki" />
+    <div class="search-results" id="searchResults"></div>
+  </div>
+  <nav class="top" aria-label="Primary">
+    <a href="/beginner-guide/">Beginner Guide</a>
+    <a href="/fortress/">Fortress</a>
+    <a href="/industry/">Industry</a>
+    <a href="/military/">Military</a>
+    <a href="/creatures/">Creatures</a>
+    <a href="/world/">World</a>
+    <a href="/adventure-mode/">Adventure Mode</a>
+    <a href="/mods/">Mods</a>
+    <a href="/guides/">Guides</a>
+    <a class="hub-link" href="https://gamewikihub.com/">GameWikiHub</a>
+  </nav>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">Menu</button>
+</header>
+<!-- /dfw:header --></div>
+    <div><!-- dfw:engraving-bar -->
+<div class="engraving-bar" aria-hidden="true">
+  <span>STRIKE THE EARTH - BREW BEFORE WINTER - ASSIGN A MANAGER - TRAIN THE MILITIA - RESPECT THE AQUIFER</span>
+  <span>STRIKE THE EARTH - BREW BEFORE WINTER - ASSIGN A MANAGER - TRAIN THE MILITIA - RESPECT THE AQUIFER</span>
+</div>
+<!-- /dfw:engraving-bar --></div>
 
     <div class="layout">
-      <aside class="left" id="leftNav" data-partial="/partials/sidebar-left.html"></aside>
+      <aside class="left" id="leftNav"><!-- dfw:sidebar-left -->
+<h3>Fortress Wings</h3>
+<ul>
+  <li><a href="/beginner-guide/" data-r="/beginner-guide"><span>BE</span>Beginner Guide</a></li>
+  <li><a href="/fortress/" data-r="/fortress"><span>FO</span>Fortress</a></li>
+  <li><a href="/industry/" data-r="/industry"><span>IN</span>Industry</a></li>
+  <li><a href="/military/" data-r="/military"><span>MI</span>Military</a></li>
+  <li><a href="/creatures/" data-r="/creatures"><span>CR</span>Creatures</a></li>
+  <li><a href="/world/" data-r="/world"><span>WO</span>World</a></li>
+  <li><a href="/adventure-mode/" data-r="/adventure-mode"><span>AD</span>Adventure Mode</a></li>
+  <li><a href="/mods/" data-r="/mods"><span>MO</span>Mods &amp; DFHack</a></li>
+  <li><a href="/guides/" data-r="/guides"><span>GU</span>Guides</a></li>
+  <li><a href="/blueprints/" data-r="/blueprints"><span>BL</span>Blueprints</a></li>
+  <li><a href="/updates/" data-r="/updates"><span>UP</span>Updates</a></li>
+</ul>
+<h3>Site Info</h3>
+<ul>
+  <li><a href="/about/" data-r="/about"><span>AB</span>About</a></li>
+  <li><a href="/privacy-policy/" data-r="/privacy-policy"><span>PP</span>Privacy Policy</a></li>
+  <li><a href="/contact/" data-r="/contact"><span>CT</span>Contact</a></li>
+</ul>
+<!-- /dfw:sidebar-left --></aside>
       <main id="main"><article class="page article"><div class="breadcrumb"><a href="/fortress/">Fortress</a> / Bedrooms and Happiness</div><h1>Bedrooms and Happiness</h1><p class="lead">Before digging another bedroom, check who owns the old one. A misplaced assignment can leave a dwarf without a room even when you have spare beds.</p><div class="info-grid"><div><section class="article-section"><h3>Find the missing room</h3><p>A bed sitting in a workshop cannot take a sleeper. Build the bed in place and draw a <strong>Bedroom</strong> zone around it. A dwarf without a bedroom can claim an unowned one by sleeping there. You can also choose the owner yourself.</p><p>When moving a resident, check the old room as well. Assigning a new bedroom can leave the previous one in the same dwarf’s name. Release the old assignment before cutting a fresh room for someone else.</p><p>For a sudden wave of migrants, designate a <strong>Dormitory</strong> over a group of spare beds while you prepare private rooms. It offers shared sleeping space, but a dwarf can still have a bad thought about lacking a proper room.</p></section><section class="article-section"><h3>Dig four rooms off one hallway</h3><p>Each room below has a two-by-two interior. The two open rows in the middle form a hall running left to right. Each door opens onto that hall.</p><pre class="layout-plan" aria-label="Four two-by-two bedrooms with individual doors on a central hallway">#######
 #BC#BC#
 #H.#H.#
@@ -58,14 +108,43 @@
 #BC#BC#
 #######</pre><p><strong>#</strong> is wall, <strong>.</strong> is open floor and <strong>D</strong> is a door. Place a bed at <strong>B</strong>. Save <strong>C</strong> for a cabinet to hold clothes and <strong>H</strong> for a chest to hold other belongings.</p><p>Build four beds and four doors first. Select <strong>Bedroom</strong>, switch to <strong>Multi</strong> and drag over the block. Check for four separate zones. If one is missing, look for an open gap in its walls, a missing door or a bed that never got built.</p></section><section class="article-section"><h3>Count households and check the result</h3><p>Four single adults can each have a room here. A married couple can share one room and bed. If that couple joins the four singles, you need five rooms for six adults. Add one room or check for an unused assignment elsewhere.</p><p>A good bedroom can give a pleasant thought after sleep. Check the resident’s thoughts to see how they reacted. If the problem is room quality, look for a red <strong>Overlapping</strong> label before placing better furniture. Rooms can share a wall, but overlapping floor space can wipe out their value.</p><p>For a noble, compare the bedroom and furniture shown in the nobles menu with what the position requires. The compact design above is a starting point for ordinary residents.</p></section><nav class="related" aria-label="Related guides"><h3>Related Guides</h3><div class="related-grid"><a href="/fortress/fortress-design/">Connect bedrooms to the stair</a><a href="/fortress/hospitals/">Keep patient beds separate</a><a href="/fortress/tavern-systems/">Tavern Systems</a><a href="/fortress/temple-systems/">Temple Systems</a><a href="/fortress/libraries/">Libraries</a></div></nav><aside class="source-notes"><b>Sources and scope</b><div class="src-meta"><span>Fortress mode, unmodded PC, 53.17. Example for civilian households. The four-room plan assumes ordinary adults. Personal reactions can differ.</span> <span>Updated <time datetime="2026-12-17">2026-12-17</time></span></div><ul><li><a href="https://dwarffortresswiki.org/index.php/Bedroom">Bedroom · placement, ownership and sharing</a></li><li><a href="https://dwarffortresswiki.org/index.php/Zone">Zone · Multi, furniture, room value and overlapping floors</a></li><li><a href="https://dwarffortresswiki.org/index.php/Dormitory">Dormitory · temporary shared sleeping space</a></li><li><a href="https://dwarffortresswiki.org/index.php/Thought">Thought · sleeping conditions and room quality</a></li><li><a href="https://dwarffortresswiki.org/index.php/Bed">Bed · building and sleeping</a></li><li><a href="https://dwarffortresswiki.org/index.php/Noble">Noble · required rooms and furniture</a></li><li><a href="https://www.bay12games.com/dwarves/">Bay 12 Games · release notes for 53.17</a></li></ul><a href="/contact/">Report a correction</a></aside></div><aside class="infobox"><div class="infobox-head">Requirements</div><dl><dt>01</dt><dd>A placed bed</dd><dt>02</dt><dd>A Bedroom zone</dd><dt>03</dt><dd>Doors for this plan</dd><dt>04</dt><dd>Room ownership</dd><dt>05</dt><dd>Furniture for storage</dd></dl></aside></div></article><div class="ad-slot ad-in-article" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" data-ad-format="auto" data-full-width-responsive="true"></ins></div><nav aria-label="Further reading" style="display:flex;flex-wrap:wrap;align-items:center;gap:.55rem 1rem;margin:2.25rem 0 1.25rem;padding:1rem;border:1px solid currentColor;border-radius:.45rem;text-align:left;line-height:1.45"><strong style="font-size:.9rem">Further reading</strong><a style="display:block;min-width:0;padding:.5rem 0;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.22em;color:inherit;font-size:1rem" href="https://dwarf-fortress.gamewikihub.com/fortress/nobility/">Review noble room requirements</a></nav>
 </main>
-      <aside class="right" id="rightNav" data-partial="/partials/sidebar-right.html"></aside>
+      <aside class="right" id="rightNav"><!-- dfw:sidebar-right -->
+<h3>Featured Guides</h3>
+<ul>
+  <li><a href="/beginner-guide/first-fortress-tutorial/"><span>01</span>First Fortress Tutorial</a></li>
+  <li><a href="/industry/steel-production/"><span>02</span>Steel Calculator</a></li>
+  <li><a href="/guides/best-fortress-layouts/"><span>03</span>Best Fortress Layouts</a></li>
+  <li><a href="/guides/survive-first-winter/"><span>04</span>Survive First Winter</a></li>
+  <li><a href="/military/squad-setup/"><span>05</span>Military Guide</a></li>
+  <li><a href="/world/aquifers/"><span>06</span>Aquifer Guide</a></li>
+  <li><a href="/mods/dfhack-commands/"><span>07</span>Best DFHack Commands</a></li>
+</ul>
+<h3>Overseer Note</h3>
+<p class="overseer-note" id="overseerTip">Set aside ordinary iron before you order pig iron.</p>
+<!-- /dfw:sidebar-right --></aside>
     </div>
 
-    <div data-partial="/partials/footer.html"><footer class="site"><nav class="footer-links" aria-label="Site information"><a href="/privacy-policy/">Privacy Policy</a></nav></footer></div>
+    <div><!-- dfw:footer -->
+<footer class="site">
+  <p class="footer-tagline">A fortress survives by systems, not luck.</p>
+  <nav class="footer-links" aria-label="External resources">
+    <a href="https://www.bay12games.com/dwarves/" target="_blank" rel="noopener noreferrer">Bay 12 Games</a>
+    <a href="https://store.steampowered.com/app/975370/Dwarf_Fortress/" target="_blank" rel="noopener noreferrer">Steam</a>
+    <a href="https://dwarffortresswiki.org/" target="_blank" rel="noopener noreferrer">Community Wiki</a>
+    <a href="https://gamewikihub.com/">GameWikiHub</a>
+    <a href="/updates/">Updates</a>
+  </nav>
+  <nav class="footer-links" aria-label="Site information">
+    <a href="/about/">About</a>
+    <a href="/privacy-policy/">Privacy Policy</a>
+    <a href="/contact/">Contact</a>
+  </nav>
+  <p>Unofficial fan wiki. Dwarf Fortress is owned by Bay 12 Games. GameWikiHub &copy; 2026.</p>
+</footer>
+<!-- /dfw:footer --></div>
 
     <script src="/js/data.js"></script>
     <script src="/js/meta.js"></script>
-    <script src="/js/partials.js"></script>
     <script src="/js/app.js"></script>
   </body>
 </html>

@@ -42,20 +42,99 @@
         <div class="loading-bar" aria-hidden="true"><i></i></div>
       </div>
     </div>
-    <div data-partial="/partials/header.html"></div>
-    <div data-partial="/partials/engraving-bar.html"></div>
+    <div><!-- dfw:header -->
+<header class="site">
+  <a class="logo" href="/">
+    <span class="logo-mark">DF</span>
+    <span class="logo-text">DWARF FORTRESS<small>unofficial engineering archive</small></span>
+  </a>
+  <div class="search">
+    <input type="text" id="searchInput" placeholder="Search steel, taverns, sieges, aquifers..." autocomplete="off" aria-label="Search the wiki" />
+    <div class="search-results" id="searchResults"></div>
+  </div>
+  <nav class="top" aria-label="Primary">
+    <a href="/beginner-guide/">Beginner Guide</a>
+    <a href="/fortress/">Fortress</a>
+    <a href="/industry/">Industry</a>
+    <a href="/military/">Military</a>
+    <a href="/creatures/">Creatures</a>
+    <a href="/world/">World</a>
+    <a href="/adventure-mode/">Adventure Mode</a>
+    <a href="/mods/">Mods</a>
+    <a href="/guides/">Guides</a>
+    <a class="hub-link" href="https://gamewikihub.com/">GameWikiHub</a>
+  </nav>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">Menu</button>
+</header>
+<!-- /dfw:header --></div>
+    <div><!-- dfw:engraving-bar -->
+<div class="engraving-bar" aria-hidden="true">
+  <span>STRIKE THE EARTH - BREW BEFORE WINTER - ASSIGN A MANAGER - TRAIN THE MILITIA - RESPECT THE AQUIFER</span>
+  <span>STRIKE THE EARTH - BREW BEFORE WINTER - ASSIGN A MANAGER - TRAIN THE MILITIA - RESPECT THE AQUIFER</span>
+</div>
+<!-- /dfw:engraving-bar --></div>
 
     <div class="layout">
-      <aside class="left" id="leftNav" data-partial="/partials/sidebar-left.html"></aside>
+      <aside class="left" id="leftNav"><!-- dfw:sidebar-left -->
+<h3>Fortress Wings</h3>
+<ul>
+  <li><a href="/beginner-guide/" data-r="/beginner-guide"><span>BE</span>Beginner Guide</a></li>
+  <li><a href="/fortress/" data-r="/fortress"><span>FO</span>Fortress</a></li>
+  <li><a href="/industry/" data-r="/industry"><span>IN</span>Industry</a></li>
+  <li><a href="/military/" data-r="/military"><span>MI</span>Military</a></li>
+  <li><a href="/creatures/" data-r="/creatures"><span>CR</span>Creatures</a></li>
+  <li><a href="/world/" data-r="/world"><span>WO</span>World</a></li>
+  <li><a href="/adventure-mode/" data-r="/adventure-mode"><span>AD</span>Adventure Mode</a></li>
+  <li><a href="/mods/" data-r="/mods"><span>MO</span>Mods &amp; DFHack</a></li>
+  <li><a href="/guides/" data-r="/guides"><span>GU</span>Guides</a></li>
+  <li><a href="/blueprints/" data-r="/blueprints"><span>BL</span>Blueprints</a></li>
+  <li><a href="/updates/" data-r="/updates"><span>UP</span>Updates</a></li>
+</ul>
+<h3>Site Info</h3>
+<ul>
+  <li><a href="/about/" data-r="/about"><span>AB</span>About</a></li>
+  <li><a href="/privacy-policy/" data-r="/privacy-policy"><span>PP</span>Privacy Policy</a></li>
+  <li><a href="/contact/" data-r="/contact"><span>CT</span>Contact</a></li>
+</ul>
+<!-- /dfw:sidebar-left --></aside>
       <main id="main"><article class="page article"><div class="breadcrumb"><a href="/guides/">Guides</a> / Water Engineering Guide</div><h1>Water Engineering Guide</h1><p class="lead">For an indoor well, trace the bucket’s path down and the highest possible water path back up. Then give the reservoir separate controls for filling and draining.</p><div class="info-grid"><div><section class="article-section"><h3>Start at the bucket</h3><p>Pick an open shaft beside a walkable floor. Channeling removes the floor and can leave a ramp below, so inspect the lower level before cutting through. A well needs a block, bucket, mechanism and rope or chain. Leave a clear vertical line to water at least 3/7 deep. A grate in that line blocks the bucket. Even a working well cannot make salt water fresh.</p></section><section class="article-section"><h3>Trace the return path</h3><p>A pipe that dips below a corridor and rises under the well can carry water back up under pressure. Check for a dam upstream of the outlet or a pump feeding the pipe. A pump can drive water up to its discharge level. The community pressure guide describes a diagonal-only connection that breaks pressure transmission. Water can still spread through the gap. Test it in an isolated basin before relying on it in your save.</p></section><section class="article-section"><h3>Budget seven mechanisms</h3><p>For one intake and one drain, install two floodgates on dry, flat floors with walls at the sides. Give each its own lever. Each control uses one mechanism for the lever and two for its link. The pair costs six mechanisms, plus one in the well. Test both gates dry and route the drain to a lower basin away from occupied rooms.</p></section><section class="article-section"><h3>If the water keeps rising</h3><p>Check the intake tile before sending anyone below. Gates take time to respond, and a loose stone can keep one open. A limited drain basin can fill while the supply keeps running. Verify that inflow has stopped before treating the reservoir as safe for maintenance.</p></section><nav class="related" aria-label="Related guides"><h3>Related Guides</h3><div class="related-grid"><a href="/world/aquifers/">Plan around an aquifer</a><a href="/fortress/hospitals/">Supply a hospital</a><a href="/guides/lava-engineering/">Compare magma flow</a><a href="/guides/stop-tantrum-spirals/">How to Stop Tantrum Spirals</a><a href="/guides/best-fortress-layouts/">Best Fortress Layouts</a></div></nav><aside class="source-notes"><b>Sources and scope</b><div class="src-meta"><span>Unmodded Fortress mode on PC. Community documentation for 53.17. Examples are planning advice.</span> <span>Updated <time datetime="2026-12-21">2026-12-21</time></span></div><ul><li><a href="https://dwarffortresswiki.org/index.php/Well">Bucket clearance, depth, water quality and parts</a></li><li><a href="https://dwarffortresswiki.org/index.php/Channel">Which floors and ramps a channel changes</a></li><li><a href="https://dwarffortresswiki.org/index.php/Pressure">U-bends and pump discharge</a></li><li><a href="https://dwarffortresswiki.org/index.php/Water">Diagonal flow, renewable sources and vertical drainage</a></li><li><a href="https://dwarffortresswiki.org/index.php/Floodgate">Installation, delay and item jams</a></li><li><a href="https://dwarffortresswiki.org/index.php/Lever">Mechanisms for each independent control</a></li></ul><a href="/contact/">Report a correction</a></aside></div><aside class="infobox"><div class="infobox-head">Requirements</div><dl><dt>01</dt><dd>Start at the bucket</dd><dt>02</dt><dd>Trace the return path</dd><dt>03</dt><dd>Budget seven mechanisms</dd><dt>04</dt><dd>If the water keeps rising</dd></dl></aside></div></article><div class="ad-slot ad-in-article" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" data-ad-format="auto" data-full-width-responsive="true"></ins></div></main>
-      <aside class="right" id="rightNav" data-partial="/partials/sidebar-right.html"></aside>
+      <aside class="right" id="rightNav"><!-- dfw:sidebar-right -->
+<h3>Featured Guides</h3>
+<ul>
+  <li><a href="/beginner-guide/first-fortress-tutorial/"><span>01</span>First Fortress Tutorial</a></li>
+  <li><a href="/industry/steel-production/"><span>02</span>Steel Calculator</a></li>
+  <li><a href="/guides/best-fortress-layouts/"><span>03</span>Best Fortress Layouts</a></li>
+  <li><a href="/guides/survive-first-winter/"><span>04</span>Survive First Winter</a></li>
+  <li><a href="/military/squad-setup/"><span>05</span>Military Guide</a></li>
+  <li><a href="/world/aquifers/"><span>06</span>Aquifer Guide</a></li>
+  <li><a href="/mods/dfhack-commands/"><span>07</span>Best DFHack Commands</a></li>
+</ul>
+<h3>Overseer Note</h3>
+<p class="overseer-note" id="overseerTip">Set aside ordinary iron before you order pig iron.</p>
+<!-- /dfw:sidebar-right --></aside>
     </div>
 
-    <div data-partial="/partials/footer.html"><footer class="site"><nav class="footer-links" aria-label="Site information"><a href="/privacy-policy/">Privacy Policy</a></nav></footer></div>
+    <div><!-- dfw:footer -->
+<footer class="site">
+  <p class="footer-tagline">A fortress survives by systems, not luck.</p>
+  <nav class="footer-links" aria-label="External resources">
+    <a href="https://www.bay12games.com/dwarves/" target="_blank" rel="noopener noreferrer">Bay 12 Games</a>
+    <a href="https://store.steampowered.com/app/975370/Dwarf_Fortress/" target="_blank" rel="noopener noreferrer">Steam</a>
+    <a href="https://dwarffortresswiki.org/" target="_blank" rel="noopener noreferrer">Community Wiki</a>
+    <a href="https://gamewikihub.com/">GameWikiHub</a>
+    <a href="/updates/">Updates</a>
+  </nav>
+  <nav class="footer-links" aria-label="Site information">
+    <a href="/about/">About</a>
+    <a href="/privacy-policy/">Privacy Policy</a>
+    <a href="/contact/">Contact</a>
+  </nav>
+  <p>Unofficial fan wiki. Dwarf Fortress is owned by Bay 12 Games. GameWikiHub &copy; 2026.</p>
+</footer>
+<!-- /dfw:footer --></div>
 
     <script src="/js/data.js"></script>
     <script src="/js/meta.js"></script>
-    <script src="/js/partials.js"></script>
     <script src="/js/app.js"></script>
   </body>
 </html>

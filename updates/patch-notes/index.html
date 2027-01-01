@@ -42,20 +42,99 @@
         <div class="loading-bar" aria-hidden="true"><i></i></div>
       </div>
     </div>
-    <div data-partial="/partials/header.html"></div>
-    <div data-partial="/partials/engraving-bar.html"></div>
+    <div><!-- dfw:header -->
+<header class="site">
+  <a class="logo" href="/">
+    <span class="logo-mark">DF</span>
+    <span class="logo-text">DWARF FORTRESS<small>unofficial engineering archive</small></span>
+  </a>
+  <div class="search">
+    <input type="text" id="searchInput" placeholder="Search steel, taverns, sieges, aquifers..." autocomplete="off" aria-label="Search the wiki" />
+    <div class="search-results" id="searchResults"></div>
+  </div>
+  <nav class="top" aria-label="Primary">
+    <a href="/beginner-guide/">Beginner Guide</a>
+    <a href="/fortress/">Fortress</a>
+    <a href="/industry/">Industry</a>
+    <a href="/military/">Military</a>
+    <a href="/creatures/">Creatures</a>
+    <a href="/world/">World</a>
+    <a href="/adventure-mode/">Adventure Mode</a>
+    <a href="/mods/">Mods</a>
+    <a href="/guides/">Guides</a>
+    <a class="hub-link" href="https://gamewikihub.com/">GameWikiHub</a>
+  </nav>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">Menu</button>
+</header>
+<!-- /dfw:header --></div>
+    <div><!-- dfw:engraving-bar -->
+<div class="engraving-bar" aria-hidden="true">
+  <span>STRIKE THE EARTH - BREW BEFORE WINTER - ASSIGN A MANAGER - TRAIN THE MILITIA - RESPECT THE AQUIFER</span>
+  <span>STRIKE THE EARTH - BREW BEFORE WINTER - ASSIGN A MANAGER - TRAIN THE MILITIA - RESPECT THE AQUIFER</span>
+</div>
+<!-- /dfw:engraving-bar --></div>
 
     <div class="layout">
-      <aside class="left" id="leftNav" data-partial="/partials/sidebar-left.html"></aside>
+      <aside class="left" id="leftNav"><!-- dfw:sidebar-left -->
+<h3>Fortress Wings</h3>
+<ul>
+  <li><a href="/beginner-guide/" data-r="/beginner-guide"><span>BE</span>Beginner Guide</a></li>
+  <li><a href="/fortress/" data-r="/fortress"><span>FO</span>Fortress</a></li>
+  <li><a href="/industry/" data-r="/industry"><span>IN</span>Industry</a></li>
+  <li><a href="/military/" data-r="/military"><span>MI</span>Military</a></li>
+  <li><a href="/creatures/" data-r="/creatures"><span>CR</span>Creatures</a></li>
+  <li><a href="/world/" data-r="/world"><span>WO</span>World</a></li>
+  <li><a href="/adventure-mode/" data-r="/adventure-mode"><span>AD</span>Adventure Mode</a></li>
+  <li><a href="/mods/" data-r="/mods"><span>MO</span>Mods &amp; DFHack</a></li>
+  <li><a href="/guides/" data-r="/guides"><span>GU</span>Guides</a></li>
+  <li><a href="/blueprints/" data-r="/blueprints"><span>BL</span>Blueprints</a></li>
+  <li><a href="/updates/" data-r="/updates"><span>UP</span>Updates</a></li>
+</ul>
+<h3>Site Info</h3>
+<ul>
+  <li><a href="/about/" data-r="/about"><span>AB</span>About</a></li>
+  <li><a href="/privacy-policy/" data-r="/privacy-policy"><span>PP</span>Privacy Policy</a></li>
+  <li><a href="/contact/" data-r="/contact"><span>CT</span>Contact</a></li>
+</ul>
+<!-- /dfw:sidebar-left --></aside>
       <main id="main"><article class="page article"><div class="breadcrumb"><a href="/updates/">Updates</a> / Patch Notes for Dwarf Fortress 53.15–53.17</div><h1>Patch Notes for Dwarf Fortress 53.15–53.17</h1><p class="lead">Which changes need a new world? Check extinct animal settings, tavern behavior and mining sounds before you abandon an existing fortress.</p><div class="info-grid"><div><section class="article-section"><h3>June 25, 2026 · 53.15 and new worlds</h3><p><strong>Generate a new world for the 100 added extinct animals and their animal people.</strong> Starting another fortress in a world you made before 53.15 leaves you with the old wildlife. For a graphics change alone, keep your save. Bay 12 expected existing animal people to show held equipment and some clothing in older worlds.</p><p>During generation, decide what kind of encounter you want. The five settings let you keep the animals extinct, restrict them to isolated areas, put them in untamed wilds, spread them throughout the wilderness or allow most civilizations to domesticate them.</p><p>Suppose you generated a world after the update but chose to keep the animals extinct. Check that choice before you spend another evening searching new embark sites. To change the wildlife for your next game, generate a separate world with the setting you want.</p></section><section class="article-section"><h3>August 5, 2026 · 53.16 and tavern deaths</h3><p>This patch addressed a patron ordering from every keeper in the tavern and drinking the entire round. A drunk patron can also decide to stop ordering, and a keeper can refuse service. Both decisions depend on personality.</p><p>If trouble continues, check the build and follow a single patron through a busy visit. Record which keepers serve that patron. A death on its own tells you little about whether the old ordering bug has returned. If you try fewer keepers, leave the room layout alone so you can compare the two visits.</p></section><section class="article-section"><h3>November 9, 2026 · 53.17 and mining sounds</h3><p>Fortress mode places mining sounds near the active dig site. Rock muffles the work, and a breakthrough into water can sound different from one into a cavern. Pause when the sound changes and inspect the exposed tile before extending the dig.</p><p>If the buttons are louder than the pickaxes, lower the interface volume separately in the options menu. Then move the view from the surface down to the active mine. Keep the other volume settings fixed so you can hear the surface ambience fade as you descend.</p></section><nav class="related" aria-label="Related guides"><h3>Related Guides</h3><div class="related-grid"><a href="/industry/mining/">Mining</a><a href="/fortress/tavern-systems/">Taverns</a><a href="/world/world-generation/">World generation</a><a href="/updates/dev-diary-summaries/">Dev Diary Summaries for Returning Overseers</a></div></nav><aside class="source-notes"><b>Developer sources</b><div class="src-meta">Guide updated <time datetime="2026-12-28">2026-12-28</time></div><ul><li><a href="https://www.bay12games.com/dwarves/">Bay 12 Games · Development log and dated change lists</a></li><li><a href="https://www.bay12games.com/dwarves/older_versions.html">Bay 12 Games · Classic versions and release dates</a></li><li><a href="https://steamcommunity.com/games/975370/announcements/detail/701020331235606548">Dwarf Fortress · 53.15 dinosaur update</a></li><li><a href="https://steamcommunity.com/games/975370/announcements/detail/676253720257759385">Dwarf Fortress · 53.16 anniversary update</a></li><li><a href="https://steamcommunity.com/games/975370/announcements/detail/711165499190280952">Dwarf Fortress · 53.17 audio update</a></li></ul><a href="https://gamewikihub.com/news/#dwarf-fortress">More Dwarf Fortress news on GameWikiHub</a></aside></div><aside class="infobox"><div class="infobox-head">Versions</div><dl><dt>01</dt><dd>53.17 audio</dd><dt>02</dt><dd>53.16 taverns</dd><dt>03</dt><dd>53.15 wildlife</dd></dl></aside></div></article><div class="ad-slot ad-in-article" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" data-ad-format="auto" data-full-width-responsive="true"></ins></div></main>
-      <aside class="right" id="rightNav" data-partial="/partials/sidebar-right.html"></aside>
+      <aside class="right" id="rightNav"><!-- dfw:sidebar-right -->
+<h3>Featured Guides</h3>
+<ul>
+  <li><a href="/beginner-guide/first-fortress-tutorial/"><span>01</span>First Fortress Tutorial</a></li>
+  <li><a href="/industry/steel-production/"><span>02</span>Steel Calculator</a></li>
+  <li><a href="/guides/best-fortress-layouts/"><span>03</span>Best Fortress Layouts</a></li>
+  <li><a href="/guides/survive-first-winter/"><span>04</span>Survive First Winter</a></li>
+  <li><a href="/military/squad-setup/"><span>05</span>Military Guide</a></li>
+  <li><a href="/world/aquifers/"><span>06</span>Aquifer Guide</a></li>
+  <li><a href="/mods/dfhack-commands/"><span>07</span>Best DFHack Commands</a></li>
+</ul>
+<h3>Overseer Note</h3>
+<p class="overseer-note" id="overseerTip">Set aside ordinary iron before you order pig iron.</p>
+<!-- /dfw:sidebar-right --></aside>
     </div>
 
-    <div data-partial="/partials/footer.html"><footer class="site"><nav class="footer-links" aria-label="Site information"><a href="/privacy-policy/">Privacy Policy</a></nav></footer></div>
+    <div><!-- dfw:footer -->
+<footer class="site">
+  <p class="footer-tagline">A fortress survives by systems, not luck.</p>
+  <nav class="footer-links" aria-label="External resources">
+    <a href="https://www.bay12games.com/dwarves/" target="_blank" rel="noopener noreferrer">Bay 12 Games</a>
+    <a href="https://store.steampowered.com/app/975370/Dwarf_Fortress/" target="_blank" rel="noopener noreferrer">Steam</a>
+    <a href="https://dwarffortresswiki.org/" target="_blank" rel="noopener noreferrer">Community Wiki</a>
+    <a href="https://gamewikihub.com/">GameWikiHub</a>
+    <a href="/updates/">Updates</a>
+  </nav>
+  <nav class="footer-links" aria-label="Site information">
+    <a href="/about/">About</a>
+    <a href="/privacy-policy/">Privacy Policy</a>
+    <a href="/contact/">Contact</a>
+  </nav>
+  <p>Unofficial fan wiki. Dwarf Fortress is owned by Bay 12 Games. GameWikiHub &copy; 2026.</p>
+</footer>
+<!-- /dfw:footer --></div>
 
     <script src="/js/data.js"></script>
     <script src="/js/meta.js"></script>
-    <script src="/js/partials.js"></script>
     <script src="/js/app.js"></script>
   </body>
 </html>

@@ -42,20 +42,99 @@
         <div class="loading-bar" aria-hidden="true"><i></i></div>
       </div>
     </div>
-    <div data-partial="/partials/header.html"></div>
-    <div data-partial="/partials/engraving-bar.html"></div>
+    <div><!-- dfw:header -->
+<header class="site">
+  <a class="logo" href="/">
+    <span class="logo-mark">DF</span>
+    <span class="logo-text">DWARF FORTRESS<small>unofficial engineering archive</small></span>
+  </a>
+  <div class="search">
+    <input type="text" id="searchInput" placeholder="Search steel, taverns, sieges, aquifers..." autocomplete="off" aria-label="Search the wiki" />
+    <div class="search-results" id="searchResults"></div>
+  </div>
+  <nav class="top" aria-label="Primary">
+    <a href="/beginner-guide/">Beginner Guide</a>
+    <a href="/fortress/">Fortress</a>
+    <a href="/industry/">Industry</a>
+    <a href="/military/">Military</a>
+    <a href="/creatures/">Creatures</a>
+    <a href="/world/">World</a>
+    <a href="/adventure-mode/">Adventure Mode</a>
+    <a href="/mods/">Mods</a>
+    <a href="/guides/">Guides</a>
+    <a class="hub-link" href="https://gamewikihub.com/">GameWikiHub</a>
+  </nav>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">Menu</button>
+</header>
+<!-- /dfw:header --></div>
+    <div><!-- dfw:engraving-bar -->
+<div class="engraving-bar" aria-hidden="true">
+  <span>STRIKE THE EARTH - BREW BEFORE WINTER - ASSIGN A MANAGER - TRAIN THE MILITIA - RESPECT THE AQUIFER</span>
+  <span>STRIKE THE EARTH - BREW BEFORE WINTER - ASSIGN A MANAGER - TRAIN THE MILITIA - RESPECT THE AQUIFER</span>
+</div>
+<!-- /dfw:engraving-bar --></div>
 
     <div class="layout">
-      <aside class="left" id="leftNav" data-partial="/partials/sidebar-left.html"></aside>
+      <aside class="left" id="leftNav"><!-- dfw:sidebar-left -->
+<h3>Fortress Wings</h3>
+<ul>
+  <li><a href="/beginner-guide/" data-r="/beginner-guide"><span>BE</span>Beginner Guide</a></li>
+  <li><a href="/fortress/" data-r="/fortress"><span>FO</span>Fortress</a></li>
+  <li><a href="/industry/" data-r="/industry"><span>IN</span>Industry</a></li>
+  <li><a href="/military/" data-r="/military"><span>MI</span>Military</a></li>
+  <li><a href="/creatures/" data-r="/creatures"><span>CR</span>Creatures</a></li>
+  <li><a href="/world/" data-r="/world"><span>WO</span>World</a></li>
+  <li><a href="/adventure-mode/" data-r="/adventure-mode"><span>AD</span>Adventure Mode</a></li>
+  <li><a href="/mods/" data-r="/mods"><span>MO</span>Mods &amp; DFHack</a></li>
+  <li><a href="/guides/" data-r="/guides"><span>GU</span>Guides</a></li>
+  <li><a href="/blueprints/" data-r="/blueprints"><span>BL</span>Blueprints</a></li>
+  <li><a href="/updates/" data-r="/updates"><span>UP</span>Updates</a></li>
+</ul>
+<h3>Site Info</h3>
+<ul>
+  <li><a href="/about/" data-r="/about"><span>AB</span>About</a></li>
+  <li><a href="/privacy-policy/" data-r="/privacy-policy"><span>PP</span>Privacy Policy</a></li>
+  <li><a href="/contact/" data-r="/contact"><span>CT</span>Contact</a></li>
+</ul>
+<!-- /dfw:sidebar-left --></aside>
       <main id="main"><article class="page article"><div class="breadcrumb"><a href="/mods/">Mods &amp; DFHack</a> / DFHack Installation</div><h1>DFHack Installation</h1><p class="lead">Install DFHack for Dwarf Fortress 53.17 on Windows. Choose Steam or a manual ZIP, then test the launcher before opening a save.</p><div class="info-grid"><div><section class="article-section"><h3>Match the release before opening a save</h3><p>Close the game and keep a separate copy of any saves you care about. For Dwarf Fortress <strong>53.17</strong>, the matching DFHack release covered here is <strong>53.17-r2</strong>. The release supports Steam, Itch and Classic. The <code>r2</code> identifies the DFHack revision.</p><p>If your game has moved past 53.17, stop here and look for a release that supports your version. An older DFHack build cannot support a newer game release. Choose one installation method below.</p></section><section class="article-section"><h3>Start the Steam app once</h3><p>For a Steam copy of the game, install the separate <strong>DFHack</strong> app from the Steam store. Looking through Workshop subscriptions will miss it. Start DFHack itself from your library once so it can install into the game folder. After that, launching either app can start the game with DFHack.</p><p>For example, if both apps show as installed but you have only opened Dwarf Fortress, close the game and launch DFHack before trying any manual file changes.</p></section><section class="article-section"><h3>Check the folder level for a manual install</h3><p>On the GitHub release page linked below, expand <strong>Assets</strong> and choose the Windows 64-bit release ZIP. Skip the source code archives. Extract the package and copy all its contents into the Dwarf Fortress folder that already contains <code>data</code>.</p><p>Check the result from that folder. You should see <code>data</code> and <code>hack</code> side by side. If you have to enter another folder to find <code>hack</code>, you copied the wrapper folder. Check the extraction location before trying again.</p></section><section class="article-section"><h3>Test at the title screen</h3><p>Open the game and press <strong>Ctrl+Shift+D</strong> or the backtick key. If the launcher appears, type <code>gui/launcher</code>. Look for the help text in the lower panel, then press Esc. This checks the interface without loading your fortress.</p><p>Once the fortress is open, try <a href="/mods/dfhack-commands/">finding a location by name</a>. If the launcher works but play feels slower, <a href="/mods/performance-optimization/">compare the two FPS readings</a> before changing any settings.</p></section><nav class="related" aria-label="Related guides"><h3>Related Guides</h3><div class="related-grid"><a href="/mods/dfhack-commands/">Find a room with DFHack</a><a href="/mods/performance-optimization/">Read the FPS counter</a><a href="/guides/best-embark-locations/">Choose a first embark site</a><a href="/guides/best-fortress-layouts/">Plan a fortress layout</a><a href="/fortress/hospitals/">Check the hospital setup</a></div></nav><aside class="source-notes"><b>Sources and scope</b><div class="src-meta"><span>Dwarf Fortress 53.17 with DFHack 53.17-r2 on 64-bit Windows. Steam app for a Steam copy or manual installation.</span> <span>Updated <time datetime="2026-12-17">2026-12-17</time></span></div><ul><li><a href="https://docs.dfhack.org/en/53.17-r2/docs/Installing.html">DFHack version matching and archive installation</a></li><li><a href="https://store.steampowered.com/app/2346660/DFHack">DFHack on Steam and the first launch</a></li><li><a href="https://docs.dfhack.org/en/53.17-r2/docs/tools/gui/launcher.html">DFHack launcher shortcuts and help preview</a></li><li><a href="https://github.com/DFHack/dfhack/releases/tag/53.17-r2">DFHack 53.17-r2 release and supported editions</a></li><li><a href="https://www.bay12games.com/dwarves/">Bay 12 Games — 53.17 release</a></li></ul><a href="/contact/">Report a correction</a></aside></div><aside class="infobox"><div class="infobox-head">Requirements</div><dl><dt>01</dt><dd>64-bit Windows</dd><dt>02</dt><dd>Dwarf Fortress 53.17</dd><dt>03</dt><dd>DFHack 53.17-r2</dd><dt>04</dt><dd>A separate save backup</dd></dl></aside></div></article><div class="ad-slot ad-in-article" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" data-ad-format="auto" data-full-width-responsive="true"></ins></div></main>
-      <aside class="right" id="rightNav" data-partial="/partials/sidebar-right.html"></aside>
+      <aside class="right" id="rightNav"><!-- dfw:sidebar-right -->
+<h3>Featured Guides</h3>
+<ul>
+  <li><a href="/beginner-guide/first-fortress-tutorial/"><span>01</span>First Fortress Tutorial</a></li>
+  <li><a href="/industry/steel-production/"><span>02</span>Steel Calculator</a></li>
+  <li><a href="/guides/best-fortress-layouts/"><span>03</span>Best Fortress Layouts</a></li>
+  <li><a href="/guides/survive-first-winter/"><span>04</span>Survive First Winter</a></li>
+  <li><a href="/military/squad-setup/"><span>05</span>Military Guide</a></li>
+  <li><a href="/world/aquifers/"><span>06</span>Aquifer Guide</a></li>
+  <li><a href="/mods/dfhack-commands/"><span>07</span>Best DFHack Commands</a></li>
+</ul>
+<h3>Overseer Note</h3>
+<p class="overseer-note" id="overseerTip">Set aside ordinary iron before you order pig iron.</p>
+<!-- /dfw:sidebar-right --></aside>
     </div>
 
-    <div data-partial="/partials/footer.html"><footer class="site"><nav class="footer-links" aria-label="Site information"><a href="/privacy-policy/">Privacy Policy</a></nav></footer></div>
+    <div><!-- dfw:footer -->
+<footer class="site">
+  <p class="footer-tagline">A fortress survives by systems, not luck.</p>
+  <nav class="footer-links" aria-label="External resources">
+    <a href="https://www.bay12games.com/dwarves/" target="_blank" rel="noopener noreferrer">Bay 12 Games</a>
+    <a href="https://store.steampowered.com/app/975370/Dwarf_Fortress/" target="_blank" rel="noopener noreferrer">Steam</a>
+    <a href="https://dwarffortresswiki.org/" target="_blank" rel="noopener noreferrer">Community Wiki</a>
+    <a href="https://gamewikihub.com/">GameWikiHub</a>
+    <a href="/updates/">Updates</a>
+  </nav>
+  <nav class="footer-links" aria-label="Site information">
+    <a href="/about/">About</a>
+    <a href="/privacy-policy/">Privacy Policy</a>
+    <a href="/contact/">Contact</a>
+  </nav>
+  <p>Unofficial fan wiki. Dwarf Fortress is owned by Bay 12 Games. GameWikiHub &copy; 2026.</p>
+</footer>
+<!-- /dfw:footer --></div>
 
     <script src="/js/data.js"></script>
     <script src="/js/meta.js"></script>
-    <script src="/js/partials.js"></script>
     <script src="/js/app.js"></script>
   </body>
 </html>

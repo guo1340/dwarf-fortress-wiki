@@ -42,20 +42,99 @@
         <div class="loading-bar" aria-hidden="true"><i></i></div>
       </div>
     </div>
-    <div data-partial="/partials/header.html"></div>
-    <div data-partial="/partials/engraving-bar.html"></div>
+    <div><!-- dfw:header -->
+<header class="site">
+  <a class="logo" href="/">
+    <span class="logo-mark">DF</span>
+    <span class="logo-text">DWARF FORTRESS<small>unofficial engineering archive</small></span>
+  </a>
+  <div class="search">
+    <input type="text" id="searchInput" placeholder="Search steel, taverns, sieges, aquifers..." autocomplete="off" aria-label="Search the wiki" />
+    <div class="search-results" id="searchResults"></div>
+  </div>
+  <nav class="top" aria-label="Primary">
+    <a href="/beginner-guide/">Beginner Guide</a>
+    <a href="/fortress/">Fortress</a>
+    <a href="/industry/">Industry</a>
+    <a href="/military/">Military</a>
+    <a href="/creatures/">Creatures</a>
+    <a href="/world/">World</a>
+    <a href="/adventure-mode/">Adventure Mode</a>
+    <a href="/mods/">Mods</a>
+    <a href="/guides/">Guides</a>
+    <a class="hub-link" href="https://gamewikihub.com/">GameWikiHub</a>
+  </nav>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">Menu</button>
+</header>
+<!-- /dfw:header --></div>
+    <div><!-- dfw:engraving-bar -->
+<div class="engraving-bar" aria-hidden="true">
+  <span>STRIKE THE EARTH - BREW BEFORE WINTER - ASSIGN A MANAGER - TRAIN THE MILITIA - RESPECT THE AQUIFER</span>
+  <span>STRIKE THE EARTH - BREW BEFORE WINTER - ASSIGN A MANAGER - TRAIN THE MILITIA - RESPECT THE AQUIFER</span>
+</div>
+<!-- /dfw:engraving-bar --></div>
 
     <div class="layout">
-      <aside class="left" id="leftNav" data-partial="/partials/sidebar-left.html"></aside>
+      <aside class="left" id="leftNav"><!-- dfw:sidebar-left -->
+<h3>Fortress Wings</h3>
+<ul>
+  <li><a href="/beginner-guide/" data-r="/beginner-guide"><span>BE</span>Beginner Guide</a></li>
+  <li><a href="/fortress/" data-r="/fortress"><span>FO</span>Fortress</a></li>
+  <li><a href="/industry/" data-r="/industry"><span>IN</span>Industry</a></li>
+  <li><a href="/military/" data-r="/military"><span>MI</span>Military</a></li>
+  <li><a href="/creatures/" data-r="/creatures"><span>CR</span>Creatures</a></li>
+  <li><a href="/world/" data-r="/world"><span>WO</span>World</a></li>
+  <li><a href="/adventure-mode/" data-r="/adventure-mode"><span>AD</span>Adventure Mode</a></li>
+  <li><a href="/mods/" data-r="/mods"><span>MO</span>Mods &amp; DFHack</a></li>
+  <li><a href="/guides/" data-r="/guides"><span>GU</span>Guides</a></li>
+  <li><a href="/blueprints/" data-r="/blueprints"><span>BL</span>Blueprints</a></li>
+  <li><a href="/updates/" data-r="/updates"><span>UP</span>Updates</a></li>
+</ul>
+<h3>Site Info</h3>
+<ul>
+  <li><a href="/about/" data-r="/about"><span>AB</span>About</a></li>
+  <li><a href="/privacy-policy/" data-r="/privacy-policy"><span>PP</span>Privacy Policy</a></li>
+  <li><a href="/contact/" data-r="/contact"><span>CT</span>Contact</a></li>
+</ul>
+<!-- /dfw:sidebar-left --></aside>
       <main id="main"><article class="page article"><div class="breadcrumb"><a href="/industry/">Industry</a> / Soap Industry</div><h1>Soap Industry</h1><p class="lead">Soap needs lye and either tallow or plant oil. If your hospital is short, count the liquid in storage and check whether the kitchen is using the tallow for meals.</p><div class="info-grid"><div><section class="article-section"><h3>Build the lye side first</h3><p>Burn a log into ash at a wood furnace. An ashery requires a block, a barrel and a bucket to build. For the lye job itself, make another empty bucket available and supply a bar of ash. Check that a worker can perform lye making. In freezing weather, move frozen lye somewhere warm enough to thaw before trying to use it.</p></section><section class="article-section"><h3>Choose a fat source</h3><p>After butchering an animal, render fat at a kitchen. Check that the resulting tallow is reserved for soap if you also cook meals. For a plant route, use a screw press to extract oil from suitable seeds or olives. Take the chosen ingredient and lye to a soap maker’s workshop.</p></section><section class="article-section"><h3>Work out what is missing</h3><p>Suppose one barrel contains five units of lye, but you have only three units of tallow and no oil. Each soap bar consumes one unit of each ingredient, so you can make three bars and have two units of lye left. A single job can process a stack. Check actual output before repeating the order.</p></section><section class="article-section"><h3>Count soap instead of every bar</h3><p>For an ingredient condition, select Liquid as the type and Lye as the material. A count of containers would see just one barrel in this example. For finished stock, use Bars with the Soap items adjective and leave the material unrestricted. Enable soap in a bars and blocks stockpile. Hospital staff can use it to clean wounds, and cleaning uses portions of a bar.</p></section><nav class="related" aria-label="Related guides"><h3>Related Guides</h3><div class="related-grid"><a href="/fortress/hospitals/">Wound care</a><a href="/industry/cooking/">Kitchen permissions</a><a href="/industry/stoneworking/">Make ashery blocks</a><a href="/industry/farming/">Farming Guide</a><a href="/industry/brewing/">Brewing Guide</a></div></nav><aside class="source-notes"><b>Sources and scope</b><div class="src-meta"><span>Unmodded Fortress mode on PC. Community documentation for 53.17. Examples are planning advice.</span> <span>Updated <time datetime="2026-12-21">2026-12-21</time></span></div><ul><li><a href="https://dwarffortresswiki.org/index.php/Soap">Production routes, equal ingredient units, batch jobs, work order filters, hospital use and storage</a></li><li><a href="https://dwarffortresswiki.org/index.php/Ashery">Building parts and available construction labors</a></li><li><a href="https://dwarffortresswiki.org/index.php/Lye">Ash, empty bucket, lye making and temperature limits</a></li><li><a href="https://dwarffortresswiki.org/index.php/Tallow">Kitchen rendering and competing food use</a></li></ul><a href="/contact/">Report a correction</a></aside></div><aside class="infobox"><div class="infobox-head">Requirements</div><dl><dt>01</dt><dd>Build the lye side first</dd><dt>02</dt><dd>Choose a fat source</dd><dt>03</dt><dd>Work out what is missing</dd><dt>04</dt><dd>Count soap instead of every bar</dd></dl></aside></div></article><div class="ad-slot ad-in-article" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" data-ad-format="auto" data-full-width-responsive="true"></ins></div></main>
-      <aside class="right" id="rightNav" data-partial="/partials/sidebar-right.html"></aside>
+      <aside class="right" id="rightNav"><!-- dfw:sidebar-right -->
+<h3>Featured Guides</h3>
+<ul>
+  <li><a href="/beginner-guide/first-fortress-tutorial/"><span>01</span>First Fortress Tutorial</a></li>
+  <li><a href="/industry/steel-production/"><span>02</span>Steel Calculator</a></li>
+  <li><a href="/guides/best-fortress-layouts/"><span>03</span>Best Fortress Layouts</a></li>
+  <li><a href="/guides/survive-first-winter/"><span>04</span>Survive First Winter</a></li>
+  <li><a href="/military/squad-setup/"><span>05</span>Military Guide</a></li>
+  <li><a href="/world/aquifers/"><span>06</span>Aquifer Guide</a></li>
+  <li><a href="/mods/dfhack-commands/"><span>07</span>Best DFHack Commands</a></li>
+</ul>
+<h3>Overseer Note</h3>
+<p class="overseer-note" id="overseerTip">Set aside ordinary iron before you order pig iron.</p>
+<!-- /dfw:sidebar-right --></aside>
     </div>
 
-    <div data-partial="/partials/footer.html"><footer class="site"><nav class="footer-links" aria-label="Site information"><a href="/privacy-policy/">Privacy Policy</a></nav></footer></div>
+    <div><!-- dfw:footer -->
+<footer class="site">
+  <p class="footer-tagline">A fortress survives by systems, not luck.</p>
+  <nav class="footer-links" aria-label="External resources">
+    <a href="https://www.bay12games.com/dwarves/" target="_blank" rel="noopener noreferrer">Bay 12 Games</a>
+    <a href="https://store.steampowered.com/app/975370/Dwarf_Fortress/" target="_blank" rel="noopener noreferrer">Steam</a>
+    <a href="https://dwarffortresswiki.org/" target="_blank" rel="noopener noreferrer">Community Wiki</a>
+    <a href="https://gamewikihub.com/">GameWikiHub</a>
+    <a href="/updates/">Updates</a>
+  </nav>
+  <nav class="footer-links" aria-label="Site information">
+    <a href="/about/">About</a>
+    <a href="/privacy-policy/">Privacy Policy</a>
+    <a href="/contact/">Contact</a>
+  </nav>
+  <p>Unofficial fan wiki. Dwarf Fortress is owned by Bay 12 Games. GameWikiHub &copy; 2026.</p>
+</footer>
+<!-- /dfw:footer --></div>
 
     <script src="/js/data.js"></script>
     <script src="/js/meta.js"></script>
-    <script src="/js/partials.js"></script>
     <script src="/js/app.js"></script>
   </body>
 </html>

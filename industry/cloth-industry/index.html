@@ -42,21 +42,100 @@
         <div class="loading-bar" aria-hidden="true"><i></i></div>
       </div>
     </div>
-    <div data-partial="/partials/header.html"></div>
-    <div data-partial="/partials/engraving-bar.html"></div>
+    <div><!-- dfw:header -->
+<header class="site">
+  <a class="logo" href="/">
+    <span class="logo-mark">DF</span>
+    <span class="logo-text">DWARF FORTRESS<small>unofficial engineering archive</small></span>
+  </a>
+  <div class="search">
+    <input type="text" id="searchInput" placeholder="Search steel, taverns, sieges, aquifers..." autocomplete="off" aria-label="Search the wiki" />
+    <div class="search-results" id="searchResults"></div>
+  </div>
+  <nav class="top" aria-label="Primary">
+    <a href="/beginner-guide/">Beginner Guide</a>
+    <a href="/fortress/">Fortress</a>
+    <a href="/industry/">Industry</a>
+    <a href="/military/">Military</a>
+    <a href="/creatures/">Creatures</a>
+    <a href="/world/">World</a>
+    <a href="/adventure-mode/">Adventure Mode</a>
+    <a href="/mods/">Mods</a>
+    <a href="/guides/">Guides</a>
+    <a class="hub-link" href="https://gamewikihub.com/">GameWikiHub</a>
+  </nav>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">Menu</button>
+</header>
+<!-- /dfw:header --></div>
+    <div><!-- dfw:engraving-bar -->
+<div class="engraving-bar" aria-hidden="true">
+  <span>STRIKE THE EARTH - BREW BEFORE WINTER - ASSIGN A MANAGER - TRAIN THE MILITIA - RESPECT THE AQUIFER</span>
+  <span>STRIKE THE EARTH - BREW BEFORE WINTER - ASSIGN A MANAGER - TRAIN THE MILITIA - RESPECT THE AQUIFER</span>
+</div>
+<!-- /dfw:engraving-bar --></div>
 
     <div class="layout">
-      <aside class="left" id="leftNav" data-partial="/partials/sidebar-left.html"></aside>
+      <aside class="left" id="leftNav"><!-- dfw:sidebar-left -->
+<h3>Fortress Wings</h3>
+<ul>
+  <li><a href="/beginner-guide/" data-r="/beginner-guide"><span>BE</span>Beginner Guide</a></li>
+  <li><a href="/fortress/" data-r="/fortress"><span>FO</span>Fortress</a></li>
+  <li><a href="/industry/" data-r="/industry"><span>IN</span>Industry</a></li>
+  <li><a href="/military/" data-r="/military"><span>MI</span>Military</a></li>
+  <li><a href="/creatures/" data-r="/creatures"><span>CR</span>Creatures</a></li>
+  <li><a href="/world/" data-r="/world"><span>WO</span>World</a></li>
+  <li><a href="/adventure-mode/" data-r="/adventure-mode"><span>AD</span>Adventure Mode</a></li>
+  <li><a href="/mods/" data-r="/mods"><span>MO</span>Mods &amp; DFHack</a></li>
+  <li><a href="/guides/" data-r="/guides"><span>GU</span>Guides</a></li>
+  <li><a href="/blueprints/" data-r="/blueprints"><span>BL</span>Blueprints</a></li>
+  <li><a href="/updates/" data-r="/updates"><span>UP</span>Updates</a></li>
+</ul>
+<h3>Site Info</h3>
+<ul>
+  <li><a href="/about/" data-r="/about"><span>AB</span>About</a></li>
+  <li><a href="/privacy-policy/" data-r="/privacy-policy"><span>PP</span>Privacy Policy</a></li>
+  <li><a href="/contact/" data-r="/contact"><span>CT</span>Contact</a></li>
+</ul>
+<!-- /dfw:sidebar-left --></aside>
       <main id="main"><article class="page article"><div class="breadcrumb"><a href="/industry/">Industry</a> / Cloth Industry from Pig Tails</div><h1>Cloth Industry from Pig Tails</h1><p class="lead">Process pig tails at a farmer’s workshop and weave the thread at a loom. Save thread for sutures before making bags or clothing.</p><div class="info-grid"><div><section class="article-section"><h3>Keep part of the harvest for thread</h3><p>Pig tails grow underground in summer and autumn. Check the seasonal choices on your <a href="/industry/farming/">farm plot</a>. If the harvest keeps turning into dwarven ale, open <strong>Labor → Kitchen</strong> and disable brewing for pig tails while you build a thread supply. Keep another crop available for <a href="/industry/brewing/">the still</a>.</p></section><section class="article-section"><h3>Choose the job for the material you have</h3><ol><li><strong>Pig tails.</strong> At the farmer’s workshop choose <strong>Process Plants</strong>. The similarly named job that processes plants into a bag is for quarry bushes. Spin Thread is for wool or hair.</li><li><strong>Pig tail thread.</strong> At a loom choose <strong>Weave Cloth (Plant Thread)</strong>. If thread disappears before you can pick the task, check for cloth. Looms weave automatically by default.</li><li><strong>Plant cloth.</strong> At the clothier’s shop order a bag or a shirt. Use <strong>Specify cloth</strong> to narrow the material. For clothing intended for a different race, check <strong>Specify size</strong> too.</li></ol></section><section class="article-section"><h3>Divide seven spools between three uses</h3><p>A <a href="/fortress/hospitals/">hospital</a> uses thread for sutures and cloth for wound dressings. To control the split, turn off automatic weaving under <strong>Labor → Standing orders → Automated Workshops</strong> before the next batch.</p><p>Suppose you have seven full spools of pig tail thread. Keep two for sutures and weave the other five. Each gives one item of cloth. Two bag jobs use one cloth each, so <strong>5 − 2 = 3</strong> cloth items remain for dressings or clothing.</p><p>Those reserves are a planning choice. Count them again before starting another run. If the <a href="/industry/glass-industry/">glass furnace</a> still needs an empty bag, check whether anyone has already filled the new ones with seeds.</p></section><nav class="related" aria-label="Related guides"><h3>Related Guides</h3><div class="related-grid"><a href="/industry/farming/">Plan a farm plot</a><a href="/industry/brewing/">Check brewing permissions</a><a href="/fortress/hospitals/">Stock a hospital</a><a href="/industry/glass-industry/">Fill bags with sand</a><a href="/industry/industry-chains/">Check workshop links</a></div></nav><aside class="source-notes"><b>Sources and scope</b><div class="src-meta"><span>Fortress mode on PC 53.17, unmodded plant cloth production.</span> <span>Updated <time datetime="2026-12-17">2026-12-17</time></span></div><ul><li><a href="https://dwarffortresswiki.org/index.php/Pig_tail">Pig tail seasons, uses and plant data</a></li><li><a href="https://dwarffortresswiki.org/index.php/Still">Kitchen permissions for brewing</a></li><li><a href="https://dwarffortresswiki.org/index.php/Farmer%27s_workshop">Plant processing and spinning jobs</a></li><li><a href="https://dwarffortresswiki.org/index.php/Loom">Weaving yield and automatic jobs</a></li><li><a href="https://dwarffortresswiki.org/index.php/Clothier%27s_shop">Clothing, material and size controls</a></li><li><a href="https://dwarffortresswiki.org/index.php/Thread">Sutures and thread</a></li><li><a href="https://dwarffortresswiki.org/index.php/Cloth">Wound dressings and woven cloth</a></li><li><a href="https://dwarffortresswiki.org/index.php/Bag">Bag materials and seed storage</a></li><li><a href="https://www.bay12games.com/dwarves/">Bay 12 Games — 53.17 release</a></li></ul><a href="/contact/">Report a correction</a></aside></div><aside class="infobox"><div class="infobox-head">Requirements</div><dl><dt>01</dt><dd>Harvested pig tails</dd><dt>02</dt><dd>Farmer’s workshop</dd><dt>03</dt><dd>Loom</dd><dt>04</dt><dd>Clothier’s shop</dd></dl></aside></div></article><div class="ad-slot ad-in-article" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" data-ad-format="auto" data-full-width-responsive="true"></ins></div><nav aria-label="Further reading" style="display:flex;flex-wrap:wrap;align-items:center;gap:.55rem 1rem;margin:2.25rem 0 1.25rem;padding:1rem;border:1px solid currentColor;border-radius:.45rem;text-align:left;line-height:1.45"><strong style="font-size:.9rem">Further reading</strong><a style="display:block;min-width:0;padding:.5rem 0;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.22em;color:inherit;font-size:1rem" href="https://dwarf-fortress.gamewikihub.com/industry/leather-industry/">Set up leather production</a></nav>
 </main>
-      <aside class="right" id="rightNav" data-partial="/partials/sidebar-right.html"></aside>
+      <aside class="right" id="rightNav"><!-- dfw:sidebar-right -->
+<h3>Featured Guides</h3>
+<ul>
+  <li><a href="/beginner-guide/first-fortress-tutorial/"><span>01</span>First Fortress Tutorial</a></li>
+  <li><a href="/industry/steel-production/"><span>02</span>Steel Calculator</a></li>
+  <li><a href="/guides/best-fortress-layouts/"><span>03</span>Best Fortress Layouts</a></li>
+  <li><a href="/guides/survive-first-winter/"><span>04</span>Survive First Winter</a></li>
+  <li><a href="/military/squad-setup/"><span>05</span>Military Guide</a></li>
+  <li><a href="/world/aquifers/"><span>06</span>Aquifer Guide</a></li>
+  <li><a href="/mods/dfhack-commands/"><span>07</span>Best DFHack Commands</a></li>
+</ul>
+<h3>Overseer Note</h3>
+<p class="overseer-note" id="overseerTip">Set aside ordinary iron before you order pig iron.</p>
+<!-- /dfw:sidebar-right --></aside>
     </div>
 
-    <div data-partial="/partials/footer.html"><footer class="site"><nav class="footer-links" aria-label="Site information"><a href="/privacy-policy/">Privacy Policy</a></nav></footer></div>
+    <div><!-- dfw:footer -->
+<footer class="site">
+  <p class="footer-tagline">A fortress survives by systems, not luck.</p>
+  <nav class="footer-links" aria-label="External resources">
+    <a href="https://www.bay12games.com/dwarves/" target="_blank" rel="noopener noreferrer">Bay 12 Games</a>
+    <a href="https://store.steampowered.com/app/975370/Dwarf_Fortress/" target="_blank" rel="noopener noreferrer">Steam</a>
+    <a href="https://dwarffortresswiki.org/" target="_blank" rel="noopener noreferrer">Community Wiki</a>
+    <a href="https://gamewikihub.com/">GameWikiHub</a>
+    <a href="/updates/">Updates</a>
+  </nav>
+  <nav class="footer-links" aria-label="Site information">
+    <a href="/about/">About</a>
+    <a href="/privacy-policy/">Privacy Policy</a>
+    <a href="/contact/">Contact</a>
+  </nav>
+  <p>Unofficial fan wiki. Dwarf Fortress is owned by Bay 12 Games. GameWikiHub &copy; 2026.</p>
+</footer>
+<!-- /dfw:footer --></div>
 
     <script src="/js/data.js"></script>
     <script src="/js/meta.js"></script>
-    <script src="/js/partials.js"></script>
     <script src="/js/app.js"></script>
   </body>
 </html>

@@ -42,20 +42,99 @@
         <div class="loading-bar" aria-hidden="true"><i></i></div>
       </div>
     </div>
-    <div data-partial="/partials/header.html"></div>
-    <div data-partial="/partials/engraving-bar.html"></div>
+    <div><!-- dfw:header -->
+<header class="site">
+  <a class="logo" href="/">
+    <span class="logo-mark">DF</span>
+    <span class="logo-text">DWARF FORTRESS<small>unofficial engineering archive</small></span>
+  </a>
+  <div class="search">
+    <input type="text" id="searchInput" placeholder="Search steel, taverns, sieges, aquifers..." autocomplete="off" aria-label="Search the wiki" />
+    <div class="search-results" id="searchResults"></div>
+  </div>
+  <nav class="top" aria-label="Primary">
+    <a href="/beginner-guide/">Beginner Guide</a>
+    <a href="/fortress/">Fortress</a>
+    <a href="/industry/">Industry</a>
+    <a href="/military/">Military</a>
+    <a href="/creatures/">Creatures</a>
+    <a href="/world/">World</a>
+    <a href="/adventure-mode/">Adventure Mode</a>
+    <a href="/mods/">Mods</a>
+    <a href="/guides/">Guides</a>
+    <a class="hub-link" href="https://gamewikihub.com/">GameWikiHub</a>
+  </nav>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">Menu</button>
+</header>
+<!-- /dfw:header --></div>
+    <div><!-- dfw:engraving-bar -->
+<div class="engraving-bar" aria-hidden="true">
+  <span>STRIKE THE EARTH - BREW BEFORE WINTER - ASSIGN A MANAGER - TRAIN THE MILITIA - RESPECT THE AQUIFER</span>
+  <span>STRIKE THE EARTH - BREW BEFORE WINTER - ASSIGN A MANAGER - TRAIN THE MILITIA - RESPECT THE AQUIFER</span>
+</div>
+<!-- /dfw:engraving-bar --></div>
 
     <div class="layout">
-      <aside class="left" id="leftNav" data-partial="/partials/sidebar-left.html"></aside>
+      <aside class="left" id="leftNav"><!-- dfw:sidebar-left -->
+<h3>Fortress Wings</h3>
+<ul>
+  <li><a href="/beginner-guide/" data-r="/beginner-guide"><span>BE</span>Beginner Guide</a></li>
+  <li><a href="/fortress/" data-r="/fortress"><span>FO</span>Fortress</a></li>
+  <li><a href="/industry/" data-r="/industry"><span>IN</span>Industry</a></li>
+  <li><a href="/military/" data-r="/military"><span>MI</span>Military</a></li>
+  <li><a href="/creatures/" data-r="/creatures"><span>CR</span>Creatures</a></li>
+  <li><a href="/world/" data-r="/world"><span>WO</span>World</a></li>
+  <li><a href="/adventure-mode/" data-r="/adventure-mode"><span>AD</span>Adventure Mode</a></li>
+  <li><a href="/mods/" data-r="/mods"><span>MO</span>Mods &amp; DFHack</a></li>
+  <li><a href="/guides/" data-r="/guides"><span>GU</span>Guides</a></li>
+  <li><a href="/blueprints/" data-r="/blueprints"><span>BL</span>Blueprints</a></li>
+  <li><a href="/updates/" data-r="/updates"><span>UP</span>Updates</a></li>
+</ul>
+<h3>Site Info</h3>
+<ul>
+  <li><a href="/about/" data-r="/about"><span>AB</span>About</a></li>
+  <li><a href="/privacy-policy/" data-r="/privacy-policy"><span>PP</span>Privacy Policy</a></li>
+  <li><a href="/contact/" data-r="/contact"><span>CT</span>Contact</a></li>
+</ul>
+<!-- /dfw:sidebar-left --></aside>
       <main id="main"><article class="page article"><div class="breadcrumb"><a href="/mods/">Mods &amp; DFHack</a> / Best DFHack Commands</div><h1>Best DFHack Commands</h1><p class="lead">Find a hospital, check a walking route or trace wagon access with DFHack. Preview a command before you run it and learn what the map colors mean.</p><div class="info-grid"><div><section class="article-section"><h3>Read the help before you run a tool</h3><p>Press <strong>Ctrl+Shift+D</strong> to open the launcher. Type <code>gui/pathable</code> and stop before pressing Enter. The lower panel shows how the tool works. Press Esc to leave it unopened. If the launcher never appears, check the <a href="/mods/dfhack-installation/">first launch steps</a>.</p><p>To browse from a blank line, run <code>ls inspection</code> with Enter. This lists commands tagged for inspection. Run <code>help gui/pathable</code> to read the instructions for that tool. If the panel still shows output while you type a new name, press Ctrl+T to return to help.</p></section><section class="article-section"><h3>Find the hospital entrance</h3><p>Suppose a patient needs supplies and you have forgotten which level holds the hospital. Run <code>gui/sitemap</code>, search the locations for your hospital and click its entry to center the map. If the location spans several zones, click the same entry again to cycle through them.</p><p>Pick a floor tile at the entrance as a starting point. If the room itself needs attention, check the <a href="/fortress/hospitals/">hospital furniture and supplies</a> separately.</p></section><section class="article-section"><h3>Trace a route back to the stockpile</h3><p>Run <code>gui/pathable</code> in <strong>Follow mouse</strong> mode. Hover over that entrance and look at the visible tiles leading to the supply pile. In graphics mode a yellow box marks a reachable tile, a red X marks one the tool reports as out of reach and a dot in the box marks the origin. In ASCII mode look for green, red and cyan respectively.</p><p>If the route lights up but a workshop still lacks material, check its <a href="/industry/industry-chains/">input stockpile links</a>. A route on the map tells you nothing about which pile the workshop may use.</p></section><section class="article-section"><h3>Use a different check for wagons</h3><p>For a wagon approach, switch to <strong>Depot</strong> mode. It checks tiles wagons can traverse toward the trade depot. The targets now mark entry tiles at the map edge. Keep that result separate from the route you traced on foot.</p><p>The map check misses routes that require climbing or flight. A red mark near a cavern opening cannot rule out a <a href="/guides/forgotten-beasts/">flying threat</a> coming through it.</p></section><nav class="related" aria-label="Related guides"><h3>Related Guides</h3><div class="related-grid"><a href="/mods/dfhack-installation/">Check your DFHack installation</a><a href="/mods/performance-optimization/">Compare simulation speed and graphics</a><a href="/fortress/hospitals/">Inspect the hospital</a><a href="/industry/industry-chains/">Trace missing materials</a><a href="/military/defenses/">Review the fortress entrance</a></div></nav><aside class="source-notes"><b>Sources and scope</b><div class="src-meta"><span>Fortress mode on PC 53.17 with DFHack 53.17-r2 and default launcher keys.</span> <span>Updated <time datetime="2026-12-17">2026-12-17</time></span></div><ul><li><a href="https://docs.dfhack.org/en/53.17-r2/docs/tools/gui/launcher.html">DFHack launcher keys and help panel</a></li><li><a href="https://docs.dfhack.org/en/53.17-r2/docs/tools/ls.html">DFHack command and tag search</a></li><li><a href="https://docs.dfhack.org/en/53.17-r2/docs/tools/help.html">DFHack help syntax</a></li><li><a href="https://docs.dfhack.org/en/53.17-r2/docs/tools/gui/sitemap.html">DFHack location search</a></li><li><a href="https://docs.dfhack.org/en/53.17-r2/docs/tools/gui/pathable.html">DFHack path colors, modes and limitations</a></li><li><a href="https://dwarffortresswiki.org/index.php/Stockpile">Dwarf Fortress Wiki on workshop supply links</a></li><li><a href="https://github.com/DFHack/dfhack/releases/tag/53.17-r2">DFHack 53.17-r2 release and supported editions</a></li><li><a href="https://www.bay12games.com/dwarves/">Bay 12 Games — 53.17 release</a></li></ul><a href="/contact/">Report a correction</a></aside></div><aside class="infobox"><div class="infobox-head">Requirements</div><dl><dt>01</dt><dd>DFHack 53.17-r2</dd><dt>02</dt><dd>A loaded fortress</dd><dt>03</dt><dd>The command launcher</dd></dl></aside></div></article><div class="ad-slot ad-in-article" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" data-ad-format="auto" data-full-width-responsive="true"></ins></div></main>
-      <aside class="right" id="rightNav" data-partial="/partials/sidebar-right.html"></aside>
+      <aside class="right" id="rightNav"><!-- dfw:sidebar-right -->
+<h3>Featured Guides</h3>
+<ul>
+  <li><a href="/beginner-guide/first-fortress-tutorial/"><span>01</span>First Fortress Tutorial</a></li>
+  <li><a href="/industry/steel-production/"><span>02</span>Steel Calculator</a></li>
+  <li><a href="/guides/best-fortress-layouts/"><span>03</span>Best Fortress Layouts</a></li>
+  <li><a href="/guides/survive-first-winter/"><span>04</span>Survive First Winter</a></li>
+  <li><a href="/military/squad-setup/"><span>05</span>Military Guide</a></li>
+  <li><a href="/world/aquifers/"><span>06</span>Aquifer Guide</a></li>
+  <li><a href="/mods/dfhack-commands/"><span>07</span>Best DFHack Commands</a></li>
+</ul>
+<h3>Overseer Note</h3>
+<p class="overseer-note" id="overseerTip">Set aside ordinary iron before you order pig iron.</p>
+<!-- /dfw:sidebar-right --></aside>
     </div>
 
-    <div data-partial="/partials/footer.html"><footer class="site"><nav class="footer-links" aria-label="Site information"><a href="/privacy-policy/">Privacy Policy</a></nav></footer></div>
+    <div><!-- dfw:footer -->
+<footer class="site">
+  <p class="footer-tagline">A fortress survives by systems, not luck.</p>
+  <nav class="footer-links" aria-label="External resources">
+    <a href="https://www.bay12games.com/dwarves/" target="_blank" rel="noopener noreferrer">Bay 12 Games</a>
+    <a href="https://store.steampowered.com/app/975370/Dwarf_Fortress/" target="_blank" rel="noopener noreferrer">Steam</a>
+    <a href="https://dwarffortresswiki.org/" target="_blank" rel="noopener noreferrer">Community Wiki</a>
+    <a href="https://gamewikihub.com/">GameWikiHub</a>
+    <a href="/updates/">Updates</a>
+  </nav>
+  <nav class="footer-links" aria-label="Site information">
+    <a href="/about/">About</a>
+    <a href="/privacy-policy/">Privacy Policy</a>
+    <a href="/contact/">Contact</a>
+  </nav>
+  <p>Unofficial fan wiki. Dwarf Fortress is owned by Bay 12 Games. GameWikiHub &copy; 2026.</p>
+</footer>
+<!-- /dfw:footer --></div>
 
     <script src="/js/data.js"></script>
     <script src="/js/meta.js"></script>
-    <script src="/js/partials.js"></script>
     <script src="/js/app.js"></script>
   </body>
 </html>

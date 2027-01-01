@@ -142,8 +142,25 @@ function writeSitemap(allRoutes) {
   }).join('\n');
   fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`, 'utf8');
 }
+// index.html is both the input template and a generated page. Refresh each
+// marked region from its source once per build, before rendering any routes.
+function embedNavigation(template) {
+  for (const name of ['header', 'engraving-bar', 'sidebar-left', 'sidebar-right', 'footer']) {
+    const start = '<!-- dfw:' + name + ' -->';
+    const end = '<!-- /dfw:' + name + ' -->';
+    const before = template.split(start);
+    const after = template.split(end);
+    if (before.length !== 2 || after.length !== 2 || !before[1].includes(end)) {
+      throw new Error('Invalid navigation markers for ' + name);
+    }
+    const html = fs.readFileSync(path.join(ROOT, 'partials', name + '.html'), 'utf8').trim();
+    if (!html) throw new Error('Empty navigation partial for ' + name);
+    template = before[0] + start + '\n' + html + '\n' + end + after[1];
+  }
+  return template;
+}
 function run() {
-  const template = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  const template = embedNavigation(fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8'));
   const allRoutes = routes();
   allRoutes.forEach((route) => {
     const file = outPath(route);
