@@ -98,6 +98,9 @@ function buildPage(template, route) {
   let html = template.replace(/\s*<script defer src="\/js\/hub-news\.js"><\/script>/g, '');
   if (route === '/') {
     html = html.replace('</head>', '  <script defer src="/js/hub-news.js"></script>\n  </head>');
+  } else {
+    // The homepage is also the template. Preserve the interior navigation styles.
+    html = html.replace(/\s*<style id="dfw-static-home">[\s\S]*?<\/style>/, '');
   }
   const isDirectory = M.routeInfo(route).kind === 'category';
   if (isDirectory && M.routeInfo(route).category.directory?.caseStudy) {
