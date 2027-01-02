@@ -429,4 +429,5 @@ ${other.length ? `        <h2>More in this section</h2><ul>${other.map(p => `<li
     setTimeout(loadAds, 0);
   }
   finishLoading();
+  if (document.documentElement?.hasAttribute?.('data-gwh-static')) document.documentElement.classList.add('gwh-bound');
 })();
